@@ -1,0 +1,9 @@
+node_modules/
+work/
+site/demos/atelier/
+site/demos/f1/
+.env*
+*.key
+*.pem
+*.log
+.DS_Store

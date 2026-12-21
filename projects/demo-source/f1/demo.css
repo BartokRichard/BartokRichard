@@ -1,0 +1,55 @@
+.portfolio-demo-note {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 9px 22px;
+  background: #2a3b20;
+  color: #e1f2d2;
+  font: 10px Arial;
+  position: relative;
+  z-index: 110;
+}
+.portfolio-demo-note > span {
+  font-size: 9px;
+  color: #b7cfa5;
+}
+.portfolio-demo-note > button {
+  margin-left: auto;
+  font-size: 9px;
+  background: none;
+  border: 0;
+  color: #e1f2d2;
+  cursor: pointer;
+}
+:root {
+  --font-barlow: "Barlow", Arial;
+  --font-barlow-condensed: "Barlow Condensed", Arial;
+}
+.brand-mark {
+  color: #c9f56b;
+}
+.topbar {
+  top: 0;
+}
+.portfolio-demo-note + div .topbar {
+  position: relative;
+}
+@media (max-width: 680px) {
+  .portfolio-demo-note {
+    display: block;
+    padding: 8px 100px 8px 13px;
+    font-size: 8px;
+    line-height: 1.5;
+  }
+  .portfolio-demo-note > span {
+    display: block;
+    font-size: 8px;
+    margin-top: 4px;
+  }
+  .portfolio-demo-note > button {
+    position: absolute;
+    right: 12px;
+    top: 17px;
+    font-size: 8px;
+  }
+}

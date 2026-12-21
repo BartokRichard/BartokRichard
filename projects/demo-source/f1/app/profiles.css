@@ -1,0 +1,1176 @@
+.champion-card,
+.world-row,
+.driver-card,
+.team-pilots a {
+  color: inherit;
+  text-decoration: none;
+}
+.champion-card,
+.driver-card {
+  display: block;
+}
+.team-pilots a {
+  display: flex;
+}
+.real-car {
+  object-fit: contain;
+  filter: drop-shadow(0 18px 12px #0005);
+}
+.team-card .real-car {
+  height: 170px;
+  margin: 15px -12px 0;
+}
+.car-unavailable {
+  padding: 35px 15px;
+  color: #93a7ba;
+  font-size: 12px;
+  text-align: center;
+}
+.driver-card {
+  min-height: 255px;
+}
+.driver-card > .driver-portrait {
+  position: absolute;
+  right: -12%;
+  bottom: 20px;
+  width: 90%;
+  height: 95%;
+  object-fit: contain;
+  object-position: bottom;
+  z-index: -2;
+  opacity: 0.86;
+  mask-image:
+    linear-gradient(90deg, transparent 5%, #000 45%),
+    linear-gradient(#000 55%, transparent 96%);
+  mask-composite: intersect;
+  transition:
+    transform 0.6s,
+    opacity 0.6s;
+}
+.driver-card:after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(0deg, #121d29 2%, transparent 55%),
+    linear-gradient(90deg, #121d29cf, transparent 80%);
+  z-index: -1;
+  pointer-events: none;
+}
+.driver-card-number {
+  z-index: -1;
+  top: 39px;
+  right: 9px;
+  opacity: 0.28;
+  text-shadow: 0 0 20px #0004;
+}
+.driver-card-name {
+  margin-top: 80px;
+  text-shadow:
+    0 2px 12px #000,
+    0 0 30px #111;
+}
+.driver-card-top,
+.driver-card-bottom {
+  position: relative;
+  z-index: 1;
+}
+.driver-card-bottom {
+  margin-top: 24px;
+  background: linear-gradient(transparent, #121d2999);
+}
+.driver-card:hover > .driver-portrait {
+  transform: scale(1.045);
+  opacity: 1;
+}
+.driver-card:focus-visible,
+.world-row:focus-visible,
+.champion-card:focus-visible,
+.team-pilots a:focus-visible {
+  outline: 2px solid var(--team);
+  outline-offset: 4px;
+}
+.portrait-unavailable {
+  display: grid;
+  place-content: center;
+  font:
+    700 60px "Barlow Condensed",
+    sans-serif;
+  color: var(--team);
+  opacity: 0.3;
+}
+.portrait-unavailable small {
+  font:
+    10px Barlow,
+    sans-serif;
+  max-width: 130px;
+}
+.driver-card > .portrait-unavailable {
+  position: absolute;
+  inset: 60px 10px 50px 40%;
+  z-index: -2;
+}
+.driver-page main {
+  padding-top: 25px;
+}
+.driver-breadcrumb {
+  display: flex;
+  gap: 13px;
+  font-size: 11px;
+  color: #91a8bf;
+  flex-wrap: wrap;
+  margin-bottom: 25px;
+}
+.driver-breadcrumb a {
+  color: #91a8bf;
+  text-decoration: none;
+}
+.driver-breadcrumb b {
+  color: #d3e1ec;
+  font-weight: 500;
+}
+.profile-hero {
+  min-height: 450px;
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  border: 1px solid #34485b;
+  border-top: 3px solid var(--team);
+  border-radius: 12px;
+  background: radial-gradient(
+    ellipse at 90% 60%,
+    color-mix(in srgb, var(--team) 23%, #132130),
+    #111b26 75%
+  );
+}
+.profile-hero:before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(
+    120deg,
+    transparent 0 90px,
+    #fff03 91px 92px
+  );
+  z-index: -2;
+}
+.profile-hero-copy {
+  padding: 45px;
+  position: relative;
+  z-index: 2;
+  width: 65%;
+}
+.profile-hero .eyebrow {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  color: #bdd1e3;
+  letter-spacing: 2px;
+  font-size: 10px;
+}
+.profile-team {
+  display: block;
+  margin-top: 35px;
+  color: var(--team);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 11px;
+}
+.profile-hero h1 {
+  font:
+    800 clamp(55px, 7vw, 100px) / 0.95 "Barlow Condensed",
+    sans-serif;
+  text-transform: uppercase;
+  letter-spacing: -1px;
+  margin: 18px 0 20px;
+  overflow-wrap: anywhere;
+}
+.profile-hero h1 small {
+  font:
+    400 26px/1.3 Barlow,
+    sans-serif;
+  display: block;
+  text-transform: none;
+  color: #b5c8d9;
+  letter-spacing: 0;
+  margin-bottom: 10px;
+}
+.profile-hero-copy > p {
+  font-size: 12px;
+  color: #9eb5cb;
+  line-height: 1.8;
+}
+.profile-hero > .driver-portrait,
+.profile-hero > .portrait-unavailable {
+  position: absolute;
+  bottom: 0;
+  right: -4%;
+  width: 58%;
+  height: 100%;
+  object-fit: contain;
+  object-position: bottom;
+  z-index: 0;
+  mask-image:
+    linear-gradient(90deg, transparent, #000 25%),
+    linear-gradient(#000 85%, transparent);
+  mask-composite: intersect;
+}
+.profile-number {
+  font:
+    800 italic 300px/1 "Barlow Condensed",
+    sans-serif;
+  position: absolute;
+  right: 3%;
+  top: 5%;
+  color: var(--team);
+  opacity: 0.12;
+  z-index: -1;
+}
+.profile-standing {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 30px;
+  max-width: 390px;
+}
+.profile-standing > svg {
+  color: var(--team);
+  flex-shrink: 0;
+}
+.profile-standing > span {
+  font-size: 12px;
+  color: #9db4c9;
+}
+.profile-standing > span > b {
+  font:
+    700 28px "Barlow Condensed",
+    sans-serif;
+  color: #eff5fc;
+  margin-right: 8px;
+}
+.profile-standing > strong {
+  font:
+    700 45px "Barlow Condensed",
+    sans-serif;
+  margin-left: auto;
+  color: var(--team);
+}
+.profile-standing > strong > small {
+  display: block;
+  font:
+    9px Barlow,
+    sans-serif;
+  letter-spacing: 2px;
+  color: #9cb6cc;
+}
+.portrait-credit {
+  position: absolute;
+  bottom: 15px;
+  right: 20px;
+  z-index: 3;
+  color: #c2d4e4;
+  font-size: 9px;
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  background: #0b141e80;
+  padding: 6px 8px;
+  border-radius: 4px;
+  text-decoration: none;
+}
+.profile-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 18px;
+  margin: 23px 0;
+}
+.profile-toolbar .data-provenance {
+  margin: 0;
+  line-height: 1.8;
+}
+.profile-toolbar button {
+  flex-shrink: 0;
+}
+.driver-page .driver-metrics {
+  padding-top: 27px;
+}
+.profile-content {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr;
+  align-items: start;
+  gap: 25px;
+  margin-top: 25px;
+}
+.profile-content .compare-heading {
+  align-items: flex-start;
+  flex-direction: column;
+}
+.profile-content .compare-heading select {
+  width: 100%;
+}
+.profile-content .driver-compare .text-link {
+  margin-top: 15px;
+  font-size: 11px;
+}
+.season-results {
+  min-width: 0;
+  overflow: hidden;
+}
+.season-results .panel-title h2 {
+  font-size: 29px;
+}
+.results-scroll {
+  overflow-x: auto;
+}
+.season-results table {
+  border-collapse: collapse;
+  width: 100%;
+  text-align: left;
+  font-size: 12px;
+}
+.season-results caption {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+.season-results thead th {
+  font-size: 8px;
+  letter-spacing: 1px;
+  color: #8ca6bc;
+  padding: 10px 18px;
+  border-bottom: 1px solid #34495b;
+  white-space: nowrap;
+}
+.season-results thead th:first-child {
+  padding-left: 25px;
+}
+.season-results tbody td {
+  padding: 16px 18px;
+  border-bottom: 1px solid #293e50;
+  color: #aebfd0;
+}
+.season-results tbody th {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 16px 25px;
+  border-bottom: 1px solid #293e50;
+  font-weight: 500;
+  font-size: 12px;
+  min-width: 210px;
+}
+.season-results tbody th > span {
+  font:
+    600 23px "Barlow Condensed",
+    sans-serif;
+  color: #5f7c94;
+  min-width: 20px;
+}
+.season-results tbody th small {
+  display: block;
+  color: #7893ab;
+  font-size: 9px;
+  margin-top: 5px;
+}
+.season-results tbody tr:hover {
+  background: color-mix(in srgb, var(--team) 5%, transparent);
+}
+.season-results tbody td > b {
+  font:
+    600 23px "Barlow Condensed",
+    sans-serif;
+  color: #d7e7f4;
+}
+.season-results tbody td > .podium-result {
+  color: var(--team);
+}
+.season-results tbody .result-points {
+  font:
+    600 23px "Barlow Condensed",
+    sans-serif;
+  color: var(--team);
+}
+.results-note {
+  font-size: 10px;
+  line-height: 1.9;
+  color: #8da7bf;
+  padding: 10px 25px 22px;
+}
+.profile-car {
+  margin-top: 22px;
+  padding: 25px;
+  overflow: hidden;
+}
+.profile-car h2 {
+  font:
+    600 30px "Barlow Condensed",
+    sans-serif;
+  margin: 14px 0;
+}
+.profile-car .paddock-car {
+  height: 150px;
+  width: 100%;
+  margin: 0;
+}
+.profile-car .text-link {
+  font-size: 10px;
+  margin-top: 15px;
+}
+.profile-switcher {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 30px 0 10px;
+}
+.profile-switcher label {
+  display: grid;
+  gap: 10px;
+  min-width: 0;
+  max-width: 65%;
+}
+.profile-switcher select {
+  border: 1px solid #344b60;
+  border-radius: 6px;
+  background: #142230;
+  color: #d5e4f2;
+  padding: 12px;
+  font:
+    13px Barlow,
+    sans-serif;
+  max-width: 100%;
+}
+.driver-not-found {
+  min-height: 70vh;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 25px;
+}
+.driver-not-found h1 {
+  font-size: clamp(35px, 7vw, 65px);
+}
+.driver-not-found p {
+  color: #9db2c7;
+}
+.driver-not-found .primary {
+  display: inline-flex;
+  text-decoration: none;
+}
+.weekend-schedule {
+  margin: 25px 0 30px;
+  overflow: hidden;
+}
+.schedule-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 25px;
+  padding: 28px 30px;
+}
+.schedule-header .eyebrow {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  color: #86a9c6;
+  font-size: 9px;
+}
+.schedule-header h2 {
+  font:
+    600 36px "Barlow Condensed",
+    sans-serif;
+  margin: 12px 0;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+.schedule-header h2 > span {
+  font:
+    10px Barlow,
+    sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #ffb271;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 9px;
+  border: 1px solid #ff9d4333;
+  border-radius: 4px;
+  background: #ff9d4309;
+}
+.schedule-header p {
+  font-size: 12px;
+  color: #8aa4ba;
+  margin: 0;
+}
+.schedule-settings {
+  display: flex;
+  gap: 18px;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+.schedule-settings label {
+  display: grid;
+  gap: 8px;
+}
+.schedule-settings label > span {
+  font-size: 9px;
+  color: #8da6bc;
+}
+.schedule-settings select {
+  min-height: 42px;
+  border: 1px solid #354b5f;
+  background: #101b26;
+  border-radius: 5px;
+  color: #d2e0ed;
+  font:
+    12px Barlow,
+    sans-serif;
+  padding: 9px 12px;
+  max-width: 220px;
+}
+.schedule-settings .race-select {
+  gap: 8px;
+  display: grid;
+  align-items: initial;
+}
+.schedule-settings .race-select select {
+  min-width: 0;
+}
+.schedule-pulse {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  background: linear-gradient(100deg, #19322d99, #152533);
+  padding: 19px 30px;
+  border-block: 1px solid #324b52;
+}
+.schedule-pulse > div:first-of-type {
+  display: grid;
+  gap: 5px;
+}
+.schedule-pulse small {
+  font-size: 8px;
+  letter-spacing: 1.5px;
+  color: #7fbcaa;
+}
+.schedule-pulse strong {
+  font:
+    600 24px "Barlow Condensed",
+    sans-serif;
+  color: #d9f7ee;
+}
+.session-countdown {
+  margin-left: auto;
+  font:
+    500 24px "Barlow Condensed",
+    sans-serif;
+  color: #88e2c6;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.schedule-running {
+  font-size: 9px;
+  color: #80d4b7;
+  margin-left: auto;
+}
+.schedule-days {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  padding: 25px 30px;
+}
+.schedule-day h3 {
+  font-size: 11px;
+  font-weight: 500;
+  text-transform: capitalize;
+  color: #9eb6ca;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin: 0 0 14px;
+  padding-bottom: 13px;
+  border-bottom: 1px solid #344759;
+}
+.session-row {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  position: relative;
+  isolation: isolate;
+  padding: 16px 12px;
+  border: 1px solid #2d4051;
+  border-left: 2px solid var(--session-color);
+  border-radius: 6px;
+  margin: 10px 0;
+  background: #111d29;
+  --session-color: #89a8c3;
+}
+.session-sprint {
+  --session-color: #ffb16e;
+}
+.session-qualifying {
+  --session-color: #bca2ff;
+}
+.session-race {
+  --session-color: #ff6259;
+}
+.session-row.next-session {
+  background: linear-gradient(
+    105deg,
+    color-mix(in srgb, var(--session-color) 10%, #111d29),
+    #111d29
+  );
+  border-color: color-mix(in srgb, var(--session-color) 40%, #2d4051);
+}
+.session-code {
+  font:
+    700 12px "Barlow Condensed",
+    sans-serif;
+  letter-spacing: 0.5px;
+  color: var(--session-color);
+  min-width: 32px;
+}
+.session-row > div {
+  flex: 1;
+  min-width: 0;
+}
+.session-row h4 {
+  font-size: 12px;
+  font-weight: 600;
+  margin: 0 0 6px;
+}
+.session-row small {
+  font-size: 8px;
+  color: #87a0b6;
+  line-height: 1.6;
+  display: block;
+}
+.session-row time {
+  font:
+    600 24px "Barlow Condensed",
+    sans-serif;
+  text-align: right;
+  white-space: nowrap;
+}
+.session-row time small {
+  font:
+    10px Barlow,
+    sans-serif;
+  margin-top: 5px;
+  color: #7895ad;
+}
+.session-row.past {
+  opacity: 0.65;
+}
+.schedule-deadline {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin: 0 30px 23px;
+  padding: 16px 18px;
+  background: #ff635908;
+  border: 1px solid #ff635929;
+  border-radius: 6px;
+  color: #ff9e97;
+}
+.schedule-deadline svg {
+  flex-shrink: 0;
+}
+.schedule-deadline strong {
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.7;
+}
+.schedule-deadline span {
+  display: block;
+  color: #91a8be;
+  font-size: 10px;
+  margin-top: 4px;
+  line-height: 1.7;
+}
+.schedule-source {
+  display: flex;
+  gap: 15px;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  border-top: 1px solid #2b3e4f;
+  color: #7896b0;
+  font-size: 9px;
+  line-height: 1.8;
+}
+.schedule-source > span,
+.schedule-source > a {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+.schedule-source > a {
+  color: #a7c0d5;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+.profile-hero > .driver-portrait {
+  animation: portrait-in 0.8s ease-out;
+}
+.schedule-pulse .live-dot {
+  background: #7adcc0;
+}
+.next-session:after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    110deg,
+    transparent 35%,
+    #ffffff07 50%,
+    transparent 65%
+  );
+  animation: session-sweep 8s ease-in-out infinite;
+  z-index: -1;
+}
+.desktop-nav {
+  gap: 15px;
+}
+.desktop-nav > button {
+  font-size: 12px;
+  white-space: nowrap;
+}
+@keyframes portrait-in {
+  from {
+    opacity: 0;
+    transform: translateX(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+@keyframes session-sweep {
+  0%,
+  65% {
+    opacity: 0;
+    transform: translateX(-30%);
+  }
+  75% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translateX(30%);
+  }
+}
+@media (max-width: 1100px) {
+  .schedule-days {
+    gap: 12px;
+    padding: 20px;
+  }
+  .schedule-header {
+    padding: 25px;
+  }
+  .schedule-settings {
+    gap: 10px;
+  }
+  .session-row {
+    padding: 15px 8px;
+    gap: 8px;
+  }
+  .session-row h4 {
+    font-size: 11px;
+  }
+  .session-row time {
+    font-size: 21px;
+  }
+  .session-code {
+    min-width: 25px;
+  }
+  .profile-content {
+    grid-template-columns: 1.3fr 1fr;
+    gap: 18px;
+  }
+  .profile-hero-copy {
+    padding: 35px;
+  }
+  .profile-hero h1 {
+    font-size: 78px;
+  }
+  .profile-standing {
+    max-width: 320px;
+  }
+  .driver-card {
+    min-height: 260px;
+  }
+  .desktop-nav {
+    gap: 18px;
+    overflow-x: auto;
+  }
+  .desktop-nav > button {
+    flex-shrink: 0;
+  }
+  .desktop-nav .share-button {
+    margin-left: auto;
+  }
+}
+@media (max-width: 800px) {
+  .schedule-header {
+    flex-direction: column;
+    gap: 20px;
+  }
+  .schedule-settings {
+    justify-content: flex-start;
+    width: 100%;
+  }
+  .schedule-settings > label {
+    flex: 1;
+  }
+  .schedule-settings select {
+    width: 100%;
+    max-width: 100%;
+  }
+  .schedule-days {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+  .schedule-day {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px 14px;
+  }
+  .schedule-day h3 {
+    grid-column: 1/-1;
+    margin-bottom: 0;
+  }
+  .session-row {
+    margin: 0;
+  }
+  .profile-content {
+    grid-template-columns: 1fr;
+  }
+  .profile-content > aside {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+    align-items: start;
+  }
+  .profile-car {
+    margin: 0;
+  }
+  .profile-hero-copy {
+    width: 70%;
+  }
+  .profile-hero h1 {
+    font-size: 65px;
+  }
+  .profile-standing {
+    max-width: 300px;
+  }
+  .driver-card-name {
+    margin-top: 85px;
+  }
+  .driver-card > .driver-portrait {
+    right: -5%;
+    width: 80%;
+  }
+  .team-card .real-car {
+    height: 160px;
+  }
+}
+@media (max-width: 600px) {
+  .driver-card {
+    min-height: 250px;
+  }
+  .driver-card > .driver-portrait {
+    right: -25%;
+    width: 110%;
+    height: 90%;
+    bottom: 30px;
+    opacity: 0.8;
+  }
+  .driver-card-number {
+    font-size: 80px;
+    top: 58px;
+    right: 6px;
+  }
+  .driver-card-name {
+    margin-top: 83px;
+  }
+  .driver-card-name strong {
+    font-size: 25px;
+  }
+  .driver-card-name small {
+    font-size: 10px;
+  }
+  .team-card .real-car {
+    height: 170px;
+  }
+  .schedule-header {
+    padding: 23px 18px;
+  }
+  .schedule-header h2 {
+    font-size: 31px;
+    gap: 10px;
+  }
+  .schedule-header h2 > span {
+    font-size: 8px;
+  }
+  .schedule-header .eyebrow {
+    font-size: 8px;
+    letter-spacing: 1.3px;
+  }
+  .schedule-header p {
+    font-size: 10px;
+  }
+  .schedule-settings {
+    gap: 12px;
+  }
+  .schedule-settings > label {
+    flex: 1 1 100%;
+  }
+  .schedule-pulse {
+    padding: 17px 18px;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .schedule-pulse strong {
+    font-size: 22px;
+  }
+  .schedule-pulse small {
+    font-size: 7px;
+  }
+  .session-countdown {
+    font-size: 21px;
+    gap: 6px;
+  }
+  .schedule-days {
+    padding: 22px 18px;
+    gap: 25px;
+  }
+  .schedule-day {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  .schedule-day h3 {
+    font-size: 11px;
+    margin-bottom: 4px;
+  }
+  .session-row {
+    padding: 17px 13px;
+    gap: 13px;
+  }
+  .session-code {
+    min-width: 40px;
+    font-size: 14px;
+  }
+  .session-row h4 {
+    font-size: 13px;
+  }
+  .session-row time {
+    font-size: 28px;
+  }
+  .session-row small {
+    font-size: 9px;
+  }
+  .schedule-deadline {
+    margin: 0 18px 20px;
+    padding: 14px;
+    align-items: flex-start;
+  }
+  .schedule-deadline strong {
+    font-size: 11px;
+  }
+  .schedule-deadline span {
+    font-size: 9px;
+  }
+  .schedule-source {
+    padding: 16px 18px;
+    flex-direction: column;
+    align-items: flex-start;
+    font-size: 8px;
+    gap: 9px;
+  }
+  .driver-page .topbar {
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .driver-page .topbar > .outline {
+    font-size: 10px;
+    padding: 10px;
+  }
+  .driver-page main {
+    padding-top: 18px;
+  }
+  .driver-breadcrumb {
+    font-size: 9px;
+    gap: 8px;
+    margin-bottom: 18px;
+  }
+  .profile-hero {
+    min-height: 520px;
+  }
+  .profile-hero-copy {
+    padding: 25px 20px;
+    width: 100%;
+    height: 520px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .profile-hero .eyebrow {
+    font-size: 8px;
+    letter-spacing: 1.1px;
+  }
+  .profile-team {
+    font-size: 10px;
+    margin-top: 27px;
+  }
+  .profile-hero h1 {
+    font-size: 60px;
+    margin: 15px 0;
+  }
+  .profile-hero h1 small {
+    font-size: 19px;
+    max-width: 70%;
+  }
+  .profile-hero-copy > p {
+    font-size: 10px;
+    max-width: 57%;
+  }
+  .profile-hero > .driver-portrait {
+    width: 95%;
+    height: 75%;
+    right: -28%;
+    opacity: 0.9;
+    mask-image:
+      linear-gradient(90deg, transparent, #000 35%),
+      linear-gradient(#000 60%, transparent);
+    mask-composite: intersect;
+  }
+  .profile-number {
+    font-size: 220px;
+    top: 140px;
+    right: 0;
+  }
+  .profile-standing {
+    margin-top: auto;
+    max-width: none;
+    width: 100%;
+    padding-top: 20px;
+    border-top: 1px solid #ffffff20;
+    text-shadow: 0 2px 15px #000;
+  }
+  .profile-standing > strong {
+    font-size: 40px;
+  }
+  .profile-standing > span {
+    font-size: 10px;
+  }
+  .profile-standing > span > b {
+    font-size: 26px;
+  }
+  .portrait-credit {
+    bottom: 103px;
+    right: 10px;
+    font-size: 8px;
+  }
+  .profile-toolbar {
+    gap: 8px;
+    align-items: flex-start;
+    margin: 18px 0;
+  }
+  .profile-toolbar .data-provenance {
+    font-size: 8px;
+  }
+  .profile-toolbar button {
+    font-size: 0;
+    padding: 11px;
+    gap: 0;
+  }
+  .profile-toolbar button svg {
+    width: 15px;
+  }
+  .profile-content {
+    margin-top: 18px;
+    gap: 18px;
+  }
+  .profile-content > aside {
+    display: block;
+  }
+  .profile-car {
+    margin-top: 18px;
+  }
+  .season-results .panel-title h2 {
+    font-size: 27px;
+  }
+  .season-results th {
+    font-size: 8px;
+  }
+  .season-results thead th {
+    padding: 10px;
+    font-size: 7px;
+  }
+  .season-results thead th:first-child {
+    padding-left: 15px;
+  }
+  .season-results tbody th {
+    padding: 15px;
+    min-width: 175px;
+    font-size: 11px;
+    gap: 9px;
+  }
+  .season-results tbody td {
+    padding: 15px 10px;
+    font-size: 10px;
+  }
+  .season-results tbody td > b,
+  .season-results tbody .result-points {
+    font-size: 22px;
+  }
+  .season-results tbody th small {
+    font-size: 8px;
+  }
+  .season-results tbody th > span {
+    font-size: 20px;
+  }
+  .results-note {
+    padding: 10px 17px 20px;
+    font-size: 9px;
+  }
+  .profile-switcher {
+    gap: 15px;
+    align-items: stretch;
+    flex-direction: column;
+  }
+  .profile-switcher label {
+    max-width: none;
+  }
+  .profile-switcher .outline {
+    justify-content: center;
+  }
+  .driver-page footer {
+    padding-bottom: 30px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .profile-hero > .driver-portrait,
+  .next-session:after {
+    animation: none !important;
+  }
+  .driver-card:hover > .driver-portrait {
+    transform: none;
+  }
+  .driver-card > .driver-portrait {
+    transition: none;
+  }
+}

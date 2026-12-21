@@ -1,0 +1,3319 @@
+{
+  "austria": {
+    "count": 10,
+    "corners": [
+      {
+        "number": 1,
+        "name": "Niki Lauda Turn",
+        "sources": [
+          "https://www.redbullring.com/en/events-tickets/formula-1/formula-1-circuit/"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 2,
+        "name": "Münzer Turn",
+        "sources": [
+          "https://www.redbullring.com/en/events-tickets/formula-1/formula-1-circuit/"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 3,
+        "name": "Interwetten Turn",
+        "sources": [
+          "https://www.redbullring.com/en/events-tickets/formula-1/formula-1-circuit/"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 4,
+        "name": "Rauch Turn",
+        "sources": [
+          "https://www.redbullring.com/en/events-tickets/formula-1/formula-1-circuit/"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 5,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 6,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 7,
+        "name": "Graz Turn",
+        "sources": [
+          "https://www.redbullring.com/en/events-tickets/formula-1/formula-1-circuit/"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 8,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 9,
+        "name": "Jochen Rindt Turn",
+        "sources": [
+          "https://www.redbullring.com/en/events-tickets/formula-1/formula-1-circuit/"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 10,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      }
+    ],
+    "complexes": [],
+    "notes": "A jelenlegi hivatalos pályaleírás hat kanyart nevez meg; T5, T6, T8, T10 számozott. A korábbi Remus, Schlossgold, Wurth, Red Bull Mobile nem kerültek aktuális hivatalos névként be.",
+    "sources": [
+      "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-red-bull-ring.76j6twpa7Be26Prj6fO90F"
+    ]
+  },
+  "great-britain": {
+    "count": 18,
+    "corners": [
+      {
+        "number": 1,
+        "name": "Abbey",
+        "sources": [
+          "https://www.formula1.com/en/latest/article/explained-how-every-silverstone-corner-got-its-name.idMlxFC2gfN2ApcPmifxN"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 2,
+        "name": "Farm",
+        "sources": [
+          "https://www.formula1.com/en/latest/article/explained-how-every-silverstone-corner-got-its-name.idMlxFC2gfN2ApcPmifxN"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 3,
+        "name": "Village",
+        "sources": [
+          "https://www.formula1.com/en/latest/article/explained-how-every-silverstone-corner-got-its-name.idMlxFC2gfN2ApcPmifxN"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 4,
+        "name": "The Loop",
+        "sources": [
+          "https://www.formula1.com/en/latest/article/explained-how-every-silverstone-corner-got-its-name.idMlxFC2gfN2ApcPmifxN"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 5,
+        "name": "Aintree",
+        "sources": [
+          "https://www.formula1.com/en/latest/article/explained-how-every-silverstone-corner-got-its-name.idMlxFC2gfN2ApcPmifxN"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 6,
+        "name": "Brooklands",
+        "sources": [
+          "https://www.formula1.com/en/latest/article/explained-how-every-silverstone-corner-got-its-name.idMlxFC2gfN2ApcPmifxN"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 7,
+        "name": "Luffield",
+        "sources": [
+          "https://www.formula1.com/en/latest/article/explained-how-every-silverstone-corner-got-its-name.idMlxFC2gfN2ApcPmifxN"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 8,
+        "name": "Woodcote",
+        "sources": [
+          "https://www.formula1.com/en/latest/article/explained-how-every-silverstone-corner-got-its-name.idMlxFC2gfN2ApcPmifxN"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 9,
+        "name": "Copse",
+        "sources": [
+          "https://www.formula1.com/en/latest/article/explained-how-every-silverstone-corner-got-its-name.idMlxFC2gfN2ApcPmifxN"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 10,
+        "name": "Maggotts",
+        "sources": [
+          "https://www.formula1.com/en/latest/article/explained-how-every-silverstone-corner-got-its-name.idMlxFC2gfN2ApcPmifxN"
+        ],
+        "complexes": [
+          "Maggotts",
+          "Maggotts, Becketts and Chapel"
+        ]
+      },
+      {
+        "number": 11,
+        "name": "Maggotts",
+        "sources": [
+          "https://www.formula1.com/en/latest/article/explained-how-every-silverstone-corner-got-its-name.idMlxFC2gfN2ApcPmifxN"
+        ],
+        "complexes": [
+          "Maggotts",
+          "Maggotts, Becketts and Chapel"
+        ]
+      },
+      {
+        "number": 12,
+        "name": "Becketts",
+        "sources": [
+          "https://www.formula1.com/en/latest/article/explained-how-every-silverstone-corner-got-its-name.idMlxFC2gfN2ApcPmifxN"
+        ],
+        "complexes": [
+          "Becketts",
+          "Maggotts, Becketts and Chapel"
+        ]
+      },
+      {
+        "number": 13,
+        "name": "Becketts",
+        "sources": [
+          "https://www.formula1.com/en/latest/article/explained-how-every-silverstone-corner-got-its-name.idMlxFC2gfN2ApcPmifxN"
+        ],
+        "complexes": [
+          "Becketts",
+          "Maggotts, Becketts and Chapel"
+        ]
+      },
+      {
+        "number": 14,
+        "name": "Chapel",
+        "sources": [
+          "https://www.formula1.com/en/latest/article/explained-how-every-silverstone-corner-got-its-name.idMlxFC2gfN2ApcPmifxN"
+        ],
+        "complexes": [
+          "Maggotts, Becketts and Chapel"
+        ]
+      },
+      {
+        "number": 15,
+        "name": "Stowe",
+        "sources": [
+          "https://www.formula1.com/en/latest/article/explained-how-every-silverstone-corner-got-its-name.idMlxFC2gfN2ApcPmifxN"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 16,
+        "name": "Vale",
+        "sources": [
+          "https://www.formula1.com/en/latest/article/explained-how-every-silverstone-corner-got-its-name.idMlxFC2gfN2ApcPmifxN"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 17,
+        "name": "Club",
+        "sources": [
+          "https://www.formula1.com/en/latest/article/explained-how-every-silverstone-corner-got-its-name.idMlxFC2gfN2ApcPmifxN"
+        ],
+        "complexes": [
+          "Club"
+        ]
+      },
+      {
+        "number": 18,
+        "name": "Club",
+        "sources": [
+          "https://www.formula1.com/en/latest/article/explained-how-every-silverstone-corner-got-its-name.idMlxFC2gfN2ApcPmifxN"
+        ],
+        "complexes": [
+          "Club"
+        ]
+      }
+    ],
+    "complexes": [
+      {
+        "name": "Maggotts",
+        "numbers": [
+          10,
+          11
+        ],
+        "sources": [
+          "https://www.formula1.com/en/latest/article/explained-how-every-silverstone-corner-got-its-name.idMlxFC2gfN2ApcPmifxN"
+        ]
+      },
+      {
+        "name": "Becketts",
+        "numbers": [
+          12,
+          13
+        ],
+        "sources": [
+          "https://www.formula1.com/en/latest/article/explained-how-every-silverstone-corner-got-its-name.idMlxFC2gfN2ApcPmifxN"
+        ]
+      },
+      {
+        "name": "Maggotts, Becketts and Chapel",
+        "numbers": [
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "sources": [
+          "https://www.formula1.com/en/latest/article/explained-how-every-silverstone-corner-got-its-name.idMlxFC2gfN2ApcPmifxN"
+        ]
+      },
+      {
+        "name": "Club",
+        "numbers": [
+          17,
+          18
+        ],
+        "sources": [
+          "https://www.formula1.com/en/latest/article/explained-how-every-silverstone-corner-got-its-name.idMlxFC2gfN2ApcPmifxN"
+        ]
+      }
+    ],
+    "notes": "A 2026 F1 magyarázó cikk T10–14-et közös szekvenciaként tárgyalja. A részletes kiosztást a hivatalos Silverstone/Escapade térkép és FIA F2 térkép támogatja. Hamilton, Wellington, Hangar egyenesek nevei nem kanyarnevek.",
+    "sources": [
+      "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-silverstone-2026.5Sl0O8g393enBWVIkjRzOr"
+    ]
+  },
+  "belgium": {
+    "count": 19,
+    "corners": [
+      {
+        "number": 1,
+        "name": "La Source",
+        "sources": [
+          "https://www.formula1.com/en/latest/article/explained-how-every-corner-at-the-circuit-de-spa-francorchamps-got-its-name.1o6cyXf5F6q9VFFcgMqTqs.1o6cyXf5F6q9VFFcgMqTqs"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 2,
+        "name": "Eau Rouge",
+        "sources": [
+          "https://www.formula1.com/en/latest/article/explained-how-every-corner-at-the-circuit-de-spa-francorchamps-got-its-name.1o6cyXf5F6q9VFFcgMqTqs.1o6cyXf5F6q9VFFcgMqTqs"
+        ],
+        "complexes": [
+          "Le Raidillon de l'Eau Rouge"
+        ]
+      },
+      {
+        "number": 3,
+        "name": "Raidillon",
+        "sources": [
+          "https://www.formula1.com/en/latest/article/explained-how-every-corner-at-the-circuit-de-spa-francorchamps-got-its-name.1o6cyXf5F6q9VFFcgMqTqs.1o6cyXf5F6q9VFFcgMqTqs"
+        ],
+        "complexes": [
+          "Le Raidillon de l'Eau Rouge"
+        ]
+      },
+      {
+        "number": 4,
+        "name": "Raidillon",
+        "sources": [
+          "https://www.formula1.com/en/latest/article/explained-how-every-corner-at-the-circuit-de-spa-francorchamps-got-its-name.1o6cyXf5F6q9VFFcgMqTqs.1o6cyXf5F6q9VFFcgMqTqs"
+        ],
+        "complexes": [
+          "Le Raidillon de l'Eau Rouge"
+        ]
+      },
+      {
+        "number": 5,
+        "name": "Les Combes",
+        "sources": [
+          "https://www.formula1.com/en/latest/article/explained-how-every-corner-at-the-circuit-de-spa-francorchamps-got-its-name.1o6cyXf5F6q9VFFcgMqTqs.1o6cyXf5F6q9VFFcgMqTqs"
+        ],
+        "complexes": [
+          "Les Combes"
+        ]
+      },
+      {
+        "number": 6,
+        "name": "Les Combes",
+        "sources": [
+          "https://www.formula1.com/en/latest/article/explained-how-every-corner-at-the-circuit-de-spa-francorchamps-got-its-name.1o6cyXf5F6q9VFFcgMqTqs.1o6cyXf5F6q9VFFcgMqTqs"
+        ],
+        "complexes": [
+          "Les Combes"
+        ]
+      },
+      {
+        "number": 7,
+        "name": "Malmedy",
+        "sources": [
+          "https://www.formula1.com/en/latest/article/explained-how-every-corner-at-the-circuit-de-spa-francorchamps-got-its-name.1o6cyXf5F6q9VFFcgMqTqs.1o6cyXf5F6q9VFFcgMqTqs"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 8,
+        "name": "Bruxelles",
+        "sources": [
+          "https://www.formula1.com/en/latest/article/explained-how-every-corner-at-the-circuit-de-spa-francorchamps-got-its-name.1o6cyXf5F6q9VFFcgMqTqs.1o6cyXf5F6q9VFFcgMqTqs"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 9,
+        "name": "Jacky Ickx Curve",
+        "sources": [
+          "https://www.formula1.com/en/latest/article/explained-how-every-corner-at-the-circuit-de-spa-francorchamps-got-its-name.1o6cyXf5F6q9VFFcgMqTqs.1o6cyXf5F6q9VFFcgMqTqs"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 10,
+        "name": "Pouhon",
+        "sources": [
+          "https://www.formula1.com/en/latest/article/explained-how-every-corner-at-the-circuit-de-spa-francorchamps-got-its-name.1o6cyXf5F6q9VFFcgMqTqs.1o6cyXf5F6q9VFFcgMqTqs"
+        ],
+        "complexes": [
+          "Pouhon"
+        ]
+      },
+      {
+        "number": 11,
+        "name": "Pouhon",
+        "sources": [
+          "https://www.formula1.com/en/latest/article/explained-how-every-corner-at-the-circuit-de-spa-francorchamps-got-its-name.1o6cyXf5F6q9VFFcgMqTqs.1o6cyXf5F6q9VFFcgMqTqs"
+        ],
+        "complexes": [
+          "Pouhon"
+        ]
+      },
+      {
+        "number": 12,
+        "name": "Fagnes",
+        "sources": [
+          "https://www.formula1.com/en/latest/article/explained-how-every-corner-at-the-circuit-de-spa-francorchamps-got-its-name.1o6cyXf5F6q9VFFcgMqTqs.1o6cyXf5F6q9VFFcgMqTqs"
+        ],
+        "complexes": [
+          "Fagnes"
+        ]
+      },
+      {
+        "number": 13,
+        "name": "Fagnes",
+        "sources": [
+          "https://www.formula1.com/en/latest/article/explained-how-every-corner-at-the-circuit-de-spa-francorchamps-got-its-name.1o6cyXf5F6q9VFFcgMqTqs.1o6cyXf5F6q9VFFcgMqTqs"
+        ],
+        "complexes": [
+          "Fagnes"
+        ]
+      },
+      {
+        "number": 14,
+        "name": "Campus",
+        "sources": [
+          "https://www.formula1.com/en/latest/article/explained-how-every-corner-at-the-circuit-de-spa-francorchamps-got-its-name.1o6cyXf5F6q9VFFcgMqTqs.1o6cyXf5F6q9VFFcgMqTqs"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 15,
+        "name": "Curve Paul Frère",
+        "sources": [
+          "https://www.formula1.com/en/latest/article/explained-how-every-corner-at-the-circuit-de-spa-francorchamps-got-its-name.1o6cyXf5F6q9VFFcgMqTqs.1o6cyXf5F6q9VFFcgMqTqs"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 16,
+        "name": "Blanchimont",
+        "sources": [
+          "https://www.formula1.com/en/latest/article/explained-how-every-corner-at-the-circuit-de-spa-francorchamps-got-its-name.1o6cyXf5F6q9VFFcgMqTqs.1o6cyXf5F6q9VFFcgMqTqs"
+        ],
+        "complexes": [
+          "Blanchimont"
+        ]
+      },
+      {
+        "number": 17,
+        "name": "Blanchimont",
+        "sources": [
+          "https://www.formula1.com/en/latest/article/explained-how-every-corner-at-the-circuit-de-spa-francorchamps-got-its-name.1o6cyXf5F6q9VFFcgMqTqs.1o6cyXf5F6q9VFFcgMqTqs"
+        ],
+        "complexes": [
+          "Blanchimont"
+        ]
+      },
+      {
+        "number": 18,
+        "name": "Chicane",
+        "sources": [
+          "https://www.formula1.com/en/latest/article/explained-how-every-corner-at-the-circuit-de-spa-francorchamps-got-its-name.1o6cyXf5F6q9VFFcgMqTqs.1o6cyXf5F6q9VFFcgMqTqs"
+        ],
+        "complexes": [
+          "Chicane"
+        ]
+      },
+      {
+        "number": 19,
+        "name": "Chicane",
+        "sources": [
+          "https://www.formula1.com/en/latest/article/explained-how-every-corner-at-the-circuit-de-spa-francorchamps-got-its-name.1o6cyXf5F6q9VFFcgMqTqs.1o6cyXf5F6q9VFFcgMqTqs"
+        ],
+        "complexes": [
+          "Chicane"
+        ]
+      }
+    ],
+    "complexes": [
+      {
+        "name": "Le Raidillon de l'Eau Rouge",
+        "numbers": [
+          2,
+          3,
+          4
+        ],
+        "sources": [
+          "https://www.formula1.com/en/latest/article/explained-how-every-corner-at-the-circuit-de-spa-francorchamps-got-its-name.1o6cyXf5F6q9VFFcgMqTqs.1o6cyXf5F6q9VFFcgMqTqs"
+        ]
+      },
+      {
+        "name": "Les Combes",
+        "numbers": [
+          5,
+          6
+        ],
+        "sources": [
+          "https://www.formula1.com/en/latest/article/explained-how-every-corner-at-the-circuit-de-spa-francorchamps-got-its-name.1o6cyXf5F6q9VFFcgMqTqs.1o6cyXf5F6q9VFFcgMqTqs"
+        ]
+      },
+      {
+        "name": "Pouhon",
+        "numbers": [
+          10,
+          11
+        ],
+        "sources": [
+          "https://www.formula1.com/en/latest/article/explained-how-every-corner-at-the-circuit-de-spa-francorchamps-got-its-name.1o6cyXf5F6q9VFFcgMqTqs.1o6cyXf5F6q9VFFcgMqTqs"
+        ]
+      },
+      {
+        "name": "Fagnes",
+        "numbers": [
+          12,
+          13
+        ],
+        "sources": [
+          "https://www.formula1.com/en/latest/article/explained-how-every-corner-at-the-circuit-de-spa-francorchamps-got-its-name.1o6cyXf5F6q9VFFcgMqTqs.1o6cyXf5F6q9VFFcgMqTqs"
+        ]
+      },
+      {
+        "name": "Blanchimont",
+        "numbers": [
+          16,
+          17
+        ],
+        "sources": [
+          "https://www.formula1.com/en/latest/article/explained-how-every-corner-at-the-circuit-de-spa-francorchamps-got-its-name.1o6cyXf5F6q9VFFcgMqTqs.1o6cyXf5F6q9VFFcgMqTqs"
+        ]
+      },
+      {
+        "name": "Chicane",
+        "numbers": [
+          18,
+          19
+        ],
+        "sources": [
+          "https://www.formula1.com/en/latest/article/explained-how-every-corner-at-the-circuit-de-spa-francorchamps-got-its-name.1o6cyXf5F6q9VFFcgMqTqs.1o6cyXf5F6q9VFFcgMqTqs"
+        ]
+      }
+    ],
+    "notes": "A friss 2026 F1 cikk az elsődleges névforrás. A circuit 2018-as cikke még Speaker Corner-t használ T9-re; a friss F1 forrás Jacky Ickx nevet ad. A circuit Chicane, F1 Bus Stop címet használ T18–19-re; az adatban Chicane és Bus Stop alias szerepel.",
+    "sources": [
+      "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-circuit-de-spa-francorchamps.pC5N3J3W9LEj8REFvU6FX"
+    ]
+  },
+  "hungary": {
+    "count": 14,
+    "corners": [
+      {
+        "number": 1,
+        "name": "Piquet",
+        "sources": [
+          "https://hungaroring.hu/site/hu/media/hirek/nevet-kaptak-a-hungaroring-kanyarjai"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 2,
+        "name": "Hamilton",
+        "sources": [
+          "https://hungaroring.hu/site/hu/media/hirek/nevet-kaptak-a-hungaroring-kanyarjai"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 3,
+        "name": "Forrás",
+        "sources": [
+          "https://hungaroring.hu/site/hu/media/hirek/nevet-kaptak-a-hungaroring-kanyarjai"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 4,
+        "name": "Mansell",
+        "sources": [
+          "https://hungaroring.hu/site/hu/media/hirek/nevet-kaptak-a-hungaroring-kanyarjai"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 5,
+        "name": "Mogyoród",
+        "sources": [
+          "https://hungaroring.hu/site/hu/media/hirek/nevet-kaptak-a-hungaroring-kanyarjai"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 6,
+        "name": "Driving Center",
+        "sources": [
+          "https://hungaroring.hu/site/hu/media/hirek/nevet-kaptak-a-hungaroring-kanyarjai"
+        ],
+        "complexes": [
+          "Driving Center"
+        ]
+      },
+      {
+        "number": 7,
+        "name": "Driving Center",
+        "sources": [
+          "https://hungaroring.hu/site/hu/media/hirek/nevet-kaptak-a-hungaroring-kanyarjai"
+        ],
+        "complexes": [
+          "Driving Center"
+        ]
+      },
+      {
+        "number": 8,
+        "name": "Buda/Pest",
+        "sources": [
+          "https://hungaroring.hu/site/hu/media/hirek/nevet-kaptak-a-hungaroring-kanyarjai"
+        ],
+        "complexes": [
+          "Buda/Pest"
+        ]
+      },
+      {
+        "number": 9,
+        "name": "Buda/Pest",
+        "sources": [
+          "https://hungaroring.hu/site/hu/media/hirek/nevet-kaptak-a-hungaroring-kanyarjai"
+        ],
+        "complexes": [
+          "Buda/Pest"
+        ]
+      },
+      {
+        "number": 10,
+        "name": "Duna",
+        "sources": [
+          "https://hungaroring.hu/site/hu/media/hirek/nevet-kaptak-a-hungaroring-kanyarjai"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 11,
+        "name": "Alesi",
+        "sources": [
+          "https://hungaroring.hu/site/hu/media/hirek/nevet-kaptak-a-hungaroring-kanyarjai"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 12,
+        "name": "Schumacher",
+        "sources": [
+          "https://hungaroring.hu/site/hu/media/hirek/nevet-kaptak-a-hungaroring-kanyarjai"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 13,
+        "name": "Senna",
+        "sources": [
+          "https://hungaroring.hu/site/hu/media/hirek/nevet-kaptak-a-hungaroring-kanyarjai"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 14,
+        "name": "Szisz",
+        "sources": [
+          "https://hungaroring.hu/site/hu/media/hirek/nevet-kaptak-a-hungaroring-kanyarjai"
+        ],
+        "complexes": []
+      }
+    ],
+    "complexes": [
+      {
+        "name": "Driving Center",
+        "numbers": [
+          6,
+          7
+        ],
+        "sources": [
+          "https://hungaroring.hu/site/hu/media/hirek/nevet-kaptak-a-hungaroring-kanyarjai"
+        ]
+      },
+      {
+        "name": "Buda/Pest",
+        "numbers": [
+          8,
+          9
+        ],
+        "sources": [
+          "https://hungaroring.hu/site/hu/media/hirek/nevet-kaptak-a-hungaroring-kanyarjai"
+        ]
+      }
+    ],
+    "notes": "Hivatalosan 2026-07-24-én elnevezett kanyarok. A magyar pályaoldal szerint T3 Forrás/Spring, T10 Duna/Danube. Buda/Pest a teljes T8–9 kombináció hivatalos neve; nincs külön, igazolt Buda=T8 és Pest=T9 kiosztás a szövegben.",
+    "sources": [
+      "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-hungaroring.4ddtLbzLWLRjli7Y793jqh"
+    ]
+  },
+  "netherlands": {
+    "count": 14,
+    "corners": [
+      {
+        "number": 1,
+        "name": "Tarzanbocht",
+        "sources": [
+          "https://www.circuitzandvoort.nl/en/corners/"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 2,
+        "name": "Gerlachbocht",
+        "sources": [
+          "https://www.circuitzandvoort.nl/en/corners/"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 3,
+        "name": "Hugenholtzbocht",
+        "sources": [
+          "https://www.circuitzandvoort.nl/en/corners/"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 4,
+        "name": "Hunserug",
+        "sources": [
+          "https://www.circuitzandvoort.nl/en/corners/"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 5,
+        "name": "Slotemakerbocht",
+        "sources": [
+          "https://www.circuitzandvoort.nl/en/corners/"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 6,
+        "name": "Scheivlak",
+        "sources": [
+          "https://www.circuitzandvoort.nl/en/corners/"
+        ],
+        "complexes": [
+          "Scheivlak"
+        ]
+      },
+      {
+        "number": 7,
+        "name": "Scheivlak",
+        "sources": [
+          "https://www.circuitzandvoort.nl/en/corners/"
+        ],
+        "complexes": [
+          "Scheivlak"
+        ]
+      },
+      {
+        "number": 8,
+        "name": "Mastersbocht",
+        "sources": [
+          "https://www.circuitzandvoort.nl/en/corners/"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 9,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 10,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 11,
+        "name": "Hans Ernst Chicane",
+        "sources": [
+          "https://www.circuitzandvoort.nl/en/corners/"
+        ],
+        "complexes": [
+          "Hans Ernst Chicane"
+        ]
+      },
+      {
+        "number": 12,
+        "name": "Hans Ernst Chicane",
+        "sources": [
+          "https://www.circuitzandvoort.nl/en/corners/"
+        ],
+        "complexes": [
+          "Hans Ernst Chicane"
+        ]
+      },
+      {
+        "number": 13,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 14,
+        "name": "Arie Luyendykbocht",
+        "sources": [
+          "https://www.circuitzandvoort.nl/en/corners/"
+        ],
+        "complexes": []
+      }
+    ],
+    "complexes": [
+      {
+        "name": "Scheivlak",
+        "numbers": [
+          6,
+          7
+        ],
+        "sources": [
+          "https://www.circuitzandvoort.nl/en/corners/"
+        ]
+      },
+      {
+        "name": "Hans Ernst Chicane",
+        "numbers": [
+          11,
+          12
+        ],
+        "sources": [
+          "https://www.circuitzandvoort.nl/en/corners/"
+        ]
+      }
+    ],
+    "notes": "Az aktuális hivatalos névlista T9, T10 és T13 esetében csak számot használ. Renault, Vodafone, CM.com, Kumho történeti/szponzori megnevezéseket és képfájlokból származó neveket nem emeltem aktuális hivatalos névvé. T6–7 együtt Scheivlak.",
+    "sources": [
+      "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-circuit-zandvoort.3yxmn4LiWkbNTKpad7IRSo.3yxmn4LiWkbNTKpad7IRSo"
+    ]
+  },
+  "italy": {
+    "count": 11,
+    "corners": [
+      {
+        "number": 1,
+        "name": "Prima Variante",
+        "sources": [
+          "https://www.monzanet.it/tracciato-pista-monza/"
+        ],
+        "complexes": [
+          "Prima Variante"
+        ]
+      },
+      {
+        "number": 2,
+        "name": "Prima Variante",
+        "sources": [
+          "https://www.monzanet.it/tracciato-pista-monza/"
+        ],
+        "complexes": [
+          "Prima Variante"
+        ]
+      },
+      {
+        "number": 3,
+        "name": "Curva Biassono",
+        "sources": [
+          "https://www.monzanet.it/tracciato-pista-monza/"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 4,
+        "name": "Variante della Roggia",
+        "sources": [
+          "https://www.monzanet.it/tracciato-pista-monza/"
+        ],
+        "complexes": [
+          "Variante della Roggia"
+        ]
+      },
+      {
+        "number": 5,
+        "name": "Variante della Roggia",
+        "sources": [
+          "https://www.monzanet.it/tracciato-pista-monza/"
+        ],
+        "complexes": [
+          "Variante della Roggia"
+        ]
+      },
+      {
+        "number": 6,
+        "name": "Prima Curva di Lesmo",
+        "sources": [
+          "https://www.monzanet.it/tracciato-pista-monza/"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 7,
+        "name": "Seconda Curva di Lesmo",
+        "sources": [
+          "https://www.monzanet.it/tracciato-pista-monza/"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 8,
+        "name": "Variante Ascari",
+        "sources": [
+          "https://www.monzanet.it/tracciato-pista-monza/"
+        ],
+        "complexes": [
+          "Variante Ascari"
+        ]
+      },
+      {
+        "number": 9,
+        "name": "Variante Ascari",
+        "sources": [
+          "https://www.monzanet.it/tracciato-pista-monza/"
+        ],
+        "complexes": [
+          "Variante Ascari"
+        ]
+      },
+      {
+        "number": 10,
+        "name": "Variante Ascari",
+        "sources": [
+          "https://www.monzanet.it/tracciato-pista-monza/"
+        ],
+        "complexes": [
+          "Variante Ascari"
+        ]
+      },
+      {
+        "number": 11,
+        "name": "Curva Alboreto",
+        "sources": [
+          "https://www.monzanet.it/tracciato-pista-monza/"
+        ],
+        "complexes": []
+      }
+    ],
+    "complexes": [
+      {
+        "name": "Prima Variante",
+        "numbers": [
+          1,
+          2
+        ],
+        "sources": [
+          "https://www.monzanet.it/tracciato-pista-monza/"
+        ]
+      },
+      {
+        "name": "Variante della Roggia",
+        "numbers": [
+          4,
+          5
+        ],
+        "sources": [
+          "https://www.monzanet.it/tracciato-pista-monza/"
+        ]
+      },
+      {
+        "name": "Variante Ascari",
+        "numbers": [
+          8,
+          9,
+          10
+        ],
+        "sources": [
+          "https://www.monzanet.it/tracciato-pista-monza/"
+        ]
+      }
+    ],
+    "notes": "A F1 számozás T1–11; a Monza oldal a kanyarokat névvel és lap sorrendben ismerteti. A Curva del Serraglio enyhe bal törésként szerepel, de a jelenlegi F1 térkép nem ad neki külön T-számot, ezért nem kap önálló sort. Az utolsó kanyar hivatalosan Alboreto, Parabolica alias.",
+    "sources": [
+      "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-autodromo-nazionale-monza.51PKqBRlxNs0fzLWQzsnd0"
+    ]
+  },
+  "spain": {
+    "count": 22,
+    "corners": [
+      {
+        "number": 1,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 2,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 3,
+        "name": "Hortaleza",
+        "sources": [
+          "https://www.madring.com/circuito"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 4,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 5,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 6,
+        "name": null,
+        "sources": [],
+        "complexes": [
+          "Subida de las Cárcavas"
+        ]
+      },
+      {
+        "number": 7,
+        "name": null,
+        "sources": [],
+        "complexes": [
+          "Subida de las Cárcavas"
+        ]
+      },
+      {
+        "number": 8,
+        "name": "El Búnker",
+        "sources": [
+          "https://www.madring.com/circuito"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 9,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 10,
+        "name": "La Chicane",
+        "sources": [
+          "https://www.madring.com/circuito"
+        ],
+        "complexes": [
+          "La Chicane"
+        ]
+      },
+      {
+        "number": 11,
+        "name": "La Chicane",
+        "sources": [
+          "https://www.madring.com/circuito"
+        ],
+        "complexes": [
+          "La Chicane"
+        ]
+      },
+      {
+        "number": 12,
+        "name": "La Monumental",
+        "sources": [
+          "https://www.madring.com/circuito"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 13,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 14,
+        "name": "Las Enlazadas de Valdebebas",
+        "sources": [
+          "https://www.madring.com/circuito"
+        ],
+        "complexes": [
+          "Las Enlazadas de Valdebebas"
+        ]
+      },
+      {
+        "number": 15,
+        "name": "Las Enlazadas de Valdebebas",
+        "sources": [
+          "https://www.madring.com/circuito"
+        ],
+        "complexes": [
+          "Las Enlazadas de Valdebebas"
+        ]
+      },
+      {
+        "number": 16,
+        "name": "Las Enlazadas de Valdebebas",
+        "sources": [
+          "https://www.madring.com/circuito"
+        ],
+        "complexes": [
+          "Las Enlazadas de Valdebebas"
+        ]
+      },
+      {
+        "number": 17,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 18,
+        "name": "Norte",
+        "sources": [
+          "https://www.madring.com/circuito"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 19,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 20,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 21,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 22,
+        "name": "El Parque",
+        "sources": [
+          "https://www.madring.com/circuito"
+        ],
+        "complexes": []
+      }
+    ],
+    "complexes": [
+      {
+        "name": "Subida de las Cárcavas",
+        "numbers": [
+          6,
+          7
+        ],
+        "sources": [
+          "https://www.madring.com/circuito"
+        ]
+      },
+      {
+        "name": "La Chicane",
+        "numbers": [
+          10,
+          11
+        ],
+        "sources": [
+          "https://www.madring.com/circuito"
+        ]
+      },
+      {
+        "name": "Las Enlazadas de Valdebebas",
+        "numbers": [
+          14,
+          15,
+          16
+        ],
+        "sources": [
+          "https://www.madring.com/circuito"
+        ]
+      }
+    ],
+    "notes": "A 2026 F1 útmutató 22 kanyart igazol. A promoter oldal vezérlőgombjai között 5A és 20A, továbbá a szövegben Curva23 cím alatt a célegyenes is szerepel; ezek nem önálló F1 kanyarok, az adat T1–22. Subida de las Cárcavas T6–7 egy szakasz neve, ezért itt corner.name=null, complex_name kitöltve.",
+    "sources": [
+      "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-madring.NF7Mh3iag3w9GUPlihwJA.NF7Mh3iag3w9GUPlihwJA"
+    ]
+  },
+  "azerbaijan": {
+    "count": 20,
+    "corners": [
+      {
+        "number": 1,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 2,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 3,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 4,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 5,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 6,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 7,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 8,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 9,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 10,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 11,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 12,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 13,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 14,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 15,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 16,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 17,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 18,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 19,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 20,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      }
+    ],
+    "complexes": [],
+    "notes": "A 2026 F1 oldal 20 kanyart igazol; igazolt egyedi hivatalos kanyarnevet nem találtam. Castle/Old City a szakasz földrajzi leírása, Four Seasons Hotel egy helyhivatkozás a régebbi hivatalos médiakitben; ezeket nem nevezem ki hivatalos kanyarneveknek.",
+    "sources": [
+      "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-baku-city-circuit.320UGBNQu2ALdgAtax1gRn.320UGBNQu2ALdgAtax1gRn"
+    ]
+  },
+  "bahrain": {
+    "count": 15,
+    "corners": [
+      {
+        "number": 1,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 2,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 3,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 4,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 5,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 6,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 7,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 8,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 9,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 10,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 11,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 12,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 13,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 14,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 15,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      }
+    ],
+    "complexes": [],
+    "notes": [
+      "The app's bahrain slug currently represents the 2026 Bahrain Grand Prix in Malaysia at Sepang, corroborated by the official F1 September 30, 2026 guide. It must not be populated with Sakhir's turn names.",
+      "No individual corner names were corroborated in circuit/F1/FIA sources. Widely circulated Pangkor Laut/Langkawi/Berjaya/Sunway names are not asserted."
+    ],
+    "sources": [
+      "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-sepang-international-circuit.2KTLvyxBXmwVftSJxmYeZ2"
+    ]
+  },
+  "singapore": {
+    "count": 19,
+    "corners": [
+      {
+        "number": 1,
+        "name": "Sheares",
+        "sources": [
+          "https://singaporegp.sg/en/tickets/general-tickets/grandstands/turn-1-grandstand/"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 2,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 3,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 4,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 5,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 6,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 7,
+        "name": "Memorial",
+        "sources": [
+          "https://singaporegp.sg/en/news/2016/singapore-gp-luanches-early-bird-ticket-deals-2017/"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 8,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 9,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 10,
+        "name": "Singapore Sling",
+        "sources": [
+          "https://singaporegp.sg/en/tickets/general-tickets/grandstands/padang-grandstand/"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 11,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 12,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 13,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 14,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 15,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 16,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 17,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 18,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 19,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      }
+    ],
+    "complexes": [],
+    "notes": [
+      "Current 19-turn layout introduced in 2023 replaces the former 23-turn layout.",
+      "Sheares T1 and Singapore Sling T10 are explicitly used by the promoter's current 2026 grandstand pages. Memorial T7 is supported by its 2016 release; no evidence of subsequent renaming found.",
+      "The current T10 name survives the 2013 removal of the three-apex chicane; do not render the historical chicane geometry."
+    ],
+    "sources": [
+      "https://www.formula1.com/en/racing/2026/singapore"
+    ]
+  },
+  "united-states": {
+    "count": 20,
+    "corners": [
+      {
+        "number": 1,
+        "name": "Big Red",
+        "sources": [
+          "https://circuitoftheamericas.com/blog/2024/2/16/what-your-favorite-cota-turn-says-about-you/"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 2,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 3,
+        "name": null,
+        "sources": [],
+        "complexes": [
+          "Esses"
+        ]
+      },
+      {
+        "number": 4,
+        "name": null,
+        "sources": [],
+        "complexes": [
+          "Esses"
+        ]
+      },
+      {
+        "number": 5,
+        "name": null,
+        "sources": [],
+        "complexes": [
+          "Esses"
+        ]
+      },
+      {
+        "number": 6,
+        "name": null,
+        "sources": [],
+        "complexes": [
+          "Esses"
+        ]
+      },
+      {
+        "number": 7,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 8,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 9,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 10,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 11,
+        "name": "Bobby Pin",
+        "sources": [
+          "https://circuitoftheamericas.com/blog/2024/2/16/what-your-favorite-cota-turn-says-about-you/"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 12,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 13,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 14,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 15,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 16,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 17,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 18,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 19,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 20,
+        "name": "The Andretti",
+        "sources": [
+          "https://circuitoftheamericas.com/blog/2024/2/16/what-your-favorite-cota-turn-says-about-you/"
+        ],
+        "complexes": []
+      }
+    ],
+    "complexes": [
+      {
+        "name": "Esses",
+        "numbers": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "sources": [
+          "https://circuitoftheamericas.com/blog/2024/2/16/what-your-favorite-cota-turn-says-about-you/"
+        ]
+      }
+    ],
+    "notes": [
+      "Official COTA article dated February 16, 2024 explicitly associates the three individually named corners with their numbers."
+    ],
+    "sources": [
+      "https://circuitoftheamericas.com/venue/circuit/"
+    ]
+  },
+  "mexico": {
+    "count": 17,
+    "corners": [
+      {
+        "number": 1,
+        "name": "Moisés Solana",
+        "sources": [
+          "https://www.mexicogp.mx/noticia/mexico-gp-como-se-llaman-las-curvas-del-autodromo-hermanos-rodriguez/"
+        ],
+        "complexes": [
+          "Complejo Moisés Solana"
+        ]
+      },
+      {
+        "number": 2,
+        "name": null,
+        "sources": [],
+        "complexes": [
+          "Complejo Moisés Solana"
+        ]
+      },
+      {
+        "number": 3,
+        "name": null,
+        "sources": [],
+        "complexes": [
+          "Complejo Moisés Solana"
+        ]
+      },
+      {
+        "number": 4,
+        "name": null,
+        "sources": [],
+        "complexes": [
+          "Ese del Lago"
+        ]
+      },
+      {
+        "number": 5,
+        "name": null,
+        "sources": [],
+        "complexes": [
+          "Ese del Lago"
+        ]
+      },
+      {
+        "number": 6,
+        "name": "Recorte Héctor Rebaque",
+        "sources": [
+          "https://www.mexicogp.mx/wp-content/uploads/files_mf/1664897614221003NombredelascurvasyrectasAHR.pdf"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 7,
+        "name": null,
+        "sources": [],
+        "complexes": [
+          "Las Eses"
+        ]
+      },
+      {
+        "number": 8,
+        "name": null,
+        "sources": [],
+        "complexes": [
+          "Las Eses"
+        ]
+      },
+      {
+        "number": 9,
+        "name": null,
+        "sources": [],
+        "complexes": [
+          "Las Eses"
+        ]
+      },
+      {
+        "number": 10,
+        "name": null,
+        "sources": [],
+        "complexes": [
+          "Las Eses"
+        ]
+      },
+      {
+        "number": 11,
+        "name": null,
+        "sources": [],
+        "complexes": [
+          "Las Eses"
+        ]
+      },
+      {
+        "number": 12,
+        "name": "Adrián Fernández",
+        "sources": [
+          "https://www.mexicogp.mx/noticia/mexico-gp-como-se-llaman-las-curvas-del-autodromo-hermanos-rodriguez/"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 13,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 14,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 15,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 16,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 17,
+        "name": "Nigel Mansell",
+        "sources": [
+          "https://www.mexicogp.mx/noticia/mexico-gp-como-se-llaman-las-curvas-del-autodromo-hermanos-rodriguez/"
+        ],
+        "complexes": []
+      }
+    ],
+    "complexes": [
+      {
+        "name": "Complejo Moisés Solana",
+        "numbers": [
+          1,
+          2,
+          3
+        ],
+        "sources": [
+          "https://www.mexicogp.mx/noticia/mexico-gp-como-se-llaman-las-curvas-del-autodromo-hermanos-rodriguez/"
+        ]
+      },
+      {
+        "name": "Ese del Lago",
+        "numbers": [
+          4,
+          5
+        ],
+        "sources": [
+          "https://www.mexicogp.mx/noticia/mexico-gp-como-se-llaman-las-curvas-del-autodromo-hermanos-rodriguez/"
+        ]
+      },
+      {
+        "name": "Las Eses",
+        "numbers": [
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "sources": [
+          "https://www.mexicogp.mx/noticia/mexico-gp-como-se-llaman-las-curvas-del-autodromo-hermanos-rodriguez/"
+        ]
+      }
+    ],
+    "notes": [
+      "The promoter's September 15, 2026 article describes the current layout and confirms these complex ranges.",
+      "Presidencial is intentionally not assigned individually: the 2022 official PDF calls T4 Presidencial, whereas the 2026 article says T4 plus Curva Presidencial form Ese del Lago, implying the other turn. An official source contradiction remains.",
+      "Recta Jim Clark is a straight. Estadio GNP is an area. Neither is inserted as an individual corner name. Current final turn is Nigel Mansell, not its historical Peraltada label."
+    ],
+    "sources": [
+      "https://www.mexicogp.mx/noticia/la-altura-de-cdmx-reto-extra-para-los-equipos-de-la-f1/?IDM=LANG_EN"
+    ]
+  },
+  "brazil": {
+    "count": 15,
+    "corners": [
+      {
+        "number": 1,
+        "name": null,
+        "sources": [],
+        "complexes": [
+          "S do Senna"
+        ]
+      },
+      {
+        "number": 2,
+        "name": null,
+        "sources": [],
+        "complexes": [
+          "S do Senna"
+        ]
+      },
+      {
+        "number": 3,
+        "name": "Curva do Sol",
+        "sources": [
+          "https://api.fia.com/sites/default/files/f1sp_2025_media_kit_eng_051125.pdf"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 4,
+        "name": "Curva do Lago",
+        "sources": [
+          "https://api.fia.com/sites/default/files/f1sp_2025_media_kit_eng_051125.pdf"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 5,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 6,
+        "name": "Curva do Laranjinha",
+        "sources": [
+          "https://api.fia.com/sites/default/files/f1sp_2025_media_kit_eng_051125.pdf"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 7,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 8,
+        "name": "Curva do “S”",
+        "sources": [
+          "https://api.fia.com/sites/default/files/f1sp_2025_media_kit_eng_051125.pdf"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 9,
+        "name": "Curva do Pinheirinho",
+        "sources": [
+          "https://api.fia.com/sites/default/files/f1sp_2025_media_kit_eng_051125.pdf"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 10,
+        "name": "Curva do Bico de Pato",
+        "sources": [
+          "https://api.fia.com/sites/default/files/f1sp_2025_media_kit_eng_051125.pdf"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 11,
+        "name": "Curva do Mergulho",
+        "sources": [
+          "https://api.fia.com/sites/default/files/f1sp_2025_media_kit_eng_051125.pdf"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 12,
+        "name": "Curva da Junção",
+        "sources": [
+          "https://api.fia.com/sites/default/files/f1sp_2025_media_kit_eng_051125.pdf"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 13,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 14,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 15,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      }
+    ],
+    "complexes": [
+      {
+        "name": "S do Senna",
+        "numbers": [
+          1,
+          2
+        ],
+        "sources": [
+          "https://api.fia.com/sites/default/files/f1sp_2025_media_kit_eng_051125.pdf"
+        ]
+      }
+    ],
+    "notes": [
+      "Name/number mapping follows the official 2025 GP media kit, PDF page 6 (Red Zone Map), hosted by FIA; count follows current Formula 1 material.",
+      "The media-kit map labels Curva do Laranjinha by T6 and Curva do S by T8. It does not corroborate the commonly circulated Ferradura T6–7 / Laranjinha T8 mapping. T7 remains individually unnamed; do not substitute a secondary-source name.",
+      "Subida do Café labels the uphill section including T13/T14, not a securely numbered individual corner; both are null. Reta dos Boxes is a straight. No current name was verified for T15.",
+      "Municipal circuit pages sometimes state 11 curves; their descriptive count is not the F1 numbered-turn count of 15."
+    ],
+    "sources": [
+      "https://ticketing.formula1.com/tickets/pt/brazil/general-admission-f1-interlagos-waitlist"
+    ]
+  },
+  "las-vegas": {
+    "count": 17,
+    "corners": [
+      {
+        "number": 1,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 2,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 3,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 4,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 5,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 6,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 7,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 8,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 9,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 10,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 11,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 12,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 13,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 14,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 15,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 16,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 17,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      }
+    ],
+    "complexes": [],
+    "notes": [
+      "The promoter's current 2026 turn-by-turn guide and track layout enumerate T1–T17 without verified individual names.",
+      "Sphere, hotel, hospitality and boulevard labels describe zones/locations or straights. They are not inserted as official corner names."
+    ],
+    "sources": [
+      "https://www.f1lasvegasgp.com/track-layout/"
+    ]
+  },
+  "qatar": {
+    "count": 16,
+    "corners": [
+      {
+        "number": 1,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 2,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 3,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 4,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 5,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 6,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 7,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 8,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 9,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 10,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 11,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 12,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 13,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 14,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 15,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 16,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      }
+    ],
+    "complexes": [],
+    "notes": [
+      "Official circuit F1 page specifies 16 corners, ten right and six left, on the 5.380 km F1 layout.",
+      "No individual corner names were corroborated in circuit/F1/FIA sources. Older WEC material can quote a different 5.419 km length and must not define this F1 layout."
+    ],
+    "sources": [
+      "https://www.lcsc.qa/circuit-experience?category=f1"
+    ]
+  },
+  "united-arab-emirates": {
+    "count": 16,
+    "corners": [
+      {
+        "number": 1,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 2,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 3,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 4,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 5,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 6,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 7,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 8,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 9,
+        "name": "Marsa Corner",
+        "sources": [
+          "https://www.yasmarinacircuit.com/en/w/all-new-deck-at-nine-2"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 10,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 11,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 12,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 13,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 14,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 15,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 16,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      }
+    ],
+    "complexes": [],
+    "notes": [
+      "Use the current 16-turn layout introduced in 2021, not the former 21-turn layout.",
+      "Official Deck at Nine release explicitly links the reconfigured Marsa Corner to T9.",
+      "North Hairpin in the track-reveal article is a generic section description; it is not asserted as a formally named individual T5 corner."
+    ],
+    "sources": [
+      "https://www.yasmarinacircuit.com/en/w/track-reveal-1"
+    ]
+  },
+  "australia": {
+    "count": 14,
+    "corners": [
+      {
+        "number": 1,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 2,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 3,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 4,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 5,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 6,
+        "name": "Mueller Schmitz",
+        "sources": [
+          "https://www.engineersaustralia.org.au/news-and-media/2026/03/grand-prix-wrap"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 7,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 8,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 9,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 10,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 11,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 12,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 13,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 14,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      }
+    ],
+    "complexes": [],
+    "notes": "A 2026 F1 nyomvonal 14 kanyaros; a régi T9–10 sikánt 2022-ben kivették. T6 2026-ban Laura Mueller és Hannah Schmitz dedikációt kapott. A Grand Prix promoter a névadást és a partnerséget igazolja, az együttműködő névadó Engineers Australia a pontos Mueller Schmitz nevet közli; ez a sor kivételesen az elsődleges névadó forrásra támaszkodik. In Her Corner a kezdeményezés címe, ezért nem jelenik meg kanyarnévként. A régi Jones/Brabham stb. listákat és a mai lelátóneveket nem keverem a jelenlegi kanyarokhoz.",
+    "sources": [
+      "https://www.formula1.com/en/latest/article/circuit-guide-2026-australian-grand-prix-albert-park.19zPlhKhMbTaVNFIPKAAMa.19zPlhKhMbTaVNFIPKAAMa"
+    ]
+  },
+  "china": {
+    "count": 16,
+    "corners": [
+      {
+        "number": 1,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 2,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 3,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 4,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 5,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 6,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 7,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 8,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 9,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 10,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 11,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 12,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 13,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 14,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 15,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 16,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      }
+    ],
+    "complexes": [],
+    "notes": "A 2026 FIA térkép T1–16 számozást használ, igazolt aktuális egyedi hivatalos nevek nélkül. A Yin-Yang földrajzi/formai magyarázatot és a közösségi beceneveket nem alakítom hivatalos kanyarnévvé.",
+    "sources": [
+      "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-shanghai-international.1b0f0ghbsPMRsHJoHTt6eB.1b0f0ghbsPMRsHJoHTt6eB"
+    ]
+  },
+  "japan": {
+    "count": 18,
+    "corners": [
+      {
+        "number": 1,
+        "name": "First Curve",
+        "sources": [
+          "https://www.suzukacircuit.jp/course_s/pdf/suzuka_courseguide.pdf"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 2,
+        "name": "Second Curve",
+        "sources": [
+          "https://www.suzukacircuit.jp/course_s/pdf/suzuka_courseguide.pdf"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 3,
+        "name": "S Curve",
+        "sources": [
+          "https://www.suzukacircuit.jp/course_s/pdf/suzuka_courseguide.pdf"
+        ],
+        "complexes": [
+          "S Curve"
+        ]
+      },
+      {
+        "number": 4,
+        "name": "S Curve",
+        "sources": [
+          "https://www.suzukacircuit.jp/course_s/pdf/suzuka_courseguide.pdf"
+        ],
+        "complexes": [
+          "S Curve"
+        ]
+      },
+      {
+        "number": 5,
+        "name": "S Curve",
+        "sources": [
+          "https://www.suzukacircuit.jp/course_s/pdf/suzuka_courseguide.pdf"
+        ],
+        "complexes": [
+          "S Curve"
+        ]
+      },
+      {
+        "number": 6,
+        "name": "Gyaku Bank",
+        "sources": [
+          "https://www.suzukacircuit.jp/course_s/pdf/suzuka_courseguide.pdf"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 7,
+        "name": "NIPPO Corner",
+        "sources": [
+          "https://www.suzukacircuit.jp/course_s/pdf/suzuka_courseguide.pdf"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 8,
+        "name": "Degner Curve",
+        "sources": [
+          "https://www.suzukacircuit.jp/course_s/pdf/suzuka_courseguide.pdf"
+        ],
+        "complexes": [
+          "Degner Curve"
+        ]
+      },
+      {
+        "number": 9,
+        "name": "Degner Curve",
+        "sources": [
+          "https://www.suzukacircuit.jp/course_s/pdf/suzuka_courseguide.pdf"
+        ],
+        "complexes": [
+          "Degner Curve"
+        ]
+      },
+      {
+        "number": 10,
+        "name": "110R",
+        "sources": [
+          "https://www.suzukacircuit.jp/eng/f1/ticket/index.html"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 11,
+        "name": "NISSIN Brake Hairpin",
+        "sources": [
+          "https://www.suzukacircuit.jp/course_s/pdf/suzuka_courseguide.pdf"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 12,
+        "name": "200R",
+        "sources": [
+          "https://www.suzukacircuit.jp/course_s/pdf/suzuka_courseguide.pdf"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 13,
+        "name": "Spoon Curve",
+        "sources": [
+          "https://www.suzukacircuit.jp/course_s/pdf/suzuka_courseguide.pdf"
+        ],
+        "complexes": [
+          "Spoon Curve"
+        ]
+      },
+      {
+        "number": 14,
+        "name": "Spoon Curve",
+        "sources": [
+          "https://www.suzukacircuit.jp/course_s/pdf/suzuka_courseguide.pdf"
+        ],
+        "complexes": [
+          "Spoon Curve"
+        ]
+      },
+      {
+        "number": 15,
+        "name": "130R",
+        "sources": [
+          "https://www.suzukacircuit.jp/course_s/pdf/suzuka_courseguide.pdf"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 16,
+        "name": "Astemo Chicane",
+        "sources": [
+          "https://www.suzukacircuit.jp/course_s/pdf/suzuka_courseguide.pdf"
+        ],
+        "complexes": [
+          "Astemo Chicane"
+        ]
+      },
+      {
+        "number": 17,
+        "name": "Astemo Chicane",
+        "sources": [
+          "https://www.suzukacircuit.jp/course_s/pdf/suzuka_courseguide.pdf"
+        ],
+        "complexes": [
+          "Astemo Chicane"
+        ]
+      },
+      {
+        "number": 18,
+        "name": "Last Curve",
+        "sources": [
+          "https://www.suzukacircuit.jp/course_s/pdf/suzuka_courseguide.pdf"
+        ],
+        "complexes": []
+      }
+    ],
+    "complexes": [
+      {
+        "name": "S Curve",
+        "numbers": [
+          3,
+          4,
+          5
+        ],
+        "sources": [
+          "https://www.suzukacircuit.jp/course_s/pdf/suzuka_courseguide.pdf"
+        ]
+      },
+      {
+        "name": "Degner Curve",
+        "numbers": [
+          8,
+          9
+        ],
+        "sources": [
+          "https://www.suzukacircuit.jp/course_s/pdf/suzuka_courseguide.pdf"
+        ]
+      },
+      {
+        "name": "Spoon Curve",
+        "numbers": [
+          13,
+          14
+        ],
+        "sources": [
+          "https://www.suzukacircuit.jp/course_s/pdf/suzuka_courseguide.pdf"
+        ]
+      },
+      {
+        "name": "Astemo Chicane",
+        "numbers": [
+          16,
+          17
+        ],
+        "sources": [
+          "https://www.suzukacircuit.jp/course_s/pdf/suzuka_courseguide.pdf"
+        ]
+      }
+    ],
+    "notes": "A helyi hivatalos course guide letöltött példánya July 2026 dátumú; a kereső korábbi March 2025 változatot is indexel ugyanazon a címen. A névlista a friss PDF-ből, a F1 számozás a 2026 F1 térképből és a circuit hivatalos F1 jegyoldalából származik. Utóbbi 2026 keresőpillanatképe és jelenlegi 2027 oldala ugyanazokat a NIPPO T7, 110R T10, NISSIN Brake Hairpin T11, 130R T15, Astemo T16–17, Last/Final T18 kiosztásokat adja. A PDF 200R neve a hajtű és Spoon közötti F1 T12 ívhez került; a külön motorkerékpár-sikán nem F1 kanyar. A 20 kanyaros kétkerekű nyomvonal nem keverendő a 18 kanyaros F1 nyomvonallal. T6 Gyaku Bank angol megfelelője Reverse Bank; a régi Dunlop T7 név helyett aktuális NIPPO szerepel.",
+    "sources": [
+      "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-suzuka-circuit.2BbgsRdkeux78UBGbmYiZV"
+    ]
+  },
+  "miami": {
+    "count": 19,
+    "corners": [
+      {
+        "number": 1,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 2,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 3,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 4,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 5,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 6,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 7,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 8,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 9,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 10,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 11,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 12,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 13,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 14,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 15,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 16,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 17,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 18,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 19,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      }
+    ],
+    "complexes": [],
+    "notes": "A 2026 F1 circuit guide 19 kanyart igazol, a kanyarokat számokkal tárgyalja. Igazolt aktuális egyedi hivatalos neveket nem találtam; a Marina, Beach, Hard Rock stb. vendég- és területnevek nem automatikusan kanyarnevek.",
+    "sources": [
+      "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-miami-international-autodrome.zMEQ1nU4xZKuvc9EsGXDr"
+    ]
+  },
+  "canada": {
+    "count": 14,
+    "corners": [
+      {
+        "number": 1,
+        "name": "Courbe Senna",
+        "sources": [
+          "https://gpcanada.ca/billets/tribune-11/"
+        ],
+        "complexes": [
+          "Courbe Senna"
+        ]
+      },
+      {
+        "number": 2,
+        "name": "Courbe Senna",
+        "sources": [
+          "https://gpcanada.ca/billets/tribune-11/"
+        ],
+        "complexes": [
+          "Courbe Senna"
+        ]
+      },
+      {
+        "number": 3,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 4,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 5,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 6,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 7,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 8,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 9,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 10,
+        "name": "Épingle",
+        "sources": [
+          "https://gpcanada.ca/billets/tribune-24/"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 11,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 12,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 13,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 14,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      }
+    ],
+    "complexes": [
+      {
+        "name": "Courbe Senna",
+        "numbers": [
+          1,
+          2
+        ],
+        "sources": [
+          "https://gpcanada.ca/billets/tribune-11/"
+        ]
+      }
+    ],
+    "notes": "A hivatalos GP promoter Courbe Senna néven együtt tárgyalja T1–2-t; T10 hivatalos szövege Épingle. A promoter élő jegyoldalai már a 2027-es rendezvényt hirdetik; a leírás változatlan pályaszámozást használ. Mur des Champions/Wall of Champions a végső sikán melletti fal neve, nem kerül külön kanyarnévként T13 vagy T14 mellé. A Casino az egyenes neve, Lance Stroll a tribüné.",
+    "sources": [
+      "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-circuit-gilles-villeneuve.5RUqO9YE80jmCiuODWNX9g"
+    ]
+  },
+  "monaco": {
+    "count": 19,
+    "corners": [
+      {
+        "number": 1,
+        "name": "Sainte Devote",
+        "sources": [
+          "https://www.formula1.com/en/latest/article/explained-how-every-monaco-corner-got-its-name.5ClYqWmfpeUpsRJA6mDNaX"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 2,
+        "name": "Beau Rivage",
+        "sources": [
+          "https://www.formula1.com/en/latest/article/explained-how-every-monaco-corner-got-its-name.5ClYqWmfpeUpsRJA6mDNaX"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 3,
+        "name": "Massenet",
+        "sources": [
+          "https://www.formula1.com/en/latest/article/explained-how-every-monaco-corner-got-its-name.5ClYqWmfpeUpsRJA6mDNaX"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 4,
+        "name": "Casino Square",
+        "sources": [
+          "https://www.formula1.com/en/latest/article/explained-how-every-monaco-corner-got-its-name.5ClYqWmfpeUpsRJA6mDNaX"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 5,
+        "name": "Mirabeau Superior",
+        "sources": [
+          "https://www.formula1.com/en/latest/article/explained-how-every-monaco-corner-got-its-name.5ClYqWmfpeUpsRJA6mDNaX"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 6,
+        "name": "Fairmont Hairpin",
+        "sources": [
+          "https://www.formula1.com/en/latest/article/explained-how-every-monaco-corner-got-its-name.5ClYqWmfpeUpsRJA6mDNaX"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 7,
+        "name": "Mirabeau Inferior",
+        "sources": [
+          "https://www.formula1.com/en/latest/article/explained-how-every-monaco-corner-got-its-name.5ClYqWmfpeUpsRJA6mDNaX"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 8,
+        "name": "Portier",
+        "sources": [
+          "https://www.formula1.com/en/latest/article/explained-how-every-monaco-corner-got-its-name.5ClYqWmfpeUpsRJA6mDNaX"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 9,
+        "name": "The tunnel",
+        "sources": [
+          "https://www.formula1.com/en/latest/article/explained-how-every-monaco-corner-got-its-name.5ClYqWmfpeUpsRJA6mDNaX"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 10,
+        "name": "Nouvelle Chicane",
+        "sources": [
+          "https://www.formula1.com/en/latest/article/explained-how-every-monaco-corner-got-its-name.5ClYqWmfpeUpsRJA6mDNaX"
+        ],
+        "complexes": [
+          "Nouvelle Chicane"
+        ]
+      },
+      {
+        "number": 11,
+        "name": "Nouvelle Chicane",
+        "sources": [
+          "https://www.formula1.com/en/latest/article/explained-how-every-monaco-corner-got-its-name.5ClYqWmfpeUpsRJA6mDNaX"
+        ],
+        "complexes": [
+          "Nouvelle Chicane"
+        ]
+      },
+      {
+        "number": 12,
+        "name": "Tabac",
+        "sources": [
+          "https://www.formula1.com/en/latest/article/explained-how-every-monaco-corner-got-its-name.5ClYqWmfpeUpsRJA6mDNaX"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 13,
+        "name": "Swimming Pool",
+        "sources": [
+          "https://www.formula1.com/en/latest/article/explained-how-every-monaco-corner-got-its-name.5ClYqWmfpeUpsRJA6mDNaX"
+        ],
+        "complexes": [
+          "Swimming Pool"
+        ]
+      },
+      {
+        "number": 14,
+        "name": "Swimming Pool",
+        "sources": [
+          "https://www.formula1.com/en/latest/article/explained-how-every-monaco-corner-got-its-name.5ClYqWmfpeUpsRJA6mDNaX"
+        ],
+        "complexes": [
+          "Swimming Pool"
+        ]
+      },
+      {
+        "number": 15,
+        "name": "Swimming Pool",
+        "sources": [
+          "https://www.formula1.com/en/latest/article/explained-how-every-monaco-corner-got-its-name.5ClYqWmfpeUpsRJA6mDNaX"
+        ],
+        "complexes": [
+          "Swimming Pool"
+        ]
+      },
+      {
+        "number": 16,
+        "name": "Swimming Pool",
+        "sources": [
+          "https://www.formula1.com/en/latest/article/explained-how-every-monaco-corner-got-its-name.5ClYqWmfpeUpsRJA6mDNaX"
+        ],
+        "complexes": [
+          "Swimming Pool"
+        ]
+      },
+      {
+        "number": 17,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 18,
+        "name": "La Rascasse",
+        "sources": [
+          "https://www.formula1.com/en/latest/article/explained-how-every-monaco-corner-got-its-name.5ClYqWmfpeUpsRJA6mDNaX"
+        ],
+        "complexes": []
+      },
+      {
+        "number": 19,
+        "name": "Antony Noghès",
+        "sources": [
+          "https://www.formula1.com/en/latest/article/explained-how-every-monaco-corner-got-its-name.5ClYqWmfpeUpsRJA6mDNaX"
+        ],
+        "complexes": []
+      }
+    ],
+    "complexes": [
+      {
+        "name": "Nouvelle Chicane",
+        "numbers": [
+          10,
+          11
+        ],
+        "sources": [
+          "https://www.formula1.com/en/latest/article/explained-how-every-monaco-corner-got-its-name.5ClYqWmfpeUpsRJA6mDNaX"
+        ]
+      },
+      {
+        "name": "Swimming Pool",
+        "numbers": [
+          13,
+          14,
+          15,
+          16
+        ],
+        "sources": [
+          "https://www.formula1.com/en/latest/article/explained-how-every-monaco-corner-got-its-name.5ClYqWmfpeUpsRJA6mDNaX"
+        ]
+      }
+    ],
+    "notes": "A 2026-06-04 F1 névmagyarázó cikk bevezetője 18 kanyart ír, de törzsszövege T1–19-et tárgyal, és kifejezetten kimondja: a névtelen kis ív T17, La Rascasse T18, a zárókanyar Antony Noghès T19. A hivatalos 2026 F1 térkép és circuit guide 19 kanyaros. T6 mai neve Fairmont Hairpin; Station, Loews, Grand Hotel történeti nevek. Piscine a T13–16 Swimming Pool komplexum francia változata.",
+    "sources": [
+      "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-circuit-de-monaco.vFsmfGHr6RWyLFtxi58wi"
+    ]
+  },
+  "barcelona-catalunya": {
+    "count": 14,
+    "corners": [
+      {
+        "number": 1,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 2,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 3,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 4,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 5,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 6,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 7,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 8,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 9,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 10,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 11,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 12,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 13,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      },
+      {
+        "number": 14,
+        "name": null,
+        "sources": [],
+        "complexes": []
+      }
+    ],
+    "complexes": [],
+    "notes": "A 2026 FIA/F1 nyomvonal 14 kanyaros, 4.657 km; a régi T14–15 sikán nélkül. A circuit bérleti oldala külön listázza a 16 kanyaros variánst, az nem az aktuális F1 pálya. 2026-os vagy aktuális circuit/F1/FIA névjegyzéket nem sikerült igazolni, ezért minden egyedi name null. A 2022 FIA F3 térkép Elf, Renault, Repsol, Seat, Wurth, Campsa, La Caixa, Banc de Sabadell, Europcar, RACC Chicane, New Holland neveket ad, de régi 16 kanyaros nyomvonalhoz. Egy 2017 circuit közlemény T10-re CaixaBank nevet használ, ami a történeti sponsorlisták közti eltérést is mutatja. Ezeket nem állítom 2026-os hivatalos neveknek, és a megszűnt sikán nevét nem viszem át az új számozásra.",
+    "sources": [
+      "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-circuit-de-barcelona-catalunya.7i1UoRE8Za0Jk4LI0r68qk.7i1UoRE8Za0Jk4LI0r68qk"
+    ]
+  }
+}

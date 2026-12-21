@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="hu">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  /><title>Kávékártya • Mafinom+</title>
+  <link rel="stylesheet" href="../samples.css" />
+  <style>
+    body {
+      --bg: #fcf4e3;
+      --ink: #19392e;
+      --accent: #125942;
+      --on: #fff;
+    }
+    h1,
+    .card strong {
+      font-family: Georgia, serif;
+      font-weight: 400;
+    }
+    .card {
+      background:
+        radial-gradient(at 90% 90%, #27624b, transparent 65%), #0a3b2c;
+      color: #fff4d8;
+      border-radius: 22px;
+      padding: clamp(18px, 4vw, 36px);
+      box-shadow: 0 24px 48px #163c2922;
+      position: relative;
+    }
+    .card strong {
+      font-size: clamp(27px, 4vw, 43px);
+      letter-spacing: -2px;
+    }
+    #spots {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 10px;
+      margin: 26px 0 16px;
+    }
+    #spots i {
+      aspect-ratio: 1;
+      display: grid;
+      place-items: center;
+      border: 1px dashed #b6d7bf99;
+      border-radius: 50%;
+      font: 16px Georgia;
+      color: #bfdbc7;
+    }
+    #spots i.full {
+      background: #ffcf77;
+      color: #1b4537;
+      border: 0;
+    }
+    #spots i:last-child {
+      border: 1px solid #ffcf77;
+      color: #ffcf77;
+      font-size: 24px;
+    }
+    #spots i.full:last-child {
+      color: #19392e;
+    }
+    #spots svg {
+      width: 63%;
+    }
+    #msg {
+      min-height: 44px;
+      font-size: 14px;
+    }
+    #drinks {
+      border-block: 1px solid #1d5e4930;
+      padding: 8px 0;
+    }
+    #drinks button {
+      border: 0;
+      width: 100%;
+      border-radius: 8px;
+      padding: 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    #drinks button[aria-pressed="true"] {
+      background: #e2ebcc;
+      color: #173c26;
+    }
+  </style>
+  <main>
+    <header>
+      <b>Mafinom+ / Kávékártya</b
+      ><span>Próbakártya · A pecsétek csak ebben a demóban érvényesek.</span>
+    </header>
+    <div class="split">
+      <section class="stack">
+        <div class="card">
+          <div class="row">
+            <strong>Mafinom+</strong><span class="cap" id="score"></span>
+          </div>
+          <div id="spots" aria-hidden="true"></div>
+          <p id="msg" aria-live="polite"></p>
+        </div>
+        <small>A kilencedik pecsét után a következő kávé ajándék.</small>
+      </section>
+      <section class="stack">
+        <h1>Mit kérsz ma?</h1>
+        <div id="drinks"></div>
+        <div class="actions">
+          <button class="primary" id="add"></button
+          ><button id="reset">Nullázás</button>
+        </div>
+        <div id="receipt" aria-live="polite"></div>
+      </section>
+    </div>
+  </main>
+  <script>
+    const el = (id) => document.getElementById(id);
+    let stamps = 5,
+      choice = 0;
+    const drinks = ["Espresso", "Cappuccino", "Flat white"];
+    function draw() {
+      el("score").textContent = stamps + " / 9";
+      el("spots").innerHTML = Array.from(
+        { length: 10 },
+        (_, i) =>
+          '<i class="' +
+          (i < stamps || stamps === 9 ? "full" : "") +
+          '">' +
+          (i === 9
+            ? "✦"
+            : i >= stamps
+              ? i + 1
+              : '<svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 14h21v6a10.5 10.5 0 0 1-21 0ZM26 16h2a4 4 0 1 1-2 8M6 32h21M12 10c3-4-3-4 0-8m6 8c3-4-3-4 0-8"/></svg>') +
+          "</i>",
+      ).join("");
+      el("msg").textContent =
+        stamps === 9
+          ? "Összegyűlt mind a 9 pecsét! Válaszd ki az ajándék kávéd."
+          : "Még " + (9 - stamps) + " pecsét az ajándék kávéig.";
+      el("add").textContent =
+        stamps === 9 ? "Ajándék beváltása" : "Pecsét hozzáadása +";
+    }
+    drinks.forEach((v, i) => {
+      const b = document.createElement("button");
+      b.innerHTML = v + "<span>" + [30, 180, 160][i] + " ml</span>";
+      b.setAttribute("aria-pressed", String(i === 0));
+      b.onclick = () => {
+        choice = i;
+        for (const btn of el("drinks").children)
+          btn.setAttribute("aria-pressed", String(btn === b));
+      };
+      el("drinks").append(b);
+    });
+    el("add").onclick = () => {
+      el("receipt").textContent =
+        drinks[choice] +
+        (stamps === 9
+          ? " · Ajándék beváltva. Új gyűjtés indult."
+          : " · +1 pecsét");
+      stamps = (stamps + 1) % 10;
+      draw();
+    };
+    el("reset").onclick = () => {
+      stamps = 0;
+      el("receipt").textContent = "";
+      draw();
+    };
+    draw();
+  </script>
+</html>

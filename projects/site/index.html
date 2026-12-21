@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>CodeNest • Interactive demos by Richard Bartok</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0 auto;
+        width: min(1080px, 91vw);
+        padding: 56px 0;
+        background: #0b0b10;
+        color: #fff7ef;
+        font:
+          16px/1.5 system-ui,
+          sans-serif;
+      }
+      header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        font: 600 14px monospace;
+        letter-spacing: 1px;
+      }
+      header span,
+      b {
+        color: #ff545a;
+      }
+      h1 {
+        font-size: clamp(36px, 6vw, 78px);
+        letter-spacing: -0.06em;
+        line-height: 1.04;
+        margin: 60px 0 15px;
+      }
+      h1:after {
+        content: "";
+        display: inline-block;
+        background: #ff343d;
+        width: 0.5em;
+        height: 0.11em;
+        margin-left: 0.1em;
+      }
+      p {
+        color: #c6c6d0;
+        margin: 0;
+      }
+      main {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(min(310px, 100%), 1fr));
+        gap: 16px;
+        margin-top: 40px;
+      }
+      a {
+        color: inherit;
+        text-underline-offset: 0.2em;
+      }
+      main a {
+        border: 1px solid #383239;
+        padding: 22px;
+        display: flex;
+        flex-direction: column;
+        text-decoration: none;
+        background: #121218;
+      }
+      main a:hover,
+      main a:focus-visible {
+        border-color: #ff545a;
+        background: #20141b;
+      }
+      h2 {
+        font-size: 25px;
+        letter-spacing: -0.04em;
+        margin: 28px 0 6px;
+      }
+      b,
+      small {
+        font: 600 14px monospace;
+      }
+      small {
+        padding-top: 24px;
+        margin-top: auto;
+        color: #f6a6a6;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <span>▦ CODENEST</span
+      ><a href="https://github.com/BartokRichard">Richard Bartok ↗</a>
+    </header>
+    <h1>Interactive demos</h1>
+    <p>
+      Nine local projects and one live storefront demo. The interfaces are in
+      Hungarian and Romanian.
+    </p>
+    <main>
+      <a href="demos/market/"
+        ><b>01 →</b>
+        <h2>AI-Market</h2>
+        <p>
+          Change the buy and sell quantities and watch price pressure carry into
+          later steps.
+        </p>
+        <small>JavaScript · SVG</small></a
+      >
+      <a href="https://codenest-studio.pages.dev/?demo=rokka"
+        ><b>02 / ONLINE ↗</b>
+        <h2>Rokka</h2>
+        <p>Choose a garment, switch materials and inspect the design in 3D.</p>
+        <small>Next.js · Three.js</small></a
+      >
+      <a href="demos/atelier/"
+        ><b>03 →</b>
+        <h2>Atelier</h2>
+        <p>
+          Pick a stylist and appointment, then review the booking from the salon
+          side.
+        </p>
+        <small>React · TypeScript</small></a
+      >
+      <a href="demos/community/"
+        ><b>04 →</b>
+        <h2>Községapp</h2>
+        <p>
+          Switch between two villages, look up a bus and save local services.
+        </p>
+        <small>JavaScript · Open-Meteo</small></a
+      >
+      <a href="demos/loyalty/"
+        ><b>05 →</b>
+        <h2>Mafinom+</h2>
+        <p>Collect nine stamps and redeem a coffee on a sample loyalty card.</p>
+        <small>JavaScript · SVG</small></a
+      >
+      <a href="demos/dessert/"
+        ><b>06 →</b>
+        <h2>Desszertműhely</h2>
+        <p>
+          Build a layered cake and preview an order with the chosen flavours.
+        </p>
+        <small>JavaScript · Three.js</small></a
+      >
+      <a href="demos/f1/"
+        ><b>07 →</b>
+        <h2>F1 Tippklub</h2>
+        <p>Predict a race result, compare scores and explore the circuit.</p>
+        <small>React · TypeScript</small></a
+      >
+      <a href="demos/phonepad/"
+        ><b>08 →</b>
+        <h2>PhonePad</h2>
+        <p>
+          Steer a player and collect five targets with touch controls or a
+          keyboard.
+        </p>
+        <small>JavaScript · CSS Grid</small></a
+      >
+      <a href="demos/seating/"
+        ><b>09 →</b>
+        <h2>ÜnnepTér</h2>
+        <p>Swap two guests and print a place card for the new seating plan.</p>
+        <small>JavaScript · Print CSS</small></a
+      >
+      <a href="demos/flight/"
+        ><b>10 →</b>
+        <h2>Flight</h2>
+        <p>
+          Scroll through a paraglider flight and explore the region on a map.
+        </p>
+        <small>Leaflet · GeoJSON</small></a
+      >
+    </main>
+  </body>
+</html>

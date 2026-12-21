@@ -1,38 +1,35 @@
-# Hi there 👋
+[![Bartok Richard-Tibor • Full-stack developer • Web, mobile, AI agents and automation](art/richard.svg)](https://codenest-studio.pages.dev/)
 
-![Profile views](https://komarev.com/ghpvc/?username=BartokRichard&color=brightgreen&label=Profile+views)
+**[Portfolio](https://codenest-studio.pages.dev/)**　·　[Demo source](projects/)　·　[LinkedIn](https://www.linkedin.com/in/rich%C3%A1rd-bartok-418720288/)　·　[Email](mailto:richardbartok2002@gmail.com)
 
-## 💻 About me 💻 ♠️ 🎮 
+![I build web and mobile apps for clients and my own projects. I study how AI trading agents move prices in a simulated market. Based in Miercurea Ciuc, Romania. I speak Hungarian, Romanian and English.](art/about.svg)
 
-👋 Hello there! My name is Bartok Richárd-Tibor, and I'm a Full Stack/Software Developer based in Miercurea-Ciuc, Harghita, Romania.
+![Stack • Python, React, TypeScript, Node.js, Next.js, Three.js, PostgreSQL, Kotlin and Ollama](art/stack.svg)
 
-## 💼 Work Experience
+## Selected projects
 
-### WordPress Developer @ CamelCoding (June 2023 - August 2023)
-Development and maintenance of WordPress WooCommerce E-commerce platforms.
+**[AI-Market](https://codenest-studio.pages.dev/?demo=market)**　`Python` `NumPy` `LLMs`　[Demo code](projects/site/demos/market/)
 
-### System Administrator-Intern @ Harghita County Council (September 2024 - January 2025)
-Process automation with Python, Linux system administration, and ZeroTrust Cyber Security system management.
+For my master’s research, I built a stock market simulator to compare traders that follow fixed rules with agents that use language models. The [browser demo](https://codenest-studio.pages.dev/?demo=market) isolates one part of the model. Change the buy and sell quantities to see how long their effect on price lasts.
 
-### Personal Trainer @ Logiscool România (October 2024 - Present)
-Guiding and teaching students in coding and computer science.
+[![Simulated price from the interactive demo, starting at 100 and reaching 118.61 in 48 steps. Open AI-Market.](art/market.svg)](https://codenest-studio.pages.dev/?demo=market)
 
-## 🖥️ 🎨 Language Palette
+**[Rokka](https://rokkastore.ro/)**　`Next.js` `Three.js` `Stripe`　[3D demo](https://codenest-studio.pages.dev/?demo=rokka) · [Code](https://github.com/BartokRichard/rokka)
 
-![PHP](https://img.shields.io/badge/-PHP-777BB4?style=flat&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/-Laravel-FF2D20?style=flat&logo=laravel&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+I built the storefront from the 3D clothing designer through checkout and order management. Customers can change fabrics and colours on the model, then order that exact design.
 
-![PhpStorm](https://img.shields.io/badge/-PhpStorm-000000?style=flat&logo=phpstorm&logoColor=white)
-![VSCode](https://img.shields.io/badge/-VSCode-007ACC?style=flat&logo=visual-studio-code&logoColor=white)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
-![PyCharm](https://img.shields.io/badge/-PyCharm-000000?style=flat&logo=pycharm&logoColor=white)
-![Java](https://img.shields.io/badge/-Java-007396?style=flat&logo=java&logoColor=white)
-![Kotlin](https://img.shields.io/badge/-Kotlin-0095D5?style=flat&logo=kotlin&logoColor=white)
-##  💬 Reach Me
+**[Atelier](https://codenest-studio.pages.dev/?demo=atelier)**　`React` `TypeScript`　[Code](projects/demo-source/atelier/)
 
-[![Gmail](https://img.shields.io/badge/-Gmail-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:richardbartok2002@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://[www.linkedin.com/in/your-profile/](https://www.linkedin.com/in/richárd-bartok-418720288/))
+A client chooses a stylist and a time slot. The salon can review the appointment and manage the waitlist. The demo keeps bookings in the browser.
+
+**[Községapp](https://codenest-studio.pages.dev/?demo=community)**　`JavaScript` `Open-Meteo`　[Code](projects/site/demos/community/)
+
+I built a local guide for two villages in Harghita County. Residents can switch villages, find a bus and save the services they use most.
+
+**[Mafinom+](https://codenest-studio.pages.dev/?demo=loyalty)**　`Google Wallet` `JavaScript`　[Demo code](projects/site/demos/loyalty/)
+
+I connected a digital loyalty card to Google Wallet. The demo lets you collect stamps and redeem a coffee.
+
+[**Explore all 10 demos**](https://codenest-studio.pages.dev/#munkak)　·　[Run the examples locally](projects/#run-locally)
+
+<!-- Stack marks from Simple Icons (CC0), https://simpleicons.org/ -->

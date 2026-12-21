@@ -1,0 +1,160 @@
+@import url("../assets/fonts.css");
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font:
+    16px/1.5 Geist,
+    Arial,
+    sans-serif;
+}
+main {
+  width: min(1020px, 91%);
+  margin: 0 auto;
+  padding: clamp(22px, 6vh, 70px) 0;
+}
+header,
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+header {
+  padding-bottom: 18px;
+  border-bottom: 1px solid color-mix(in srgb, var(--ink) 20%, transparent);
+  margin-bottom: clamp(22px, 5vh, 50px);
+}
+header b,
+.cap {
+  font:
+    600 12px/1.55 "Geist Mono",
+    monospace;
+  text-transform: uppercase;
+  letter-spacing: 1.6px;
+}
+header span,
+small {
+  font-size: 13px;
+  opacity: 0.82;
+}
+h1,
+h2,
+p {
+  margin: 0;
+}
+h1 {
+  font-size: clamp(36px, 6vw, 72px);
+  line-height: 1.02;
+  letter-spacing: -0.055em;
+  font-weight: 550;
+}
+h2 {
+  font-size: clamp(23px, 3vw, 34px);
+  line-height: 1.12;
+  letter-spacing: -0.04em;
+}
+.split {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: clamp(26px, 5vw, 70px);
+  align-items: center;
+}
+.stack {
+  display: grid;
+  gap: 18px;
+  min-width: 0;
+}
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+  max-width: 100%;
+  min-width: 0;
+}
+button,
+select {
+  border: 1px solid color-mix(in srgb, var(--ink) 26%, transparent);
+  border-radius: 40px;
+  padding: 11px 20px;
+  font-size: 15px;
+  cursor: pointer;
+  background: var(--bg);
+  font-weight: 550;
+  touch-action: manipulation;
+}
+button:hover {
+  border-color: currentColor;
+}
+button:active {
+  transform: translateY(1px);
+}
+button.primary,
+button[aria-pressed="true"] {
+  background: var(--accent);
+  border-color: transparent;
+  color: var(--on);
+}
+button:disabled {
+  opacity: 0.42;
+  cursor: default;
+}
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 3px;
+}
+input[type="range"] {
+  accent-color: var(--accent);
+  width: 100%;
+  cursor: pointer;
+  margin: 8px 0;
+}
+section {
+  min-width: 0;
+}
+svg {
+  display: block;
+  max-width: 100%;
+}
+@media (max-width: 750px) {
+  .split {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  header {
+    gap: 4px;
+  }
+  header b {
+    width: 100%;
+  }
+  header span {
+    font-size: 12px;
+  }
+  main {
+    padding-bottom: 44px;
+  }
+  button {
+    padding: 10px 15px;
+  }
+  .stack {
+    gap: 14px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}

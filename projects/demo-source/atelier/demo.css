@@ -1,0 +1,50 @@
+.demo-notice {
+  position: relative;
+  z-index: 40;
+  background: #293624;
+  color: #d0e5c1;
+  padding: 8px 20px;
+  font: 9px Arial;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  min-height: 30px;
+}
+.demo-notice > span {
+  color: #b2c5a6;
+  font-size: 8px;
+}
+.demo-notice > button {
+  color: #e0f2d4;
+  font-size: 8px;
+  margin-left: auto;
+}
+.sidebar {
+  top: 30px !important;
+}
+.topbar {
+  top: 30px !important;
+}
+@media (max-width: 680px) {
+  .demo-notice {
+    font-size: 8px;
+    padding: 8px 12px;
+    min-height: 49px;
+    display: block;
+    padding-right: 80px;
+    line-height: 1.5;
+  }
+  .demo-notice > span {
+    font-size: 7px;
+    display: block;
+  }
+  .demo-notice > button {
+    position: absolute;
+    right: 12px;
+    top: 17px;
+  }
+  .sidebar,
+  .topbar {
+    top: 49px !important;
+  }
+}

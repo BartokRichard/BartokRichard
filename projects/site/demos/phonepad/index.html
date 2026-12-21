@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="hu">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  /><title>PhonePad</title>
+  <link rel="stylesheet" href="../samples.css" />
+  <style>
+    body {
+      --bg: #231c44;
+      --ink: white;
+      --accent: #deff73;
+      --on: #221c3c;
+      background: radial-gradient(ellipse at 30% 100%, #453981, #181531);
+      min-height: 100vh;
+    }
+    #panel {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 5%;
+      border-radius: 38px;
+      padding: clamp(13px, 3vw, 32px);
+      background: #100f25;
+      box-shadow: 0 12px 0 #09091c;
+    }
+    #pad {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 4px;
+      align-self: center;
+    }
+    #pad button {
+      padding: 0;
+      border-radius: 15%;
+      background: #403961;
+      aspect-ratio: 1;
+      border: none;
+      font-size: clamp(21px, 4vw, 36px);
+      color: white;
+      box-shadow: 0 4px 0 #26203b;
+      touch-action: none;
+    }
+    #pad button:active {
+      background: #9885ff;
+    }
+    #pad button:first-child {
+      grid-column: 2;
+    }
+    #pad button:nth-child(2) {
+      grid-column: 1;
+    }
+    #pad button:nth-child(5) {
+      grid-column: 2;
+    }
+    #pad button#center {
+      background: #deff73;
+      color: #1c1533;
+      font-size: 15px;
+      border-radius: 50%;
+    }
+    #map {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      gap: 3px;
+      align-self: center;
+    }
+    #map i {
+      background: #2b2649;
+      aspect-ratio: 1;
+      border-radius: 15%;
+    }
+    #map .player {
+      background: #ab93ff;
+      box-shadow: 0 0 18px #9789ff;
+    }
+    #map .coin {
+      background: #deff73;
+      border-radius: 100%;
+      box-shadow: 0 0 12px #c5ff00;
+    }
+    #score {
+      font:
+        500 26px "Geist Mono",
+        monospace;
+      color: #deff73;
+    }
+  </style>
+  <main>
+    <header>
+      <b>PhonePad / Vezérlő</b
+      ><span>Böngészős próba · Nem csatlakozik számítógéphez</span>
+    </header>
+    <div class="split">
+      <section class="stack">
+        <div id="panel">
+          <div id="pad">
+            <button aria-label="Fel">↑</button
+            ><button aria-label="Balra">←</button
+            ><button id="center" aria-label="Begyűjtés">A</button
+            ><button aria-label="Jobbra">→</button
+            ><button aria-label="Le">↓</button>
+          </div>
+          <div id="map" aria-label="Játéktér"></div>
+        </div>
+      </section>
+      <section class="stack">
+        <h1>PhonePad</h1>
+        <p>
+          Vidd a lila jelölőt a zöld pontra, majd nyomd meg az A gombot! A
+          nyílbillentyűkkel és a szóközzel is játszhatsz.
+        </p>
+        <div class="row">
+          <span id="score" aria-live="polite"></span
+          ><button id="reset">Új kör</button>
+        </div>
+        <small
+          >Az eredeti PhonePad a telefonodat vezeték nélküli játékvezérlővé
+          alakítja Windows alatt. Itt a gombokat próbálhatod ki.</small
+        >
+      </section>
+    </div>
+  </main>
+  <script>
+    let x, y, points;
+    const goals = [12, 43, 24, 2, 47],
+      dirs = [
+        [0, -1],
+        [-1, 0],
+        [0, 0],
+        [1, 0],
+        [0, 1],
+      ];
+    const score = document.querySelector("#score"),
+      map = document.querySelector("#map");
+    function draw() {
+      map.innerHTML = Array.from(
+        { length: 49 },
+        (_, i) =>
+          '<i class="' +
+          (i === y * 7 + x ? "player " : "") +
+          (i === goals[points] ? "coin" : "") +
+          '"></i>',
+      ).join("");
+      score.textContent =
+        points === 5
+          ? "5/5 · Sikerült!"
+          : y * 7 + x === goals[points]
+            ? "Nyomj A-t!"
+            : points + " / 5";
+    }
+    function act(n) {
+      if (points === 5) return;
+      const [dx, dy] = dirs[n];
+      x = Math.min(6, Math.max(0, x + dx));
+      y = Math.min(6, Math.max(0, y + dy));
+      if (n === 2 && y * 7 + x === goals[points]) points++;
+      draw();
+    }
+    document
+      .querySelectorAll("#pad button")
+      .forEach((b, i) => (b.onclick = () => act(i)));
+    document.onkeydown = (e) => {
+      const n = [
+        "ArrowUp",
+        "ArrowLeft",
+        " ",
+        "ArrowRight",
+        "ArrowDown",
+      ].indexOf(e.key);
+      if (n >= 0) {
+        e.preventDefault();
+        act(n);
+      }
+    };
+    function reset() {
+      x = 2;
+      y = 3;
+      points = 0;
+      draw();
+    }
+    document.getElementById("reset").onclick = reset;
+    reset();
+  </script>
+</html>

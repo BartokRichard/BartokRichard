@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="hu">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>Csíkszentsimon — Két falu. Egy közösség.</title
+  ><link rel="stylesheet" href="style.css" />
+  <body>
+    <div class="global-demo" role="note">
+      Bemutató · Mintaadatokat használj. Az űrlapokat a böngésződ tárolja.
+    </div>
+    <aside>
+      <a class="brand" href="#"
+        ><span>♧</span> Csíkszentsimon<small>KÉT FALU. EGY KÖZÖSSÉG.</small></a
+      >
+      <nav>
+        <button data-page="home">⌂ &nbsp; Kezdőlap</button
+        ><button data-page="explore">◇ &nbsp; Felfedezés</button
+        ><button data-page="office">▤ &nbsp; Ügyintézés</button
+        ><button data-page="saved">♡ &nbsp; Mentett tartalmak</button>
+      </nav>
+      <div class="side-bottom">
+        A hely, ahová tartozunk.
+        <p>Csíkszentsimon · Csatószeg</p>
+        <span class="demo">INTERAKTÍV BEMUTATÓ</span>
+      </div>
+    </aside>
+    <main>
+      <header>
+        <span id="breadcrumb">Kezdőlap</span
+        ><button id="notifications" aria-label="Értesítések">
+          ♧ Értesítések
+        </button>
+      </header>
+      <div class="demo-note">
+        Bemutatóverzió · A tartalmak és időpontok mintaadatok, az űrlapok
+        helyben működnek.
+      </div>
+      <section id="hero">
+        <div class="hero-copy">
+          <span class="eyebrow">OTTHON A CSÍKI-MEDENCÉBEN</span>
+          <h1>Itthon,<br />a községben.</h1>
+          <p>
+            Két falu történetei, lehetőségei és mindennapjai.<br />Minden, ami
+            közelebb hoz minket.
+          </p>
+          <label class="search"
+            ><span>⌕</span
+            ><input
+              id="search"
+              placeholder="Mit keresel a községben?"
+              aria-label="Keresés a községben"
+            /><kbd>↵</kbd></label
+          >
+        </div>
+        <div class="hero-tag">♧ &nbsp; Csíkszentsimon & Csatószeg</div>
+      </section>
+      <div class="filters" role="group" aria-label="Település">
+        <button data-village="Mindkét falu" class="selected">
+          Mindkét falu</button
+        ><button data-village="Csíkszentsimon">Csíkszentsimon</button
+        ><button data-village="Csatószeg">Csatószeg</button>
+      </div>
+      <section id="content"></section>
+      <footer>
+        Csíkszentsimon község
+        <span>Két falu. Egy közösség. · Bemutató webalkalmazás</span>
+      </footer>
+    </main>
+    <div class="bottom-nav">
+      <button data-page="home">⌂<small>Kezdőlap</small></button
+      ><button data-page="explore">◇<small>Felfedezés</small></button
+      ><button data-page="office">▤<small>Ügyintézés</small></button
+      ><button data-page="saved">♡<small>Mentett</small></button>
+    </div>
+    <dialog id="modal">
+      <button class="close" aria-label="Bezárás">✕</button>
+      <div id="modal-content"></div>
+    </dialog>
+    <div id="toast" role="status"></div>
+    <script src="local.js"></script>
+    <script src="weather.js"></script>
+    <script src="improvements.js"></script>
+  </body>
+</html>

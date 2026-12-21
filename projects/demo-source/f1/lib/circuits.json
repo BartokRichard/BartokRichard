@@ -1,0 +1,1482 @@
+{
+  "schema_version": 1,
+  "verified_on": "2026-10-09",
+  "calendar_source_url": "https://www.formula1.com/en/racing/2026",
+  "current_calendar_slugs": [
+    "bahrain",
+    "singapore",
+    "united-states",
+    "mexico",
+    "australia",
+    "china",
+    "japan",
+    "miami",
+    "canada",
+    "monaco",
+    "barcelona-catalunya",
+    "austria",
+    "great-britain",
+    "belgium",
+    "hungary",
+    "netherlands",
+    "italy",
+    "spain",
+    "azerbaijan",
+    "brazil",
+    "las-vegas",
+    "qatar",
+    "united-arab-emirates"
+  ],
+  "notes": [
+    "A pályarajzok és képazonosítók a hivatalos oldal HTML-jéből származnak.",
+    "A szintprofilok történeti, 2016-os hivatalos F1 grafikák.",
+    "Az izometrikus grafika nem azonos a műszakilag hiteles magassági felméréssel; ellenőrzött 2026-os izometrikus/topográfiai ábrát nem találtam.",
+    "A corners érték csak külön ellenőrzött hivatalos adat után tölthető ki.",
+    "A jövőbeli futamok 2026-os médiatári névvel közzétett rajzain előfordulhatnak korábbi technikai jelölések; a nyomvonal bemutatására alkalmasak, a zónaszabályokhoz külön friss forrás szükséges."
+  ],
+  "circuits": [
+    {
+      "slug": "bahrain",
+      "official_page_url": "https://www.formula1.com/en/racing/2026/bahrain",
+      "canonical_url": "https://www.formula1.com/en/racing/2026/bahrain",
+      "page_status": 200,
+      "race_title": "FORMULA 1 GULF AIR BAHRAIN GRAND PRIX IN MALAYSIA 2026",
+      "track_map_url": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/common/f1/2026/track/2026trackkualalumpurdetailed.webp",
+      "map_source": "official-page-img-src",
+      "hero_photo_url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/fom-website/2018-redesign-assets/Racehub%20header%20images%2016x9/Malaysia.webp",
+      "hero_alt": "",
+      "circuit_length_km": 5.543,
+      "laps": 56,
+      "first_grand_prix": 1999,
+      "race_distance_km": 310.417,
+      "corners": 15,
+      "corners_source": "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-sepang-international-circuit.2KTLvyxBXmwVftSJxmYeZ2",
+      "outline_assets": [
+        {
+          "public_id": "common/f1/2026/track/2026trackkualalumpurblackoutline",
+          "source": "official-page-hydration",
+          "url": "https://media.formula1.com/image/upload/f_auto/q_auto/common/f1/2026/track/2026trackkualalumpurblackoutline",
+          "verification": {
+            "http_status": 200,
+            "content_type": "image/png",
+            "final_url": "https://media.formula1.com/image/upload/f_auto/q_auto/common/f1/2026/track/2026trackkualalumpurblackoutline",
+            "public_id": null
+          }
+        }
+      ],
+      "track_map_verification": {
+        "http_status": 200,
+        "content_type": "image/webp",
+        "final_url": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/common/f1/2026/track/2026trackkualalumpurdetailed.webp",
+        "public_id": "common/f1/2026/track/2026trackkualalumpurdetailed"
+      },
+      "hero_photo_verification": {
+        "http_status": 200,
+        "content_type": "image/webp",
+        "final_url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/fom-website/2018-redesign-assets/Racehub%20header%20images%2016x9/Malaysia.webp",
+        "public_id": "fom-website/2018-redesign-assets/Racehub%20header%20images%2016x9/Malaysia"
+      },
+      "circuit_name": "Sepang International Circuit",
+      "in_current_calendar": true,
+      "aliases": [
+        "malaysia",
+        "sepang"
+      ],
+      "venue_note": "Az aktuális 2026 hivatalos Bahrain-oldal a Malaysiában, Sepangban megrendezett futamhoz tartozik. A forrásfájl eredeti Sakhir sorával nem szabad automatikusan összevonni.",
+      "elevation_profile": {
+        "url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/manual/Misc/Topography/malaysia.webp",
+        "public_id": "content/dam/fom-website/manual/Misc/Topography/malaysia",
+        "official_source_url": "https://www.formula1.com/en/latest/article/highs-and-lows-which-f1-track-has-the-most-elevation-changes-.7I9JEcBw3R2AqXbnJ6hyvc.7I9JEcBw3R2AqXbnJ6hyvc",
+        "source_date": "2016-10-21",
+        "elevation_range_metres": 22.0,
+        "status": "historical-official-profile",
+        "layout_current_for_2026": false,
+        "label_hu": "Hivatalos F1 szintprofil · 2016-os referencia",
+        "note": "Az adat és a grafika 2016-os; a nyomvonal és a kanyarszámozás azóta változhatott. Nem 2026-os magassági felmérés.",
+        "verification": {
+          "http_status": 200,
+          "content_type": "image/webp",
+          "final_url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/manual/Misc/Topography/malaysia.webp",
+          "public_id": "content/dam/fom-website/manual/Misc/Topography/malaysia"
+        }
+      }
+    },
+    {
+      "slug": "singapore",
+      "official_page_url": "https://www.formula1.com/en/racing/2026/singapore",
+      "canonical_url": "https://www.formula1.com/en/racing/2026/singapore",
+      "page_status": 200,
+      "race_title": "FORMULA 1 SINGAPORE AIRLINES SINGAPORE GRAND PRIX 2026",
+      "track_map_url": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/common/f1/2026/track/2026tracksingaporedetailed.webp",
+      "map_source": "official-page-img-src",
+      "hero_photo_url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/2018-redesign-assets/Racehub%20header%20images%2016x9/Singapore.webp",
+      "hero_alt": "Formula One World Championship",
+      "circuit_length_km": 4.927,
+      "laps": 62,
+      "first_grand_prix": 2008,
+      "race_distance_km": 305.337,
+      "corners": 19,
+      "corners_source": "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-marina-bay-street-circuit.3d9yfiqIKoQhcMnRLESWbz.3d9yfiqIKoQhcMnRLESWbz",
+      "outline_assets": [
+        {
+          "public_id": "common/f1/2026/track/2026tracksingaporeblackoutline",
+          "source": "official-page-hydration",
+          "url": "https://media.formula1.com/image/upload/f_auto/q_auto/common/f1/2026/track/2026tracksingaporeblackoutline",
+          "verification": {
+            "http_status": 200,
+            "content_type": "image/png",
+            "final_url": "https://media.formula1.com/image/upload/f_auto/q_auto/common/f1/2026/track/2026tracksingaporeblackoutline",
+            "public_id": null
+          }
+        }
+      ],
+      "track_map_verification": {
+        "http_status": 200,
+        "content_type": "image/webp",
+        "final_url": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/common/f1/2026/track/2026tracksingaporedetailed.webp",
+        "public_id": "common/f1/2026/track/2026tracksingaporedetailed"
+      },
+      "hero_photo_verification": {
+        "http_status": 200,
+        "content_type": "image/webp",
+        "final_url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/2018-redesign-assets/Racehub%20header%20images%2016x9/Singapore.webp",
+        "public_id": "content/dam/fom-website/2018-redesign-assets/Racehub%20header%20images%2016x9/Singapore"
+      },
+      "circuit_name": "Marina Bay Street Circuit",
+      "in_current_calendar": true,
+      "aliases": [],
+      "elevation_profile": {
+        "url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/manual/Misc/Topography/singapore.webp",
+        "public_id": "content/dam/fom-website/manual/Misc/Topography/singapore",
+        "official_source_url": "https://www.formula1.com/en/latest/article/highs-and-lows-which-f1-track-has-the-most-elevation-changes-.7I9JEcBw3R2AqXbnJ6hyvc.7I9JEcBw3R2AqXbnJ6hyvc",
+        "source_date": "2016-10-21",
+        "elevation_range_metres": 5.3,
+        "status": "historical-official-profile",
+        "layout_current_for_2026": false,
+        "label_hu": "Hivatalos F1 szintprofil · 2016-os referencia",
+        "note": "Az adat és a grafika 2016-os; a nyomvonal és a kanyarszámozás azóta változhatott. Nem 2026-os magassági felmérés.",
+        "verification": {
+          "http_status": 200,
+          "content_type": "image/webp",
+          "final_url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/manual/Misc/Topography/singapore.webp",
+          "public_id": "content/dam/fom-website/manual/Misc/Topography/singapore"
+        }
+      }
+    },
+    {
+      "slug": "united-states",
+      "official_page_url": "https://www.formula1.com/en/racing/2026/united-states",
+      "canonical_url": "https://www.formula1.com/en/racing/2026/united-states",
+      "page_status": 200,
+      "race_title": "FORMULA 1 MSC CRUISES UNITED STATES GRAND PRIX 2026",
+      "track_map_url": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/common/f1/2026/track/2026trackaustindetailed.webp",
+      "map_source": "official-page-img-src",
+      "hero_photo_url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/2018-redesign-assets/Racehub%20header%20images%2016x9/USA.webp",
+      "hero_alt": "BAHRAIN INTERNATIONAL CIRCUIT, BAHRAIN - APRIL 08: Sebastian Vettel, Ferrari SF71H, leads Valtteri",
+      "circuit_length_km": 5.513,
+      "laps": 56,
+      "first_grand_prix": 2012,
+      "race_distance_km": 308.405,
+      "corners": 20,
+      "corners_source": "https://www.formula1.com/en/latest/article/need-to-know-the-most-important-facts-stats-and-trivia-ahead-of-the-2025-united-states-grand-prix.1jmVcZ1nggWJpoUO6OLkjA.1jmVcZ1nggWJpoUO6OLkjA",
+      "outline_assets": [
+        {
+          "public_id": "common/f1/2026/track/2026trackaustinblackoutline",
+          "source": "official-page-hydration",
+          "url": "https://media.formula1.com/image/upload/f_auto/q_auto/common/f1/2026/track/2026trackaustinblackoutline",
+          "verification": {
+            "http_status": 200,
+            "content_type": "image/png",
+            "final_url": "https://media.formula1.com/image/upload/f_auto/q_auto/common/f1/2026/track/2026trackaustinblackoutline",
+            "public_id": null
+          }
+        }
+      ],
+      "track_map_verification": {
+        "http_status": 200,
+        "content_type": "image/webp",
+        "final_url": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/common/f1/2026/track/2026trackaustindetailed.webp",
+        "public_id": "common/f1/2026/track/2026trackaustindetailed"
+      },
+      "hero_photo_verification": {
+        "http_status": 200,
+        "content_type": "image/webp",
+        "final_url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/2018-redesign-assets/Racehub%20header%20images%2016x9/USA.webp",
+        "public_id": "content/dam/fom-website/2018-redesign-assets/Racehub%20header%20images%2016x9/USA"
+      },
+      "circuit_name": "Circuit of The Americas",
+      "in_current_calendar": true,
+      "aliases": [
+        "usa",
+        "austin",
+        "cota"
+      ],
+      "elevation_profile": {
+        "url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/manual/Misc/Topography/usa.webp",
+        "public_id": "content/dam/fom-website/manual/Misc/Topography/usa",
+        "official_source_url": "https://www.formula1.com/en/latest/article/highs-and-lows-which-f1-track-has-the-most-elevation-changes-.7I9JEcBw3R2AqXbnJ6hyvc.7I9JEcBw3R2AqXbnJ6hyvc",
+        "source_date": "2016-10-21",
+        "elevation_range_metres": 30.9,
+        "status": "historical-official-profile",
+        "layout_current_for_2026": false,
+        "label_hu": "Hivatalos F1 szintprofil · 2016-os referencia",
+        "note": "Az adat és a grafika 2016-os; a nyomvonal és a kanyarszámozás azóta változhatott. Nem 2026-os magassági felmérés.",
+        "verification": {
+          "http_status": 200,
+          "content_type": "image/webp",
+          "final_url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/manual/Misc/Topography/usa.webp",
+          "public_id": "content/dam/fom-website/manual/Misc/Topography/usa"
+        }
+      }
+    },
+    {
+      "slug": "mexico",
+      "official_page_url": "https://www.formula1.com/en/racing/2026/mexico",
+      "canonical_url": "https://www.formula1.com/en/racing/2026/mexico",
+      "page_status": 200,
+      "race_title": "FORMULA 1 GRAN PREMIO DE LA CIUDAD DE MÉXICO 2026",
+      "track_map_url": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/common/f1/2026/track/2026trackmexicocitydetailed.webp",
+      "map_source": "official-page-img-src",
+      "hero_photo_url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/2018-redesign-assets/Racehub%20header%20images%2016x9/Mexico.webp",
+      "hero_alt": "Mexico.jpg",
+      "circuit_length_km": 4.304,
+      "laps": 71,
+      "first_grand_prix": 1963,
+      "race_distance_km": 305.354,
+      "corners": 17,
+      "corners_source": "https://www.formula1.com/en/latest/article/need-to-know-the-most-important-facts-stats-and-trivia-ahead-of-the-2024-mexico-city.1h3w7llCmLdZJbmfTUwUWs",
+      "outline_assets": [
+        {
+          "public_id": "common/f1/2026/track/2026trackmexicocityblackoutline",
+          "source": "official-page-hydration",
+          "url": "https://media.formula1.com/image/upload/f_auto/q_auto/common/f1/2026/track/2026trackmexicocityblackoutline",
+          "verification": {
+            "http_status": 200,
+            "content_type": "image/png",
+            "final_url": "https://media.formula1.com/image/upload/f_auto/q_auto/common/f1/2026/track/2026trackmexicocityblackoutline",
+            "public_id": null
+          }
+        }
+      ],
+      "track_map_verification": {
+        "http_status": 200,
+        "content_type": "image/webp",
+        "final_url": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/common/f1/2026/track/2026trackmexicocitydetailed.webp",
+        "public_id": "common/f1/2026/track/2026trackmexicocitydetailed"
+      },
+      "hero_photo_verification": {
+        "http_status": 200,
+        "content_type": "image/webp",
+        "final_url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/2018-redesign-assets/Racehub%20header%20images%2016x9/Mexico.webp",
+        "public_id": "content/dam/fom-website/2018-redesign-assets/Racehub%20header%20images%2016x9/Mexico"
+      },
+      "circuit_name": "Autódromo Hermanos Rodríguez",
+      "in_current_calendar": true,
+      "aliases": [],
+      "elevation_profile": {
+        "url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/manual/Misc/Topography/mexico.webp",
+        "public_id": "content/dam/fom-website/manual/Misc/Topography/mexico",
+        "official_source_url": "https://www.formula1.com/en/latest/article/highs-and-lows-which-f1-track-has-the-most-elevation-changes-.7I9JEcBw3R2AqXbnJ6hyvc.7I9JEcBw3R2AqXbnJ6hyvc",
+        "source_date": "2016-10-21",
+        "elevation_range_metres": 2.8,
+        "status": "historical-official-profile",
+        "layout_current_for_2026": false,
+        "label_hu": "Hivatalos F1 szintprofil · 2016-os referencia",
+        "note": "Az adat és a grafika 2016-os; a nyomvonal és a kanyarszámozás azóta változhatott. Nem 2026-os magassági felmérés.",
+        "verification": {
+          "http_status": 200,
+          "content_type": "image/webp",
+          "final_url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/manual/Misc/Topography/mexico.webp",
+          "public_id": "content/dam/fom-website/manual/Misc/Topography/mexico"
+        }
+      }
+    },
+    {
+      "slug": "australia",
+      "official_page_url": "https://www.formula1.com/en/racing/2026/australia",
+      "canonical_url": "https://www.formula1.com/en/racing/2026/australia",
+      "page_status": 200,
+      "race_title": "FORMULA 1 QATAR AIRWAYS AUSTRALIAN GRAND PRIX 2026",
+      "track_map_url": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/common/f1/2026/track/2026trackmelbournedetailed.webp",
+      "map_source": "official-page-img-src",
+      "hero_photo_url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/2018-redesign-assets/Racehub%20header%20images%2016x9/Australia.webp",
+      "hero_alt": "Formula One World Championship",
+      "circuit_length_km": 5.278,
+      "laps": 58,
+      "first_grand_prix": 1996,
+      "race_distance_km": 306.124,
+      "corners": 14,
+      "corners_source": "https://www.formula1.com/en/latest/article/circuit-guide-2026-australian-grand-prix-albert-park.19zPlhKhMbTaVNFIPKAAMa.19zPlhKhMbTaVNFIPKAAMa",
+      "outline_assets": [
+        {
+          "public_id": "common/f1/2026/track/2026trackmelbourneblackoutline",
+          "source": "official-page-hydration",
+          "url": "https://media.formula1.com/image/upload/f_auto/q_auto/common/f1/2026/track/2026trackmelbourneblackoutline",
+          "verification": {
+            "http_status": 200,
+            "content_type": "image/png",
+            "final_url": "https://media.formula1.com/image/upload/f_auto/q_auto/common/f1/2026/track/2026trackmelbourneblackoutline",
+            "public_id": null
+          }
+        }
+      ],
+      "track_map_verification": {
+        "http_status": 200,
+        "content_type": "image/webp",
+        "final_url": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/common/f1/2026/track/2026trackmelbournedetailed.webp",
+        "public_id": "common/f1/2026/track/2026trackmelbournedetailed"
+      },
+      "hero_photo_verification": {
+        "http_status": 200,
+        "content_type": "image/webp",
+        "final_url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/2018-redesign-assets/Racehub%20header%20images%2016x9/Australia.webp",
+        "public_id": "content/dam/fom-website/2018-redesign-assets/Racehub%20header%20images%2016x9/Australia"
+      },
+      "circuit_name": "Albert Park Grand Prix Circuit",
+      "in_current_calendar": true,
+      "aliases": [],
+      "elevation_profile": {
+        "url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/manual/Misc/Topography/australia.webp",
+        "public_id": "content/dam/fom-website/manual/Misc/Topography/australia",
+        "official_source_url": "https://www.formula1.com/en/latest/article/highs-and-lows-which-f1-track-has-the-most-elevation-changes-.7I9JEcBw3R2AqXbnJ6hyvc.7I9JEcBw3R2AqXbnJ6hyvc",
+        "source_date": "2016-10-21",
+        "elevation_range_metres": 2.6,
+        "status": "historical-official-profile",
+        "layout_current_for_2026": false,
+        "label_hu": "Hivatalos F1 szintprofil · 2016-os referencia",
+        "note": "Az adat és a grafika 2016-os; a nyomvonal és a kanyarszámozás azóta változhatott. Nem 2026-os magassági felmérés.",
+        "verification": {
+          "http_status": 200,
+          "content_type": "image/webp",
+          "final_url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/manual/Misc/Topography/australia.webp",
+          "public_id": "content/dam/fom-website/manual/Misc/Topography/australia"
+        }
+      }
+    },
+    {
+      "slug": "china",
+      "official_page_url": "https://www.formula1.com/en/racing/2026/china",
+      "canonical_url": "https://www.formula1.com/en/racing/2026/china",
+      "page_status": 200,
+      "race_title": "FORMULA 1 HEINEKEN CHINESE GRAND PRIX 2026",
+      "track_map_url": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/common/f1/2026/track/2026trackshanghaidetailed.webp",
+      "map_source": "official-page-img-src",
+      "hero_photo_url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/2018-redesign-assets/Racehub%20header%20images%2016x9/China.webp",
+      "hero_alt": "China.jpg",
+      "circuit_length_km": 5.451,
+      "laps": 56,
+      "first_grand_prix": 2004,
+      "race_distance_km": 305.066,
+      "corners": 16,
+      "corners_source": "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-shanghai-international.1b0f0ghbsPMRsHJoHTt6eB.1b0f0ghbsPMRsHJoHTt6eB",
+      "outline_assets": [
+        {
+          "public_id": "common/f1/2026/track/2026trackshanghaiblackoutline",
+          "source": "official-page-hydration",
+          "url": "https://media.formula1.com/image/upload/f_auto/q_auto/common/f1/2026/track/2026trackshanghaiblackoutline",
+          "verification": {
+            "http_status": 200,
+            "content_type": "image/png",
+            "final_url": "https://media.formula1.com/image/upload/f_auto/q_auto/common/f1/2026/track/2026trackshanghaiblackoutline",
+            "public_id": null
+          }
+        }
+      ],
+      "track_map_verification": {
+        "http_status": 200,
+        "content_type": "image/webp",
+        "final_url": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/common/f1/2026/track/2026trackshanghaidetailed.webp",
+        "public_id": "common/f1/2026/track/2026trackshanghaidetailed"
+      },
+      "hero_photo_verification": {
+        "http_status": 200,
+        "content_type": "image/webp",
+        "final_url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/2018-redesign-assets/Racehub%20header%20images%2016x9/China.webp",
+        "public_id": "content/dam/fom-website/2018-redesign-assets/Racehub%20header%20images%2016x9/China"
+      },
+      "circuit_name": "Shanghai International Circuit",
+      "in_current_calendar": true,
+      "aliases": [],
+      "elevation_profile": {
+        "url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/manual/Misc/Topography/china.webp",
+        "public_id": "content/dam/fom-website/manual/Misc/Topography/china",
+        "official_source_url": "https://www.formula1.com/en/latest/article/highs-and-lows-which-f1-track-has-the-most-elevation-changes-.7I9JEcBw3R2AqXbnJ6hyvc.7I9JEcBw3R2AqXbnJ6hyvc",
+        "source_date": "2016-10-21",
+        "elevation_range_metres": 7.4,
+        "status": "historical-official-profile",
+        "layout_current_for_2026": false,
+        "label_hu": "Hivatalos F1 szintprofil · 2016-os referencia",
+        "note": "Az adat és a grafika 2016-os; a nyomvonal és a kanyarszámozás azóta változhatott. Nem 2026-os magassági felmérés.",
+        "verification": {
+          "http_status": 200,
+          "content_type": "image/webp",
+          "final_url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/manual/Misc/Topography/china.webp",
+          "public_id": "content/dam/fom-website/manual/Misc/Topography/china"
+        }
+      }
+    },
+    {
+      "slug": "japan",
+      "official_page_url": "https://www.formula1.com/en/racing/2026/japan",
+      "canonical_url": "https://www.formula1.com/en/racing/2026/japan",
+      "page_status": 200,
+      "race_title": "FORMULA 1 ARAMCO JAPANESE GRAND PRIX 2026",
+      "track_map_url": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/common/f1/2026/track/2026tracksuzukadetailed.webp",
+      "map_source": "official-page-img-src",
+      "hero_photo_url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/2018-redesign-assets/Racehub%20header%20images%2016x9/Japan.webp",
+      "hero_alt": "Formula One World Championship",
+      "circuit_length_km": 5.807,
+      "laps": 53,
+      "first_grand_prix": 1987,
+      "race_distance_km": 307.471,
+      "corners": 18,
+      "corners_source": "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-suzuka-circuit.2BbgsRdkeux78UBGbmYiZV",
+      "outline_assets": [
+        {
+          "public_id": "common/f1/2026/track/2026tracksuzukablackoutline",
+          "source": "official-page-hydration",
+          "url": "https://media.formula1.com/image/upload/f_auto/q_auto/common/f1/2026/track/2026tracksuzukablackoutline",
+          "verification": {
+            "http_status": 200,
+            "content_type": "image/png",
+            "final_url": "https://media.formula1.com/image/upload/f_auto/q_auto/common/f1/2026/track/2026tracksuzukablackoutline",
+            "public_id": null
+          }
+        }
+      ],
+      "track_map_verification": {
+        "http_status": 200,
+        "content_type": "image/webp",
+        "final_url": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/common/f1/2026/track/2026tracksuzukadetailed.webp",
+        "public_id": "common/f1/2026/track/2026tracksuzukadetailed"
+      },
+      "hero_photo_verification": {
+        "http_status": 200,
+        "content_type": "image/webp",
+        "final_url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/2018-redesign-assets/Racehub%20header%20images%2016x9/Japan.webp",
+        "public_id": "content/dam/fom-website/2018-redesign-assets/Racehub%20header%20images%2016x9/Japan"
+      },
+      "circuit_name": "Suzuka Circuit",
+      "in_current_calendar": true,
+      "aliases": [
+        "suzuka"
+      ],
+      "elevation_profile": {
+        "url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/manual/Misc/Topography/japan.webp",
+        "public_id": "content/dam/fom-website/manual/Misc/Topography/japan",
+        "official_source_url": "https://www.formula1.com/en/latest/article/highs-and-lows-which-f1-track-has-the-most-elevation-changes-.7I9JEcBw3R2AqXbnJ6hyvc.7I9JEcBw3R2AqXbnJ6hyvc",
+        "source_date": "2016-10-21",
+        "elevation_range_metres": 40.4,
+        "status": "historical-official-profile",
+        "layout_current_for_2026": false,
+        "label_hu": "Hivatalos F1 szintprofil · 2016-os referencia",
+        "note": "Az adat és a grafika 2016-os; a nyomvonal és a kanyarszámozás azóta változhatott. Nem 2026-os magassági felmérés.",
+        "verification": {
+          "http_status": 200,
+          "content_type": "image/webp",
+          "final_url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/manual/Misc/Topography/japan.webp",
+          "public_id": "content/dam/fom-website/manual/Misc/Topography/japan"
+        }
+      }
+    },
+    {
+      "slug": "miami",
+      "official_page_url": "https://www.formula1.com/en/racing/2026/miami",
+      "canonical_url": "https://www.formula1.com/en/racing/2026/miami",
+      "page_status": 200,
+      "race_title": "FORMULA 1 CRYPTO.COM MIAMI GRAND PRIX 2026",
+      "track_map_url": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/common/f1/2026/track/2026trackmiamidetailed.webp",
+      "map_source": "official-page-img-src",
+      "hero_photo_url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/2018-redesign-assets/Racehub%20header%20images%2016x9/Miami.webp",
+      "hero_alt": "Miami.jpg",
+      "circuit_length_km": 5.412,
+      "laps": 57,
+      "first_grand_prix": 2022,
+      "race_distance_km": 308.326,
+      "corners": 19,
+      "corners_source": "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-miami-international-autodrome.zMEQ1nU4xZKuvc9EsGXDr",
+      "outline_assets": [
+        {
+          "public_id": "common/f1/2026/track/2026trackmiamiblackoutline",
+          "source": "official-page-hydration",
+          "url": "https://media.formula1.com/image/upload/f_auto/q_auto/common/f1/2026/track/2026trackmiamiblackoutline",
+          "verification": {
+            "http_status": 200,
+            "content_type": "image/png",
+            "final_url": "https://media.formula1.com/image/upload/f_auto/q_auto/common/f1/2026/track/2026trackmiamiblackoutline",
+            "public_id": null
+          }
+        }
+      ],
+      "track_map_verification": {
+        "http_status": 200,
+        "content_type": "image/webp",
+        "final_url": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/common/f1/2026/track/2026trackmiamidetailed.webp",
+        "public_id": "common/f1/2026/track/2026trackmiamidetailed"
+      },
+      "hero_photo_verification": {
+        "http_status": 200,
+        "content_type": "image/webp",
+        "final_url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/2018-redesign-assets/Racehub%20header%20images%2016x9/Miami.webp",
+        "public_id": "content/dam/fom-website/2018-redesign-assets/Racehub%20header%20images%2016x9/Miami"
+      },
+      "circuit_name": "Miami International Autodrome",
+      "in_current_calendar": true,
+      "aliases": []
+    },
+    {
+      "slug": "canada",
+      "official_page_url": "https://www.formula1.com/en/racing/2026/canada",
+      "canonical_url": "https://www.formula1.com/en/racing/2026/canada",
+      "page_status": 200,
+      "race_title": "FORMULA 1 LENOVO GRAND PRIX DU CANADA 2026",
+      "track_map_url": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/common/f1/2026/track/2026trackmontrealdetailed.webp",
+      "map_source": "official-page-img-src",
+      "hero_photo_url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/2018-redesign-assets/Racehub%20header%20images%2016x9/Canada.webp",
+      "hero_alt": "Canada.jpg",
+      "circuit_length_km": 4.361,
+      "laps": 70,
+      "first_grand_prix": 1978,
+      "race_distance_km": 305.27,
+      "corners": 14,
+      "corners_source": "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-circuit-gilles-villeneuve.5RUqO9YE80jmCiuODWNX9g",
+      "outline_assets": [
+        {
+          "public_id": "common/f1/2026/track/2026trackmontrealblackoutline",
+          "source": "official-page-hydration",
+          "url": "https://media.formula1.com/image/upload/f_auto/q_auto/common/f1/2026/track/2026trackmontrealblackoutline",
+          "verification": {
+            "http_status": 200,
+            "content_type": "image/png",
+            "final_url": "https://media.formula1.com/image/upload/f_auto/q_auto/common/f1/2026/track/2026trackmontrealblackoutline",
+            "public_id": null
+          }
+        }
+      ],
+      "track_map_verification": {
+        "http_status": 200,
+        "content_type": "image/webp",
+        "final_url": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/common/f1/2026/track/2026trackmontrealdetailed.webp",
+        "public_id": "common/f1/2026/track/2026trackmontrealdetailed"
+      },
+      "hero_photo_verification": {
+        "http_status": 200,
+        "content_type": "image/webp",
+        "final_url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/2018-redesign-assets/Racehub%20header%20images%2016x9/Canada.webp",
+        "public_id": "content/dam/fom-website/2018-redesign-assets/Racehub%20header%20images%2016x9/Canada"
+      },
+      "circuit_name": "Circuit Gilles Villeneuve",
+      "in_current_calendar": true,
+      "aliases": [],
+      "elevation_profile": {
+        "url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/manual/Misc/Topography/canada.webp",
+        "public_id": "content/dam/fom-website/manual/Misc/Topography/canada",
+        "official_source_url": "https://www.formula1.com/en/latest/article/highs-and-lows-which-f1-track-has-the-most-elevation-changes-.7I9JEcBw3R2AqXbnJ6hyvc.7I9JEcBw3R2AqXbnJ6hyvc",
+        "source_date": "2016-10-21",
+        "elevation_range_metres": 5.2,
+        "status": "historical-official-profile",
+        "layout_current_for_2026": false,
+        "label_hu": "Hivatalos F1 szintprofil · 2016-os referencia",
+        "note": "Az adat és a grafika 2016-os; a nyomvonal és a kanyarszámozás azóta változhatott. Nem 2026-os magassági felmérés.",
+        "verification": {
+          "http_status": 200,
+          "content_type": "image/webp",
+          "final_url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/manual/Misc/Topography/canada.webp",
+          "public_id": "content/dam/fom-website/manual/Misc/Topography/canada"
+        }
+      }
+    },
+    {
+      "slug": "monaco",
+      "official_page_url": "https://www.formula1.com/en/racing/2026/monaco",
+      "canonical_url": "https://www.formula1.com/en/racing/2026/monaco",
+      "page_status": 200,
+      "race_title": "FORMULA 1 LOUIS VUITTON GRAND PRIX DE MONACO 2026",
+      "track_map_url": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/common/f1/2026/track/2026trackmontecarlodetailed.webp",
+      "map_source": "official-page-img-src",
+      "hero_photo_url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/2018-redesign-assets/Racehub%20header%20images%2016x9/Monaco.webp",
+      "hero_alt": "Monaco.jpg",
+      "circuit_length_km": 3.337,
+      "laps": 78,
+      "first_grand_prix": 1950,
+      "race_distance_km": 260.286,
+      "corners": 19,
+      "corners_source": "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-circuit-de-monaco.vFsmfGHr6RWyLFtxi58wi",
+      "outline_assets": [
+        {
+          "public_id": "common/f1/2026/track/2026trackmontecarloblackoutline",
+          "source": "official-page-hydration",
+          "url": "https://media.formula1.com/image/upload/f_auto/q_auto/common/f1/2026/track/2026trackmontecarloblackoutline",
+          "verification": {
+            "http_status": 200,
+            "content_type": "image/png",
+            "final_url": "https://media.formula1.com/image/upload/f_auto/q_auto/common/f1/2026/track/2026trackmontecarloblackoutline",
+            "public_id": null
+          }
+        }
+      ],
+      "track_map_verification": {
+        "http_status": 200,
+        "content_type": "image/webp",
+        "final_url": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/common/f1/2026/track/2026trackmontecarlodetailed.webp",
+        "public_id": "common/f1/2026/track/2026trackmontecarlodetailed"
+      },
+      "hero_photo_verification": {
+        "http_status": 200,
+        "content_type": "image/webp",
+        "final_url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/2018-redesign-assets/Racehub%20header%20images%2016x9/Monaco.webp",
+        "public_id": "content/dam/fom-website/2018-redesign-assets/Racehub%20header%20images%2016x9/Monaco"
+      },
+      "circuit_name": "Circuit de Monaco",
+      "in_current_calendar": true,
+      "aliases": [],
+      "elevation_profile": {
+        "url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/manual/Misc/Topography/monaco.webp",
+        "public_id": "content/dam/fom-website/manual/Misc/Topography/monaco",
+        "official_source_url": "https://www.formula1.com/en/latest/article/highs-and-lows-which-f1-track-has-the-most-elevation-changes-.7I9JEcBw3R2AqXbnJ6hyvc.7I9JEcBw3R2AqXbnJ6hyvc",
+        "source_date": "2016-10-21",
+        "elevation_range_metres": 42.0,
+        "status": "historical-official-profile",
+        "layout_current_for_2026": false,
+        "label_hu": "Hivatalos F1 szintprofil · 2016-os referencia",
+        "note": "Az adat és a grafika 2016-os; a nyomvonal és a kanyarszámozás azóta változhatott. Nem 2026-os magassági felmérés.",
+        "verification": {
+          "http_status": 200,
+          "content_type": "image/webp",
+          "final_url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/manual/Misc/Topography/monaco.webp",
+          "public_id": "content/dam/fom-website/manual/Misc/Topography/monaco"
+        }
+      }
+    },
+    {
+      "slug": "barcelona-catalunya",
+      "official_page_url": "https://www.formula1.com/en/racing/2026/barcelona-catalunya",
+      "canonical_url": "https://www.formula1.com/en/racing/2026/barcelona-catalunya",
+      "page_status": 200,
+      "race_title": "FORMULA 1 MSC CRUISES GRAN PREMIO DE BARCELONA-CATALUNYA 2026",
+      "track_map_url": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/common/f1/2026/track/2026trackcatalunyadetailed.webp",
+      "map_source": "official-page-img-src",
+      "hero_photo_url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/2018-redesign-assets/Racehub%20header%20images%2016x9/Spain.webp",
+      "hero_alt": "",
+      "circuit_length_km": 4.657,
+      "laps": 66,
+      "first_grand_prix": 1991,
+      "race_distance_km": 307.236,
+      "corners": 14,
+      "corners_source": "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-circuit-de-barcelona-catalunya.7i1UoRE8Za0Jk4LI0r68qk.7i1UoRE8Za0Jk4LI0r68qk",
+      "outline_assets": [
+        {
+          "public_id": "common/f1/2026/track/2026trackcatalunyablackoutline",
+          "source": "official-page-hydration",
+          "url": "https://media.formula1.com/image/upload/f_auto/q_auto/common/f1/2026/track/2026trackcatalunyablackoutline",
+          "verification": {
+            "http_status": 200,
+            "content_type": "image/png",
+            "final_url": "https://media.formula1.com/image/upload/f_auto/q_auto/common/f1/2026/track/2026trackcatalunyablackoutline",
+            "public_id": null
+          }
+        }
+      ],
+      "track_map_verification": {
+        "http_status": 200,
+        "content_type": "image/webp",
+        "final_url": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/common/f1/2026/track/2026trackcatalunyadetailed.webp",
+        "public_id": "common/f1/2026/track/2026trackcatalunyadetailed"
+      },
+      "hero_photo_verification": {
+        "http_status": 200,
+        "content_type": "image/webp",
+        "final_url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/2018-redesign-assets/Racehub%20header%20images%2016x9/Spain.webp",
+        "public_id": "content/dam/fom-website/2018-redesign-assets/Racehub%20header%20images%2016x9/Spain"
+      },
+      "circuit_name": "Circuit de Barcelona-Catalunya",
+      "in_current_calendar": true,
+      "aliases": [],
+      "elevation_profile": {
+        "url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/manual/Misc/Topography/spain.webp",
+        "public_id": "content/dam/fom-website/manual/Misc/Topography/spain",
+        "official_source_url": "https://www.formula1.com/en/latest/article/highs-and-lows-which-f1-track-has-the-most-elevation-changes-.7I9JEcBw3R2AqXbnJ6hyvc.7I9JEcBw3R2AqXbnJ6hyvc",
+        "source_date": "2016-10-21",
+        "elevation_range_metres": 29.6,
+        "status": "historical-official-profile",
+        "layout_current_for_2026": false,
+        "label_hu": "Hivatalos F1 szintprofil · 2016-os referencia",
+        "note": "Az adat és a grafika 2016-os; a nyomvonal és a kanyarszámozás azóta változhatott. Nem 2026-os magassági felmérés.",
+        "verification": {
+          "http_status": 200,
+          "content_type": "image/webp",
+          "final_url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/manual/Misc/Topography/spain.webp",
+          "public_id": "content/dam/fom-website/manual/Misc/Topography/spain"
+        }
+      }
+    },
+    {
+      "slug": "austria",
+      "official_page_url": "https://www.formula1.com/en/racing/2026/austria",
+      "canonical_url": "https://www.formula1.com/en/racing/2026/austria",
+      "page_status": 200,
+      "race_title": "FORMULA 1 LENOVO AUSTRIAN GRAND PRIX 2026",
+      "track_map_url": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/common/f1/2026/track/2026trackspielbergdetailed.webp",
+      "map_source": "official-page-img-src",
+      "hero_photo_url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/2018-redesign-assets/Racehub%20header%20images%2016x9/Austria.webp",
+      "hero_alt": "Austria.jpg",
+      "circuit_length_km": 4.326,
+      "laps": 71,
+      "first_grand_prix": 1970,
+      "race_distance_km": 307.026,
+      "corners": 10,
+      "corners_source": "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-red-bull-ring.76j6twpa7Be26Prj6fO90F",
+      "outline_assets": [
+        {
+          "public_id": "common/f1/2026/track/2026trackspielbergblackoutline",
+          "source": "official-page-hydration",
+          "url": "https://media.formula1.com/image/upload/f_auto/q_auto/common/f1/2026/track/2026trackspielbergblackoutline",
+          "verification": {
+            "http_status": 200,
+            "content_type": "image/png",
+            "final_url": "https://media.formula1.com/image/upload/f_auto/q_auto/common/f1/2026/track/2026trackspielbergblackoutline",
+            "public_id": null
+          }
+        }
+      ],
+      "track_map_verification": {
+        "http_status": 200,
+        "content_type": "image/webp",
+        "final_url": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/common/f1/2026/track/2026trackspielbergdetailed.webp",
+        "public_id": "common/f1/2026/track/2026trackspielbergdetailed"
+      },
+      "hero_photo_verification": {
+        "http_status": 200,
+        "content_type": "image/webp",
+        "final_url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/2018-redesign-assets/Racehub%20header%20images%2016x9/Austria.webp",
+        "public_id": "content/dam/fom-website/2018-redesign-assets/Racehub%20header%20images%2016x9/Austria"
+      },
+      "circuit_name": "Red Bull Ring",
+      "in_current_calendar": true,
+      "aliases": [],
+      "elevation_profile": {
+        "url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/manual/Misc/Topography/austria.webp",
+        "public_id": "content/dam/fom-website/manual/Misc/Topography/austria",
+        "official_source_url": "https://www.formula1.com/en/latest/article/highs-and-lows-which-f1-track-has-the-most-elevation-changes-.7I9JEcBw3R2AqXbnJ6hyvc.7I9JEcBw3R2AqXbnJ6hyvc",
+        "source_date": "2016-10-21",
+        "elevation_range_metres": 63.5,
+        "status": "historical-official-profile",
+        "layout_current_for_2026": false,
+        "label_hu": "Hivatalos F1 szintprofil · 2016-os referencia",
+        "note": "Az adat és a grafika 2016-os; a nyomvonal és a kanyarszámozás azóta változhatott. Nem 2026-os magassági felmérés.",
+        "verification": {
+          "http_status": 200,
+          "content_type": "image/webp",
+          "final_url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/manual/Misc/Topography/austria.webp",
+          "public_id": "content/dam/fom-website/manual/Misc/Topography/austria"
+        }
+      }
+    },
+    {
+      "slug": "great-britain",
+      "official_page_url": "https://www.formula1.com/en/racing/2026/great-britain",
+      "canonical_url": "https://www.formula1.com/en/racing/2026/great-britain",
+      "page_status": 200,
+      "race_title": "FORMULA 1 PIRELLI BRITISH GRAND PRIX 2026",
+      "track_map_url": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/common/f1/2026/track/2026tracksilverstonedetailed.webp",
+      "map_source": "official-page-img-src",
+      "hero_photo_url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/2018-redesign-assets/Racehub%20header%20images%2016x9/Great%20Britain.webp",
+      "hero_alt": "Great Britain.jpg",
+      "circuit_length_km": 5.891,
+      "laps": 52,
+      "first_grand_prix": 1950,
+      "race_distance_km": 306.198,
+      "corners": 18,
+      "corners_source": "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-silverstone-2026.5Sl0O8g393enBWVIkjRzOr",
+      "outline_assets": [
+        {
+          "public_id": "common/f1/2026/track/2026tracksilverstoneblackoutline",
+          "source": "official-page-hydration",
+          "url": "https://media.formula1.com/image/upload/f_auto/q_auto/common/f1/2026/track/2026tracksilverstoneblackoutline",
+          "verification": {
+            "http_status": 200,
+            "content_type": "image/png",
+            "final_url": "https://media.formula1.com/image/upload/f_auto/q_auto/common/f1/2026/track/2026tracksilverstoneblackoutline",
+            "public_id": null
+          }
+        }
+      ],
+      "track_map_verification": {
+        "http_status": 200,
+        "content_type": "image/webp",
+        "final_url": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/common/f1/2026/track/2026tracksilverstonedetailed.webp",
+        "public_id": "common/f1/2026/track/2026tracksilverstonedetailed"
+      },
+      "hero_photo_verification": {
+        "http_status": 200,
+        "content_type": "image/webp",
+        "final_url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/2018-redesign-assets/Racehub%20header%20images%2016x9/Great%20Britain.webp",
+        "public_id": "content/dam/fom-website/2018-redesign-assets/Racehub%20header%20images%2016x9/Great%20Britain"
+      },
+      "circuit_name": "Silverstone Circuit",
+      "in_current_calendar": true,
+      "aliases": [
+        "britain",
+        "silverstone"
+      ],
+      "elevation_profile": {
+        "url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/manual/Misc/Topography/britain.webp",
+        "public_id": "content/dam/fom-website/manual/Misc/Topography/britain",
+        "official_source_url": "https://www.formula1.com/en/latest/article/highs-and-lows-which-f1-track-has-the-most-elevation-changes-.7I9JEcBw3R2AqXbnJ6hyvc.7I9JEcBw3R2AqXbnJ6hyvc",
+        "source_date": "2016-10-21",
+        "elevation_range_metres": 11.3,
+        "status": "historical-official-profile",
+        "layout_current_for_2026": false,
+        "label_hu": "Hivatalos F1 szintprofil · 2016-os referencia",
+        "note": "Az adat és a grafika 2016-os; a nyomvonal és a kanyarszámozás azóta változhatott. Nem 2026-os magassági felmérés.",
+        "verification": {
+          "http_status": 200,
+          "content_type": "image/webp",
+          "final_url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/manual/Misc/Topography/britain.webp",
+          "public_id": "content/dam/fom-website/manual/Misc/Topography/britain"
+        }
+      }
+    },
+    {
+      "slug": "belgium",
+      "official_page_url": "https://www.formula1.com/en/racing/2026/belgium",
+      "canonical_url": "https://www.formula1.com/en/racing/2026/belgium",
+      "page_status": 200,
+      "race_title": "FORMULA 1 MOËT & CHANDON BELGIAN GRAND PRIX 2026",
+      "track_map_url": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/common/f1/2026/track/2026trackspafrancorchampsdetailed.webp",
+      "map_source": "official-page-img-src",
+      "hero_photo_url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/2018-redesign-assets/Racehub%20header%20images%2016x9/Belgium.webp",
+      "hero_alt": "BAHRAIN INTERNATIONAL CIRCUIT, BAHRAIN - APRIL 08: Sebastian Vettel, Ferrari SF71H, leads Valtteri Bottas, Mercedes AMG F1 W09, Kimi Raikkonen, Ferrari SF71H, and the rest of the field at the start of the race during the Bahrain GP at Bahrain International Circuit on April 08, 2018 in Bahrain International Circuit, Bahrain. (Photo by Andy Hone / LAT Images)",
+      "circuit_length_km": 7.004,
+      "laps": 44,
+      "first_grand_prix": 1950,
+      "race_distance_km": 308.054,
+      "corners": 19,
+      "corners_source": "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-circuit-de-spa-francorchamps.pC5N3J3W9LEj8REFvU6FX",
+      "outline_assets": [
+        {
+          "public_id": "common/f1/2026/track/2026trackspafrancorchampsblackoutline",
+          "source": "official-page-hydration",
+          "url": "https://media.formula1.com/image/upload/f_auto/q_auto/common/f1/2026/track/2026trackspafrancorchampsblackoutline",
+          "verification": {
+            "http_status": 200,
+            "content_type": "image/png",
+            "final_url": "https://media.formula1.com/image/upload/f_auto/q_auto/common/f1/2026/track/2026trackspafrancorchampsblackoutline",
+            "public_id": null
+          }
+        }
+      ],
+      "track_map_verification": {
+        "http_status": 200,
+        "content_type": "image/webp",
+        "final_url": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/common/f1/2026/track/2026trackspafrancorchampsdetailed.webp",
+        "public_id": "common/f1/2026/track/2026trackspafrancorchampsdetailed"
+      },
+      "hero_photo_verification": {
+        "http_status": 200,
+        "content_type": "image/webp",
+        "final_url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/2018-redesign-assets/Racehub%20header%20images%2016x9/Belgium.webp",
+        "public_id": "content/dam/fom-website/2018-redesign-assets/Racehub%20header%20images%2016x9/Belgium"
+      },
+      "circuit_name": "Circuit de Spa-Francorchamps",
+      "in_current_calendar": true,
+      "aliases": [
+        "spa"
+      ],
+      "elevation_profile": {
+        "url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/manual/Misc/Topography/belgium.webp",
+        "public_id": "content/dam/fom-website/manual/Misc/Topography/belgium",
+        "official_source_url": "https://www.formula1.com/en/latest/article/highs-and-lows-which-f1-track-has-the-most-elevation-changes-.7I9JEcBw3R2AqXbnJ6hyvc.7I9JEcBw3R2AqXbnJ6hyvc",
+        "source_date": "2016-10-21",
+        "elevation_range_metres": 102.2,
+        "status": "historical-official-profile",
+        "layout_current_for_2026": false,
+        "label_hu": "Hivatalos F1 szintprofil · 2016-os referencia",
+        "note": "Az adat és a grafika 2016-os; a nyomvonal és a kanyarszámozás azóta változhatott. Nem 2026-os magassági felmérés.",
+        "verification": {
+          "http_status": 200,
+          "content_type": "image/webp",
+          "final_url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/manual/Misc/Topography/belgium.webp",
+          "public_id": "content/dam/fom-website/manual/Misc/Topography/belgium"
+        }
+      }
+    },
+    {
+      "slug": "hungary",
+      "official_page_url": "https://www.formula1.com/en/racing/2026/hungary",
+      "canonical_url": "https://www.formula1.com/en/racing/2026/hungary",
+      "page_status": 200,
+      "race_title": "FORMULA 1 AWS HUNGARIAN GRAND PRIX 2026",
+      "track_map_url": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/common/f1/2026/track/2026trackhungaroringdetailed.webp",
+      "map_source": "official-page-img-src",
+      "hero_photo_url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/2018-redesign-assets/Racehub%20header%20images%2016x9/Hungary.webp",
+      "hero_alt": "Hungary.jpg",
+      "circuit_length_km": 4.381,
+      "laps": 70,
+      "first_grand_prix": 1986,
+      "race_distance_km": 306.63,
+      "corners": 14,
+      "corners_source": "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-hungaroring.4ddtLbzLWLRjli7Y793jqh",
+      "outline_assets": [
+        {
+          "public_id": "common/f1/2026/track/2026trackhungaroringblackoutline",
+          "source": "official-page-hydration",
+          "url": "https://media.formula1.com/image/upload/f_auto/q_auto/common/f1/2026/track/2026trackhungaroringblackoutline",
+          "verification": {
+            "http_status": 200,
+            "content_type": "image/png",
+            "final_url": "https://media.formula1.com/image/upload/f_auto/q_auto/common/f1/2026/track/2026trackhungaroringblackoutline",
+            "public_id": null
+          }
+        }
+      ],
+      "track_map_verification": {
+        "http_status": 200,
+        "content_type": "image/webp",
+        "final_url": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/common/f1/2026/track/2026trackhungaroringdetailed.webp",
+        "public_id": "common/f1/2026/track/2026trackhungaroringdetailed"
+      },
+      "hero_photo_verification": {
+        "http_status": 200,
+        "content_type": "image/webp",
+        "final_url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/2018-redesign-assets/Racehub%20header%20images%2016x9/Hungary.webp",
+        "public_id": "content/dam/fom-website/2018-redesign-assets/Racehub%20header%20images%2016x9/Hungary"
+      },
+      "circuit_name": "Hungaroring",
+      "in_current_calendar": true,
+      "aliases": [
+        "hungaroring"
+      ],
+      "elevation_profile": {
+        "url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/manual/Misc/Topography/hungary.webp",
+        "public_id": "content/dam/fom-website/manual/Misc/Topography/hungary",
+        "official_source_url": "https://www.formula1.com/en/latest/article/highs-and-lows-which-f1-track-has-the-most-elevation-changes-.7I9JEcBw3R2AqXbnJ6hyvc.7I9JEcBw3R2AqXbnJ6hyvc",
+        "source_date": "2016-10-21",
+        "elevation_range_metres": 34.7,
+        "status": "historical-official-profile",
+        "layout_current_for_2026": false,
+        "label_hu": "Hivatalos F1 szintprofil · 2016-os referencia",
+        "note": "Az adat és a grafika 2016-os; a nyomvonal és a kanyarszámozás azóta változhatott. Nem 2026-os magassági felmérés.",
+        "verification": {
+          "http_status": 200,
+          "content_type": "image/webp",
+          "final_url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/manual/Misc/Topography/hungary.webp",
+          "public_id": "content/dam/fom-website/manual/Misc/Topography/hungary"
+        }
+      }
+    },
+    {
+      "slug": "netherlands",
+      "official_page_url": "https://www.formula1.com/en/racing/2026/netherlands",
+      "canonical_url": "https://www.formula1.com/en/racing/2026/netherlands",
+      "page_status": 200,
+      "race_title": "FORMULA 1 HEINEKEN DUTCH GRAND PRIX 2026",
+      "track_map_url": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/common/f1/2026/track/2026trackzandvoortdetailed.webp",
+      "map_source": "official-page-img-src",
+      "hero_photo_url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/2018-redesign-assets/Racehub%20header%20images%2016x9/Netherlands.webp",
+      "hero_alt": "Netherlands.jpg",
+      "circuit_length_km": 4.259,
+      "laps": 72,
+      "first_grand_prix": 1952,
+      "race_distance_km": 306.592,
+      "corners": 14,
+      "corners_source": "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-circuit-zandvoort.3yxmn4LiWkbNTKpad7IRSo.3yxmn4LiWkbNTKpad7IRSo",
+      "outline_assets": [
+        {
+          "public_id": "common/f1/2026/track/2026trackzandvoortblackoutline",
+          "source": "official-page-hydration",
+          "url": "https://media.formula1.com/image/upload/f_auto/q_auto/common/f1/2026/track/2026trackzandvoortblackoutline",
+          "verification": {
+            "http_status": 200,
+            "content_type": "image/png",
+            "final_url": "https://media.formula1.com/image/upload/f_auto/q_auto/common/f1/2026/track/2026trackzandvoortblackoutline",
+            "public_id": null
+          }
+        }
+      ],
+      "track_map_verification": {
+        "http_status": 200,
+        "content_type": "image/webp",
+        "final_url": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/common/f1/2026/track/2026trackzandvoortdetailed.webp",
+        "public_id": "common/f1/2026/track/2026trackzandvoortdetailed"
+      },
+      "hero_photo_verification": {
+        "http_status": 200,
+        "content_type": "image/webp",
+        "final_url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/2018-redesign-assets/Racehub%20header%20images%2016x9/Netherlands.webp",
+        "public_id": "content/dam/fom-website/2018-redesign-assets/Racehub%20header%20images%2016x9/Netherlands"
+      },
+      "circuit_name": "Circuit Zandvoort",
+      "in_current_calendar": true,
+      "aliases": []
+    },
+    {
+      "slug": "italy",
+      "official_page_url": "https://www.formula1.com/en/racing/2026/italy",
+      "canonical_url": "https://www.formula1.com/en/racing/2026/italy",
+      "page_status": 200,
+      "race_title": "FORMULA 1 PIRELLI GRAN PREMIO D’ITALIA 2026",
+      "track_map_url": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/common/f1/2026/track/2026trackmonzadetailed.webp",
+      "map_source": "official-page-img-src",
+      "hero_photo_url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/2018-redesign-assets/Racehub%20header%20images%2016x9/Italy.webp",
+      "hero_alt": "MONZA, ITALY - SEPTEMBER 12:  Daniel Ricciardo of Australia driving the (3) McLaren F1 Team MCL35M",
+      "circuit_length_km": 5.793,
+      "laps": 53,
+      "first_grand_prix": 1950,
+      "race_distance_km": 306.72,
+      "corners": 11,
+      "corners_source": "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-autodromo-nazionale-monza.51PKqBRlxNs0fzLWQzsnd0",
+      "outline_assets": [
+        {
+          "public_id": "common/f1/2026/track/2026trackmonzablackoutline",
+          "source": "official-page-hydration",
+          "url": "https://media.formula1.com/image/upload/f_auto/q_auto/common/f1/2026/track/2026trackmonzablackoutline",
+          "verification": {
+            "http_status": 200,
+            "content_type": "image/png",
+            "final_url": "https://media.formula1.com/image/upload/f_auto/q_auto/common/f1/2026/track/2026trackmonzablackoutline",
+            "public_id": null
+          }
+        }
+      ],
+      "track_map_verification": {
+        "http_status": 200,
+        "content_type": "image/webp",
+        "final_url": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/common/f1/2026/track/2026trackmonzadetailed.webp",
+        "public_id": "common/f1/2026/track/2026trackmonzadetailed"
+      },
+      "hero_photo_verification": {
+        "http_status": 200,
+        "content_type": "image/webp",
+        "final_url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/2018-redesign-assets/Racehub%20header%20images%2016x9/Italy.webp",
+        "public_id": "content/dam/fom-website/2018-redesign-assets/Racehub%20header%20images%2016x9/Italy"
+      },
+      "circuit_name": "Autodromo Nazionale Monza",
+      "in_current_calendar": true,
+      "aliases": [],
+      "elevation_profile": {
+        "url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/manual/Misc/Topography/italy.webp",
+        "public_id": "content/dam/fom-website/manual/Misc/Topography/italy",
+        "official_source_url": "https://www.formula1.com/en/latest/article/highs-and-lows-which-f1-track-has-the-most-elevation-changes-.7I9JEcBw3R2AqXbnJ6hyvc.7I9JEcBw3R2AqXbnJ6hyvc",
+        "source_date": "2016-10-21",
+        "elevation_range_metres": 12.8,
+        "status": "historical-official-profile",
+        "layout_current_for_2026": false,
+        "label_hu": "Hivatalos F1 szintprofil · 2016-os referencia",
+        "note": "Az adat és a grafika 2016-os; a nyomvonal és a kanyarszámozás azóta változhatott. Nem 2026-os magassági felmérés.",
+        "verification": {
+          "http_status": 200,
+          "content_type": "image/webp",
+          "final_url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/manual/Misc/Topography/italy.webp",
+          "public_id": "content/dam/fom-website/manual/Misc/Topography/italy"
+        }
+      }
+    },
+    {
+      "slug": "spain",
+      "official_page_url": "https://www.formula1.com/en/racing/2026/spain",
+      "canonical_url": "https://www.formula1.com/en/racing/2026/spain",
+      "page_status": 200,
+      "race_title": "FORMULA 1 TAG HEUER GRAN PREMIO DE ESPAÑA 2026",
+      "track_map_url": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/common/f1/2026/track/2026trackmadringdetailed.webp",
+      "map_source": "official-page-img-src",
+      "hero_photo_url": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_3392/q_auto/v1740000001/fom-website/2023/Spain/IFEMA_MADRID_PRENSA_005.webp",
+      "hero_alt": "IFEMA_MADRID_PRENSA_005.jpg",
+      "circuit_length_km": 5.414,
+      "laps": 57,
+      "first_grand_prix": 2026,
+      "race_distance_km": 308.399,
+      "corners": 22,
+      "corners_source": "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-madring.NF7Mh3iag3w9GUPlihwJA.NF7Mh3iag3w9GUPlihwJA",
+      "outline_assets": [
+        {
+          "public_id": "common/f1/2026/track/2026trackmadringblackoutline",
+          "source": "official-page-hydration",
+          "url": "https://media.formula1.com/image/upload/f_auto/q_auto/common/f1/2026/track/2026trackmadringblackoutline",
+          "verification": {
+            "http_status": 200,
+            "content_type": "image/png",
+            "final_url": "https://media.formula1.com/image/upload/f_auto/q_auto/common/f1/2026/track/2026trackmadringblackoutline",
+            "public_id": null
+          }
+        }
+      ],
+      "track_map_verification": {
+        "http_status": 200,
+        "content_type": "image/webp",
+        "final_url": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/common/f1/2026/track/2026trackmadringdetailed.webp",
+        "public_id": "common/f1/2026/track/2026trackmadringdetailed"
+      },
+      "hero_photo_verification": {
+        "http_status": 200,
+        "content_type": "image/webp",
+        "final_url": "https://media.formula1.com/image/upload/t_16by9Centre/c_lfill,w_3392/q_auto/v1740000001/fom-website/2023/Spain/IFEMA_MADRID_PRENSA_005.webp",
+        "public_id": "fom-website/2023/Spain/IFEMA_MADRID_PRENSA_005"
+      },
+      "circuit_name": "Madring",
+      "in_current_calendar": true,
+      "aliases": []
+    },
+    {
+      "slug": "azerbaijan",
+      "official_page_url": "https://www.formula1.com/en/racing/2026/azerbaijan",
+      "canonical_url": "https://www.formula1.com/en/racing/2026/azerbaijan",
+      "page_status": 200,
+      "race_title": "FORMULA 1 QATAR AIRWAYS AZERBAIJAN GRAND PRIX 2026",
+      "track_map_url": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/common/f1/2026/track/2026trackbakudetailed.webp",
+      "map_source": "official-page-img-src",
+      "hero_photo_url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/2018-redesign-assets/Racehub%20header%20images%2016x9/Azerbaijan.webp",
+      "hero_alt": "Azerbaijan.jpg",
+      "circuit_length_km": 6.003,
+      "laps": 51,
+      "first_grand_prix": 2016,
+      "race_distance_km": 306.049,
+      "corners": 20,
+      "corners_source": "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-baku-city-circuit.320UGBNQu2ALdgAtax1gRn.320UGBNQu2ALdgAtax1gRn",
+      "outline_assets": [
+        {
+          "public_id": "common/f1/2026/track/2026trackbakublackoutline",
+          "source": "official-page-hydration",
+          "url": "https://media.formula1.com/image/upload/f_auto/q_auto/common/f1/2026/track/2026trackbakublackoutline",
+          "verification": {
+            "http_status": 200,
+            "content_type": "image/png",
+            "final_url": "https://media.formula1.com/image/upload/f_auto/q_auto/common/f1/2026/track/2026trackbakublackoutline",
+            "public_id": null
+          }
+        }
+      ],
+      "track_map_verification": {
+        "http_status": 200,
+        "content_type": "image/webp",
+        "final_url": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/common/f1/2026/track/2026trackbakudetailed.webp",
+        "public_id": "common/f1/2026/track/2026trackbakudetailed"
+      },
+      "hero_photo_verification": {
+        "http_status": 200,
+        "content_type": "image/webp",
+        "final_url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/2018-redesign-assets/Racehub%20header%20images%2016x9/Azerbaijan.webp",
+        "public_id": "content/dam/fom-website/2018-redesign-assets/Racehub%20header%20images%2016x9/Azerbaijan"
+      },
+      "circuit_name": "Baku City Circuit",
+      "in_current_calendar": true,
+      "aliases": [],
+      "elevation_profile": {
+        "url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/manual/Misc/Topography/europe.webp",
+        "public_id": "content/dam/fom-website/manual/Misc/Topography/europe",
+        "official_source_url": "https://www.formula1.com/en/latest/article/highs-and-lows-which-f1-track-has-the-most-elevation-changes-.7I9JEcBw3R2AqXbnJ6hyvc.7I9JEcBw3R2AqXbnJ6hyvc",
+        "source_date": "2016-10-21",
+        "elevation_range_metres": 26.8,
+        "status": "historical-official-profile",
+        "layout_current_for_2026": false,
+        "label_hu": "Hivatalos F1 szintprofil · 2016-os referencia",
+        "note": "Az adat és a grafika 2016-os; a nyomvonal és a kanyarszámozás azóta változhatott. Nem 2026-os magassági felmérés.",
+        "verification": {
+          "http_status": 200,
+          "content_type": "image/webp",
+          "final_url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/manual/Misc/Topography/europe.webp",
+          "public_id": "content/dam/fom-website/manual/Misc/Topography/europe"
+        }
+      }
+    },
+    {
+      "slug": "brazil",
+      "official_page_url": "https://www.formula1.com/en/racing/2026/brazil",
+      "canonical_url": "https://www.formula1.com/en/racing/2026/brazil",
+      "page_status": 200,
+      "race_title": "FORMULA 1 MSC CRUISES GRANDE PRÊMIO DE SÃO PAULO 2026",
+      "track_map_url": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/common/f1/2026/track/2026trackinterlagosdetailed.webp",
+      "map_source": "official-page-img-src",
+      "hero_photo_url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/2018-redesign-assets/Racehub%20header%20images%2016x9/Brazil.webp",
+      "hero_alt": "Brazil.jpg",
+      "circuit_length_km": 4.309,
+      "laps": 71,
+      "first_grand_prix": 1973,
+      "race_distance_km": 305.879,
+      "corners": 15,
+      "corners_source": "https://www.formula1.com/en/latest/article/formula-1-to-race-in-sao-paolo-until-2030-after-new-five-year-extension.5UhmDjszyMNhTSbmPloxt9",
+      "outline_assets": [
+        {
+          "public_id": "common/f1/2026/track/2026trackinterlagosblackoutline",
+          "source": "official-page-hydration",
+          "url": "https://media.formula1.com/image/upload/f_auto/q_auto/common/f1/2026/track/2026trackinterlagosblackoutline",
+          "verification": {
+            "http_status": 200,
+            "content_type": "image/png",
+            "final_url": "https://media.formula1.com/image/upload/f_auto/q_auto/common/f1/2026/track/2026trackinterlagosblackoutline",
+            "public_id": null
+          }
+        }
+      ],
+      "track_map_verification": {
+        "http_status": 200,
+        "content_type": "image/webp",
+        "final_url": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/common/f1/2026/track/2026trackinterlagosdetailed.webp",
+        "public_id": "common/f1/2026/track/2026trackinterlagosdetailed"
+      },
+      "hero_photo_verification": {
+        "http_status": 200,
+        "content_type": "image/webp",
+        "final_url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/2018-redesign-assets/Racehub%20header%20images%2016x9/Brazil.webp",
+        "public_id": "content/dam/fom-website/2018-redesign-assets/Racehub%20header%20images%2016x9/Brazil"
+      },
+      "circuit_name": "Autódromo José Carlos Pace",
+      "in_current_calendar": true,
+      "aliases": [],
+      "elevation_profile": {
+        "url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/manual/Misc/Topography/brazil.webp",
+        "public_id": "content/dam/fom-website/manual/Misc/Topography/brazil",
+        "official_source_url": "https://www.formula1.com/en/latest/article/highs-and-lows-which-f1-track-has-the-most-elevation-changes-.7I9JEcBw3R2AqXbnJ6hyvc.7I9JEcBw3R2AqXbnJ6hyvc",
+        "source_date": "2016-10-21",
+        "elevation_range_metres": 43.0,
+        "status": "historical-official-profile",
+        "layout_current_for_2026": false,
+        "label_hu": "Hivatalos F1 szintprofil · 2016-os referencia",
+        "note": "Az adat és a grafika 2016-os; a nyomvonal és a kanyarszámozás azóta változhatott. Nem 2026-os magassági felmérés.",
+        "verification": {
+          "http_status": 200,
+          "content_type": "image/webp",
+          "final_url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/manual/Misc/Topography/brazil.webp",
+          "public_id": "content/dam/fom-website/manual/Misc/Topography/brazil"
+        }
+      }
+    },
+    {
+      "slug": "las-vegas",
+      "official_page_url": "https://www.formula1.com/en/racing/2026/las-vegas",
+      "canonical_url": "https://www.formula1.com/en/racing/2026/las-vegas",
+      "page_status": 200,
+      "race_title": "FORMULA 1 HEINEKEN LAS VEGAS GRAND PRIX 2026",
+      "track_map_url": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/common/f1/2026/track/2026tracklasvegasdetailed.webp",
+      "map_source": "official-page-img-src",
+      "hero_photo_url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/2018-redesign-assets/Racehub%20header%20images%2016x9/Las%20Vegas.webp",
+      "hero_alt": "Las Vegas.jpg",
+      "circuit_length_km": 6.201,
+      "laps": 50,
+      "first_grand_prix": 2023,
+      "race_distance_km": 309.958,
+      "corners": 17,
+      "corners_source": "https://www.formula1.com/en/latest/article/watch-first-look-at-the-new-las-vegas-street-circuit-gameplay-on-f1-23.56FKdhDnPv35a3R6udt2q4",
+      "outline_assets": [
+        {
+          "public_id": "common/f1/2026/track/2026tracklasvegasblackoutline",
+          "source": "official-page-hydration",
+          "url": "https://media.formula1.com/image/upload/f_auto/q_auto/common/f1/2026/track/2026tracklasvegasblackoutline",
+          "verification": {
+            "http_status": 200,
+            "content_type": "image/png",
+            "final_url": "https://media.formula1.com/image/upload/f_auto/q_auto/common/f1/2026/track/2026tracklasvegasblackoutline",
+            "public_id": null
+          }
+        }
+      ],
+      "track_map_verification": {
+        "http_status": 200,
+        "content_type": "image/webp",
+        "final_url": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/common/f1/2026/track/2026tracklasvegasdetailed.webp",
+        "public_id": "common/f1/2026/track/2026tracklasvegasdetailed"
+      },
+      "hero_photo_verification": {
+        "http_status": 200,
+        "content_type": "image/webp",
+        "final_url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/2018-redesign-assets/Racehub%20header%20images%2016x9/Las%20Vegas.webp",
+        "public_id": "content/dam/fom-website/2018-redesign-assets/Racehub%20header%20images%2016x9/Las%20Vegas"
+      },
+      "circuit_name": "Las Vegas Strip Circuit",
+      "in_current_calendar": true,
+      "aliases": []
+    },
+    {
+      "slug": "qatar",
+      "official_page_url": "https://www.formula1.com/en/racing/2026/qatar",
+      "canonical_url": "https://www.formula1.com/en/racing/2026/qatar",
+      "page_status": 200,
+      "race_title": "FORMULA 1 QATAR AIRWAYS QATAR GRAND PRIX 2026",
+      "track_map_url": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/common/f1/2026/track/2026tracklusaildetailed.webp",
+      "map_source": "official-page-img-src",
+      "hero_photo_url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/2018-redesign-assets/Racehub%20header%20images%2016x9/Qatar.webp",
+      "hero_alt": "Qatar.jpg",
+      "circuit_length_km": 5.419,
+      "laps": 57,
+      "first_grand_prix": 2021,
+      "race_distance_km": 308.611,
+      "corners": 16,
+      "corners_source": "https://www.formula1.com/en/latest/article/what-tyres-will-the-teams-and-drivers-have-for-the-2024-qatar-grand-prix.3wg5fMRihKy4tF17WRrDvw",
+      "outline_assets": [
+        {
+          "public_id": "common/f1/2026/track/2026tracklusailblackoutline",
+          "source": "official-page-hydration",
+          "url": "https://media.formula1.com/image/upload/f_auto/q_auto/common/f1/2026/track/2026tracklusailblackoutline",
+          "verification": {
+            "http_status": 200,
+            "content_type": "image/png",
+            "final_url": "https://media.formula1.com/image/upload/f_auto/q_auto/common/f1/2026/track/2026tracklusailblackoutline",
+            "public_id": null
+          }
+        }
+      ],
+      "track_map_verification": {
+        "http_status": 200,
+        "content_type": "image/webp",
+        "final_url": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/common/f1/2026/track/2026tracklusaildetailed.webp",
+        "public_id": "common/f1/2026/track/2026tracklusaildetailed"
+      },
+      "hero_photo_verification": {
+        "http_status": 200,
+        "content_type": "image/webp",
+        "final_url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/2018-redesign-assets/Racehub%20header%20images%2016x9/Qatar.webp",
+        "public_id": "content/dam/fom-website/2018-redesign-assets/Racehub%20header%20images%2016x9/Qatar"
+      },
+      "circuit_name": "Lusail International Circuit",
+      "in_current_calendar": true,
+      "aliases": []
+    },
+    {
+      "slug": "united-arab-emirates",
+      "official_page_url": "https://www.formula1.com/en/racing/2026/united-arab-emirates",
+      "canonical_url": "https://www.formula1.com/en/racing/2026/united-arab-emirates",
+      "page_status": 200,
+      "race_title": "FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026",
+      "track_map_url": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/common/f1/2026/track/2026trackyasmarinacircuitdetailed.webp",
+      "map_source": "official-page-img-src",
+      "hero_photo_url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/2018-redesign-assets/Racehub%20header%20images%2016x9/Abu%20Dhabi.webp",
+      "hero_alt": "Abu Dhabi.jpg",
+      "circuit_length_km": 5.281,
+      "laps": 58,
+      "first_grand_prix": 2009,
+      "race_distance_km": 306.188,
+      "corners": 16,
+      "corners_source": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/common/f1/2026/track/2026trackyasmarinacircuitdetailed.webp",
+      "outline_assets": [
+        {
+          "public_id": "common/f1/2026/track/2026trackyasmarinacircuitblackoutline",
+          "source": "official-page-hydration",
+          "url": "https://media.formula1.com/image/upload/f_auto/q_auto/common/f1/2026/track/2026trackyasmarinacircuitblackoutline",
+          "verification": {
+            "http_status": 200,
+            "content_type": "image/png",
+            "final_url": "https://media.formula1.com/image/upload/f_auto/q_auto/common/f1/2026/track/2026trackyasmarinacircuitblackoutline",
+            "public_id": null
+          }
+        }
+      ],
+      "track_map_verification": {
+        "http_status": 200,
+        "content_type": "image/webp",
+        "final_url": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/common/f1/2026/track/2026trackyasmarinacircuitdetailed.webp",
+        "public_id": "common/f1/2026/track/2026trackyasmarinacircuitdetailed"
+      },
+      "hero_photo_verification": {
+        "http_status": 200,
+        "content_type": "image/webp",
+        "final_url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/2018-redesign-assets/Racehub%20header%20images%2016x9/Abu%20Dhabi.webp",
+        "public_id": "content/dam/fom-website/2018-redesign-assets/Racehub%20header%20images%2016x9/Abu%20Dhabi"
+      },
+      "circuit_name": "Yas Marina Circuit",
+      "in_current_calendar": true,
+      "aliases": [
+        "abu-dhabi",
+        "yas-marina"
+      ],
+      "corners_verification": "A hivatalos 2026 pályarajzon a kanyarok 1–16 számozásúak; a grafika vizuálisan ellenőrizve.",
+      "elevation_profile": {
+        "url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/manual/Misc/Topography/abu-dhabi.webp",
+        "public_id": "content/dam/fom-website/manual/Misc/Topography/abu-dhabi",
+        "official_source_url": "https://www.formula1.com/en/latest/article/highs-and-lows-which-f1-track-has-the-most-elevation-changes-.7I9JEcBw3R2AqXbnJ6hyvc.7I9JEcBw3R2AqXbnJ6hyvc",
+        "source_date": "2016-10-21",
+        "elevation_range_metres": 10.7,
+        "status": "historical-official-profile",
+        "layout_current_for_2026": false,
+        "label_hu": "Hivatalos F1 szintprofil · 2016-os referencia",
+        "note": "Az adat és a grafika 2016-os; a nyomvonal és a kanyarszámozás azóta változhatott. Nem 2026-os magassági felmérés.",
+        "verification": {
+          "http_status": 200,
+          "content_type": "image/webp",
+          "final_url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/manual/Misc/Topography/abu-dhabi.webp",
+          "public_id": "content/dam/fom-website/manual/Misc/Topography/abu-dhabi"
+        }
+      }
+    },
+    {
+      "slug": "saudi-arabia",
+      "official_page_url": "https://www.formula1.com/en/racing/2026/saudi-arabia",
+      "canonical_url": "https://www.formula1.com/en/latest/article/bahrain-and-saudi-arabian-grands-prix-will-not-take-place-in-april.1hnqllVG85RSt8pbFc5Ivx",
+      "page_status": 200,
+      "race_title": "Bahrain and Saudi Arabian Grands Prix will not take place in April",
+      "track_map_url": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/content/dam/fom-website/2018-redesign-assets/Circuit%20maps%2016x9/Saudi_Arabia_Circuit.webp",
+      "map_source": "official-2025-page-img-src",
+      "hero_photo_url": null,
+      "hero_alt": "GP Monaco F1/2024-",
+      "circuit_length_km": 6.174,
+      "laps": 50,
+      "first_grand_prix": 2021,
+      "race_distance_km": 308.45,
+      "corners": 27,
+      "corners_source": "https://www.formula1.com/en/latest/article/6-key-facts-about-the-ultra-fast-jeddah-street-circuit.46kJLtVJiUcvHVHhszMACL",
+      "outline_assets": [],
+      "track_map_verification": {
+        "http_status": 200,
+        "content_type": "image/webp",
+        "final_url": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/content/dam/fom-website/2018-redesign-assets/Circuit%20maps%2016x9/Saudi_Arabia_Circuit.webp",
+        "public_id": "content/dam/fom-website/2018-redesign-assets/Circuit%20maps%2016x9/Saudi_Arabia_Circuit"
+      },
+      "hero_photo_verification": null,
+      "circuit_name": "Jeddah Corniche Circuit",
+      "in_current_calendar": false,
+      "aliases": [],
+      "map_source_page": "https://www.formula1.com/en/racing/2025/saudi-arabia",
+      "venue_note": "Az élő 2026-os oldal a futam elmaradásáról szóló közleményre irányít; a pályagrafika az ellenőrzött 2025-ös oldalról származik."
+    }
+  ],
+  "supplemental_venues": [
+    {
+      "slug": "bahrain-sakhir",
+      "circuit_name": "Bahrain International Circuit",
+      "aliases": [
+        "sakhir",
+        "bahrain-original"
+      ],
+      "in_current_calendar": false,
+      "official_page_url": "https://www.formula1.com/en/racing/2025/bahrain",
+      "map_source": "official-2025-page-img-src",
+      "track_map_url": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/content/dam/fom-website/2018-redesign-assets/Circuit%20maps%2016x9/Bahrain_Circuit.webp",
+      "track_map_verification": {
+        "http_status": 200,
+        "content_type": "image/webp",
+        "final_url": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/content/dam/fom-website/2018-redesign-assets/Circuit%20maps%2016x9/Bahrain_Circuit.webp",
+        "public_id": "content/dam/fom-website/2018-redesign-assets/Circuit%20maps%2016x9/Bahrain_Circuit"
+      },
+      "hero_photo_url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/2018-redesign-assets/Racehub%20header%20images%2016x9/Bahrain.webp",
+      "hero_photo_verification": {
+        "http_status": 200,
+        "content_type": "image/webp",
+        "final_url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/2018-redesign-assets/Racehub%20header%20images%2016x9/Bahrain.webp",
+        "public_id": "content/dam/fom-website/2018-redesign-assets/Racehub%20header%20images%2016x9/Bahrain"
+      },
+      "circuit_length_km": 5.412,
+      "laps": 57,
+      "race_distance_km": 308.238,
+      "first_grand_prix": 2004,
+      "corners": 15,
+      "corners_source": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/content/dam/fom-website/2018-redesign-assets/Circuit%20maps%2016x9/Bahrain_Circuit.webp",
+      "corners_verification": "A hivatalos pályarajz 1–15 kanyarszámozású.",
+      "venue_note": "Az eredeti 2026-os naptár Sakhir futama számára külön referencia; az aktuális 2026 Bahrain-oldal Sepanghoz tartozik.",
+      "elevation_profile": {
+        "url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/manual/Misc/Topography/bahrain.webp",
+        "public_id": "content/dam/fom-website/manual/Misc/Topography/bahrain",
+        "official_source_url": "https://www.formula1.com/en/latest/article/highs-and-lows-which-f1-track-has-the-most-elevation-changes-.7I9JEcBw3R2AqXbnJ6hyvc.7I9JEcBw3R2AqXbnJ6hyvc",
+        "source_date": "2016-10-21",
+        "elevation_range_metres": 16.9,
+        "status": "historical-official-profile",
+        "layout_current_for_2026": false,
+        "label_hu": "Hivatalos F1 szintprofil · 2016-os referencia",
+        "verification": {
+          "http_status": 200,
+          "content_type": "image/webp",
+          "final_url": "https://media.formula1.com/image/upload/c_lfill,w_3392/q_auto/v1740000001/content/dam/fom-website/manual/Misc/Topography/bahrain.webp",
+          "public_id": "content/dam/fom-website/manual/Misc/Topography/bahrain"
+        }
+      }
+    }
+  ]
+}

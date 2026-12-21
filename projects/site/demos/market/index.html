@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="hu">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  /><title>AI-Market • Árhatás</title>
+  <link rel="stylesheet" href="../samples.css" />
+  <style>
+    body {
+      --bg: #0b1528;
+      --ink: #f3f5ff;
+      --accent: #87f9d1;
+      --on: #0b1528;
+    }
+    h1 {
+      font-size: clamp(32px, 5vw, 60px);
+    }
+    .split {
+      grid-template-columns: 1.8fr 1fr;
+      align-items: start;
+    }
+    .panel {
+      padding: clamp(15px, 3vw, 32px);
+      border: 1px solid #344057;
+      border-radius: 18px;
+      background: linear-gradient(120deg, #1b2a46, #111e35);
+    }
+    #price {
+      font:
+        500 clamp(32px, 5vw, 56px) "Geist Mono",
+        monospace;
+      letter-spacing: -0.07em;
+    }
+    #chart {
+      width: 100%;
+      height: auto;
+    }
+    .cap {
+      color: #a7b6dc;
+    }
+    strong {
+      font-weight: 500;
+      color: #87f9d1;
+    }
+    small {
+      color: #c1ceef;
+    }
+    @media (max-width: 750px) {
+      .split {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+  <main>
+    <header>
+      <b>AI-Market / Piaci szimuláció</b
+      ><span
+        >Egyszerűsített modell · Szintetikus adatok · Élő AI-kapcsolat
+        nélkül</span
+      >
+    </header>
+    <div class="stack">
+      <h1>Mi mozgatja az árat?</h1>
+      <div class="split">
+        <section class="stack panel">
+          <div class="row">
+            <span id="price"></span><strong id="delta"></strong>
+          </div>
+          <svg
+            id="chart"
+            role="img"
+            aria-label="A piaci ár változása"
+            viewBox="0 0 530 222"
+          >
+            <defs>
+              <linearGradient id="fill" x1="0" y1="0" x2="0" y2="1">
+                <stop stop-color="#50f7bc" stop-opacity=".36" />
+                <stop offset="1" stop-color="#50f7bc" stop-opacity="0" />
+              </linearGradient>
+            </defs>
+            <path
+              d="M0 10h465M0 60h465M0 110h465M0 160h465M0 210h465"
+              stroke="#304261"
+              fill="none"
+            />
+            <path id="area" fill="url(#fill)" />
+            <polyline
+              id="line"
+              stroke="#87f9d1"
+              stroke-width="3"
+              stroke-linejoin="round"
+              fill="none"
+            />
+            <g
+              id="ticks"
+              fill="#b9c9e6"
+              font-family="monospace"
+              font-size="13"
+            ></g>
+          </svg>
+          <div class="row">
+            <small id="range"></small><small id="step"></small>
+          </div>
+        </section>
+        <section class="stack">
+          <span class="cap">Megbízások</span
+          ><label
+            >Vételi mennyiség <strong id="qtyB"></strong
+            ><input id="buy" type="range" min="0" max="100" value="65"
+          /></label>
+          <label
+            >Eladási mennyiség <strong id="qtyS"></strong
+            ><input id="sell" type="range" min="0" max="100" value="35"
+          /></label>
+          <div class="actions">
+            <button class="primary" id="next">10 lépés futtatása</button
+            ><button id="reset">Alaphelyzet</button>
+          </div>
+          <small
+            >A vételi és eladási mennyiség különbsége és az előző lépések
+            árhatása együtt mozgatja a szimulált árfolyamot. Próbáld ki az
+            eladói túlsúlyt!</small
+          >
+        </section>
+      </div>
+    </div>
+  </main>
+  <script>
+    const $ = (id) => document.getElementById(id);
+    let series, impact;
+    function qty() {
+      $("qtyB").textContent = $("buy").value;
+      $("qtyS").textContent = $("sell").value;
+    }
+    function run(n, init = false) {
+      for (let k = 0; k < n; k++) {
+        const i = series.length;
+        const diff = init
+          ? 9 + Math.sin(i * 0.47) * 29
+          : $("buy").value - $("sell").value;
+        impact = impact * 0.68 + diff * 0.012;
+        const noise = Math.sin(i * 17.84) * 0.83 + Math.sin(i * 4.44) * 0.35;
+        series.push(Math.max(1, series.at(-1) + impact + noise));
+      }
+      const arr = series.slice(-65),
+        p = arr.at(-1),
+        lo = Math.floor(Math.min(...arr)) - 1,
+        hi = Math.ceil(Math.max(...arr)) + 1;
+      const pts = arr
+        .map(
+          (v, i) =>
+            (465 * i) / (arr.length - 1) +
+            "," +
+            (210 - (200 * (v - lo)) / (hi - lo)),
+        )
+        .join(" ");
+      $("line").setAttribute("points", pts);
+      $("area").setAttribute("d", "M0 210 L" + pts + " L465 210 Z");
+      $("ticks").innerHTML = Array.from(
+        { length: 5 },
+        (_, i) =>
+          '<text x="475" y="' +
+          (15 + i * 50) +
+          '">' +
+          (hi - ((hi - lo) * i) / 4).toFixed(1) +
+          "</text>",
+      ).join("");
+      $("price").textContent = p.toFixed(2);
+      $("delta").textContent =
+        (p >= 100 ? "+" : "") + (p - 100).toFixed(2) + "% a kezdés óta";
+      $("step").textContent = series.length - 1 + ". lépés";
+      $("range").textContent =
+        "Lépések " + (series.length - arr.length) + " – " + (series.length - 1);
+    }
+    function reset() {
+      series = [100];
+      impact = 0;
+      $("buy").value = 65;
+      $("sell").value = 35;
+      qty();
+      run(48, true);
+    }
+    $("next").onclick = () => run(10);
+    $("reset").onclick = reset;
+    $("buy").oninput = $("sell").oninput = qty;
+    reset();
+  </script>
+</html>

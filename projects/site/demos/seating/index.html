@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="hu">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  /><title>ÜnnepTér • Ültetési rend</title>
+  <link rel="stylesheet" href="../samples.css" />
+  <style>
+    body {
+      --bg: #fcf9f2;
+      --ink: #463726;
+      --accent: #6e4432;
+      --on: #fff;
+    }
+    h1,
+    #card {
+      font:
+        italic 54px/1.1 Georgia,
+        serif;
+      letter-spacing: -0.04em;
+    }
+    #room {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+      padding: 24px;
+      border: 1px solid #c5b59f;
+      border-radius: 200px 200px 12px 12px;
+      background: radial-gradient(#e9dfcf 1px, transparent 1px) 0 0/14px 14px;
+    }
+    .table {
+      display: grid;
+      gap: 7px;
+      place-items: center;
+    }
+    .table b {
+      grid-row: 2;
+      display: grid;
+      place-items: center;
+      width: clamp(72px, 12vw, 110px);
+      aspect-ratio: 1;
+      border-radius: 50%;
+      background: #e5e9d8;
+      box-shadow: 0 6px 12px #6954341a;
+      border: 4px double white;
+      font: italic 20px Georgia;
+      color: #47513b;
+    }
+    #room button {
+      padding: 5px 16px;
+      font-size: 14px;
+    }
+    #card {
+      font-size: 38px;
+      display: grid;
+      place-items: center;
+      text-align: center;
+      padding: 25px;
+      border: 4px double #bdaa80;
+      color: #6b5635;
+      background: #fffdf6;
+    }
+    #card small {
+      font:
+        11px Geist,
+        sans-serif;
+      letter-spacing: 3px;
+      margin-top: 12px;
+    }
+    #card:before {
+      content: "❧";
+      font-size: 36px;
+      color: #87936c;
+    }
+    @media print {
+      body * {
+        visibility: hidden;
+      }
+      #card,
+      #card * {
+        visibility: visible;
+      }
+      #card {
+        position: absolute;
+        top: 10mm;
+        left: 10mm;
+        width: 90mm;
+        height: 60mm;
+      }
+    }
+  </style>
+  <main>
+    <header>
+      <b>ÜnnepTér / Ültetési rend</b><span>Próbaelrendezés · 8 vendég</span>
+    </header>
+    <div class="split">
+      <section id="room"></section>
+      <section class="stack">
+        <h1>Ki hova ül?</h1>
+        <p>
+          Válassz két nevet a helycseréhez. Az elsőként kiválasztott vendég
+          névkártyája az új asztalszámot kapja.
+        </p>
+        <div id="card" aria-live="polite"></div>
+        <div class="actions">
+          <button id="print" class="primary">Névkártya nyomtatása</button
+          ><button id="reset">Visszaállítás</button>
+        </div>
+      </section>
+    </div>
+  </main>
+  <script>
+    const names = [
+      "Anna",
+      "Márk",
+      "Lilla",
+      "Bence",
+      "Júlia",
+      "Ádám",
+      "Emma",
+      "Dávid",
+    ];
+    let seats, selected, preview;
+    function render() {
+      document.getElementById("room").innerHTML = Array.from(
+        { length: 4 },
+        (_, i) =>
+          '<div class="table"><b>' +
+          (i + 1) +
+          ".</b>" +
+          [2 * i, 2 * i + 1]
+            .map(
+              (n) =>
+                '<button data-seat="' +
+                n +
+                '" aria-pressed="' +
+                (selected === n) +
+                '">' +
+                seats[n] +
+                "</button>",
+            )
+            .join("") +
+          "</div>",
+      ).join("");
+      document.getElementById("card").innerHTML =
+        seats[preview] +
+        "<small>" +
+        (Math.floor(preview / 2) + 1) +
+        ". ASZTAL</small>";
+    }
+    document.getElementById("room").onclick = (e) => {
+      const b = e.target.closest("button");
+      if (!b) return;
+      const n = Number(b.dataset.seat);
+      preview = n;
+      if (selected === null) selected = n;
+      else {
+        [seats[selected], seats[n]] = [seats[n], seats[selected]];
+        selected = null;
+      }
+      render();
+      document
+        .querySelector('[data-seat="' + n + '"]')
+        .focus({ preventScroll: true });
+    };
+    function reset() {
+      seats = [...names];
+      selected = null;
+      preview = 0;
+      render();
+    }
+    document.getElementById("reset").onclick = reset;
+    document.getElementById("print").onclick = () => window.print();
+    reset();
+  </script>
+</html>
