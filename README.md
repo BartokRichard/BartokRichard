@@ -1,4 +1,9 @@
-[![Bartok Richard-Tibor • Full-stack developer • Web, mobile, AI agents and automation](art/richard.svg)](https://codenest-studio.pages.dev/)
+<a href="https://codenest-studio.pages.dev/">
+  <picture>
+    <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/BartokRichard/BartokRichard/main/art/richard-mobile.svg">
+    <img src="art/richard.svg" alt="Bartok Richard-Tibor • Full-stack developer • Web, mobile, AI agents and automation" width="100%">
+  </picture>
+</a>
 
 **[Portfolio](https://codenest-studio.pages.dev/)** · [Source](projects/) · [LinkedIn](https://www.linkedin.com/in/rich%C3%A1rd-bartok-418720288/) · [Email](mailto:richardbartok2002@gmail.com)
 
@@ -18,7 +23,12 @@
 
 For my master’s research, I built a stock market simulator to compare traders that follow fixed rules with agents that use language models. The [browser demo](https://codenest-studio.pages.dev/?demo=market) isolates one part of the model. Change the buy and sell quantities to see how long their effect on price lasts.
 
-[![Simulated price from the interactive demo, starting at 100 and reaching 118.61 in 48 steps. Open AI-Market.](art/market.svg)](https://codenest-studio.pages.dev/?demo=market)
+<a href="https://codenest-studio.pages.dev/?demo=market">
+  <picture>
+    <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/BartokRichard/BartokRichard/main/art/market-mobile.svg">
+    <img src="art/market.svg" alt="Simulated price from the interactive demo, starting at 100 and reaching 118.61 in 48 steps. Open AI-Market." width="100%">
+  </picture>
+</a>
 
 **[Rokka](https://rokkastore.ro/)** `Next.js` `Three.js` `Stripe` [3D demo](https://codenest-studio.pages.dev/?demo=rokka) · [Code](https://github.com/BartokRichard/rokka)
 
