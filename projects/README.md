@@ -1,6 +1,6 @@
 # CodeNest demos
 
-Try ten projects in your browser. The nine samples in this folder run locally. [Rokka](https://github.com/BartokRichard/rokka) has its own repository.
+Try nine projects in your browser. The eight samples in this folder run locally. [Rokka](https://github.com/BartokRichard/rokka) has its own repository.
 
 ## Run locally
 
@@ -13,7 +13,7 @@ npm test
 npm start
 ```
 
-Open [localhost:4177](http://127.0.0.1:4177/). The build step compiles Atelier and F1 Tippklub with Vite. Rerun it after editing either React project. The other seven examples use HTML, CSS and JavaScript directly.
+Open [localhost:4177](http://127.0.0.1:4177/). The build step compiles Atelier and F1 Tippklub with Vite. Rerun it after editing either React project. The other six examples use HTML, CSS and JavaScript directly.
 
 ## Projects
 
@@ -26,7 +26,6 @@ Open [localhost:4177](http://127.0.0.1:4177/). The build step compiles Atelier a
 | [Mafinom+](https://codenest-studio.pages.dev/?demo=loyalty) | Collect nine stamps and redeem a coffee on a sample loyalty card. | [JavaScript · SVG](site/demos/loyalty/) |
 | [Desszertműhely](https://codenest-studio.pages.dev/?demo=dessert) | Build a layered cake and preview an order with the chosen flavours. | [JavaScript · Three.js](site/demos/dessert/) |
 | [F1 Tippklub](https://codenest-studio.pages.dev/?demo=f1) | Predict a race result, compare scores and explore the circuit. | [React · TypeScript](demo-source/f1/) |
-| [PhonePad](https://codenest-studio.pages.dev/?demo=phonepad) | Steer a player and collect five targets with touch controls or a keyboard. | [JavaScript · CSS Grid](site/demos/phonepad/) |
 | [ÜnnepTér](https://codenest-studio.pages.dev/?demo=seating) | Swap two guests and print a place card for the new seating plan. | [JavaScript · Print CSS](site/demos/seating/) |
 | [Flight](https://codenest-studio.pages.dev/?demo=flight) | Scroll through a paraglider flight and explore the region on a map. | [Leaflet · GeoJSON](site/demos/flight/) |
 
@@ -35,7 +34,7 @@ Open [localhost:4177](http://127.0.0.1:4177/). The build step compiles Atelier a
 - **AI-Market** uses a deterministic price model. Each step retains 68% of the previous impact and adds 0.012 times the difference between buy and sell quantities. Two sine waves add a reproducible fluctuation. My Python research on trading agents runs separately.
 - **Atelier and F1 Tippklub** use local adapters. The test scripts cover booking conflicts, cancellations, race deadlines, duplicate predictions and local saves. Open a private window to start with a clean session.
 - **Községapp** uses sample records and requests weather from [Open-Meteo](https://open-meteo.com/). Maps, external sports media and some typefaces also need a connection. Use fictional details in forms.
-- **PhonePad and Mafinom+** demonstrate the controls and the reward cycle. Device pairing and Google Wallet issuance belong to the full projects.
+- **Mafinom+** lets you collect stamps and redeem a reward in the browser. The full application issues loyalty cards through Google Wallet.
 
 Flight is in Romanian. The other interfaces are in Hungarian. Local samples do not submit real reservations, orders or payments. The Rokka link in the gallery opens the hosted configurator demo.
 

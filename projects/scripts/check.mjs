@@ -49,22 +49,19 @@ for (const demo of [
   "community",
   "market",
   "seating",
-  "phonepad",
 ])
   assert.ok(fs.existsSync(path.join(site, "demos", demo, "index.html")));
-for (const name of ["loyalty", "market", "seating", "phonepad"]) {
-  if (["loyalty", "market", "seating", "phonepad"].includes(name)) {
-    const page = fs.readFileSync(
-      path.join(site, "demos", name, "index.html"),
-      "utf8",
-    );
-    for (const script of page.matchAll(/<script>([\s\S]*?)<\/script>/g))
-      new Script(script[1]);
-    assert.ok(
-      !/fetch\(|XMLHttpRequest|sendBeacon/.test(page),
-      "Sample must be offline: " + name,
-    );
-  }
+for (const name of ["loyalty", "market", "seating"]) {
+  const page = fs.readFileSync(
+    path.join(site, "demos", name, "index.html"),
+    "utf8",
+  );
+  for (const script of page.matchAll(/<script>([\s\S]*?)<\/script>/g))
+    new Script(script[1]);
+  assert.ok(
+    !/fetch\(|XMLHttpRequest|sendBeacon/.test(page),
+    "Sample must be offline: " + name,
+  );
 }
 // Local booking adapter contract: a confirmed slot blocks overlap, cancellation
 // releases it, and the demo never makes a production network request.
@@ -92,4 +89,4 @@ fs.writeFileSync(
 const test = spawnSync(process.execPath, [file], { encoding: "utf8" });
 assert.equal(test.status, 0, test.stderr);
 console.log(test.stdout.trim());
-console.log(`PASS: ${count} checks. All nine local demos are available.`);
+console.log(`PASS: ${count} checks. All eight local demos are available.`);
