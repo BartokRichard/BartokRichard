@@ -2,6 +2,24 @@
 
 Try nine projects in your browser. The eight samples in this folder run locally. [Rokka](https://github.com/BartokRichard/rokka) has its own repository.
 
+<table>
+<tr>
+<td width="33%"><a href="https://codenest-studio.pages.dev/?demo=market"><img width="100%" alt="Open AI-Market" src="../art/repositories/market.svg"></a></td>
+<td width="33%"><a href="https://codenest-studio.pages.dev/?demo=rokka"><img width="100%" alt="Open Rokka" src="../art/repositories/rokka.svg"></a></td>
+<td width="33%"><a href="https://codenest-studio.pages.dev/?demo=atelier"><img width="100%" alt="Open Atelier" src="../art/repositories/atelier.svg"></a></td>
+</tr>
+<tr>
+<td width="33%"><a href="https://codenest-studio.pages.dev/?demo=community"><img width="100%" alt="Open Községapp" src="../art/repositories/community.svg"></a></td>
+<td width="33%"><a href="https://codenest-studio.pages.dev/?demo=loyalty"><img width="100%" alt="Open Mafinom+" src="../art/repositories/loyalty.svg"></a></td>
+<td width="33%"><a href="https://codenest-studio.pages.dev/?demo=dessert"><img width="100%" alt="Open Desszertműhely" src="../art/repositories/dessert.svg"></a></td>
+</tr>
+<tr>
+<td width="33%"><a href="https://codenest-studio.pages.dev/?demo=f1"><img width="100%" alt="Open F1 Tippklub" src="../art/repositories/f1.svg"></a></td>
+<td width="33%"><a href="https://codenest-studio.pages.dev/?demo=seating"><img width="100%" alt="Open ÜnnepTér" src="../art/repositories/seating.svg"></a></td>
+<td width="33%"><a href="https://codenest-studio.pages.dev/?demo=flight"><img width="100%" alt="Open Flight Experience" src="../art/repositories/flight.svg"></a></td>
+</tr>
+</table>
+
 ## Run locally
 
 Use Node.js 22.12 or later. Open a terminal in the folder containing this README and run the following commands.
