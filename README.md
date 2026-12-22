@@ -42,9 +42,13 @@ A client chooses a stylist and a time slot. The salon can review the appointment
 
 I built a local guide for two villages in Harghita County. Residents can switch villages, find a bus and save the services they use most.
 
-**[Mafinom+](https://codenest-studio.pages.dev/?demo=loyalty)** `Google Wallet` `JavaScript` [Code](projects/site/demos/loyalty/)
+**[Mafinom+](https://mafinom-menu.vercel.app/)** `JavaScript` `PHP` `Google Wallet` [Menu code](https://github.com/BartokRichard/MafinomPlus) · [Card demo](https://codenest-studio.pages.dev/?demo=loyalty)
 
-I connected a digital loyalty card to Google Wallet. The demo lets you collect stamps and redeem a coffee.
+I built a restaurant menu with dietary filters and a CSV import tool. For the companion loyalty card, I integrated Google Wallet. The [browser sample](projects/site/demos/loyalty/) lets you collect stamps and redeem a coffee.
+
+**[Sapi Class](https://github.com/BartokRichard/License)** `PHP` `MySQL` `jQuery` [Grading workflow](https://github.com/BartokRichard/License/blob/main/sapi_uni/script/gradeModule.js)
+
+For my bachelor’s thesis at Sapientia, I built a course platform where instructors set deadlines and review work. Students submit assignments, follow their grades and discuss tasks in the course chat.
 
 [**Explore all 10 demos**](https://codenest-studio.pages.dev/#munkak) · [Run locally](projects/#run-locally)
 
